@@ -87,8 +87,11 @@ def pick_topic(topics, state):
     return topics[0] if topics else None
 
 
+OUTRO_DELAY, OUTRO = 0.6, 1.9  # end card (like + subscribe); keep in sync with town/src/Town.tsx
+
+
 def render(plan, words, mix_rel, out_path):
-    total = int((words[-1]["e"] + 1.0) * FPS) + 1
+    total = int((words[-1]["e"] + OUTRO_DELAY + OUTRO) * FPS) + 1
     props_path = os.path.join(TOWN, "public", "run", "props.json")
     save_json(props_path, {"plan": plan, "words": words, "total": total, "audio": mix_rel})
     cmd = ["npx", "remotion", "render", "src/index.ts", "Town", out_path, f"--props={props_path}",
@@ -115,7 +118,7 @@ def build(plan, words=None):
         voice = os.path.join(run_dir, "voice.wav")
         n = int((words[-1]["e"] + 0.2) * audio.SR)
         audio._write_wav(voice, __import__("numpy").zeros(n, dtype="float32"))
-    seconds = words[-1]["e"] + 1.0
+    seconds = words[-1]["e"] + OUTRO_DELAY + OUTRO + 0.05
     log(f"  {len(words)} words, {seconds:.1f}s")
     if seconds > 50:
         log("  WARNING: longer than 50s; the format works best at 30-40s")

@@ -68,15 +68,60 @@ const bench = (root: THREE.Object3D, x: number, z: number, ry: number) => {
   box(g, 3.2, 0.25, 1, "#a8743f", 0, 1, 0, 0.04); box(g, 3.2, 0.8, 0.2, "#a8743f", 0, 1.6, -0.45, 0.04);
   box(g, 0.25, 1, 0.9, "#2f3540", -1.3, 0.5, 0, 0.03); box(g, 0.25, 1, 0.9, "#2f3540", 1.3, 0.5, 0, 0.03);
 };
+const cloud = (root: THREE.Object3D, x: number, y: number, z: number, s: number) => {
+  const m = toon("#ffffff", 0.35);
+  const parts: [number, number, number, number, number, number][] = [[0, 0, 0, 6, 2.2, 3.4], [-2.6, -0.4, 0.3, 3.6, 1.6, 3], [2.8, -0.3, -0.2, 4, 1.8, 3.2], [0.6, 1.2, 0, 3.4, 1.4, 2.6]];
+  for (const [dx, dy, dz, w, h, d] of parts) { const b = box(root, w * s, h * s, d * s, m, x + dx * s, y + dy * s, z + dz * s, false); b.castShadow = false; b.receiveShadow = false; }
+};
+/** distant hills, a far skyline and clouds so no outdoor angle looks at an empty sky */
+const backdrop = (root: THREE.Object3D, seed: number, skyline = true) => {
+  const r = rng(seed);
+  const hillCols = ["#6fae4a", "#5f9e3d", "#7fbf55", "#689f45"];
+  for (let i = 0; i < 22; i++) {
+    const a = (i / 22) * Math.PI * 2 + r() * 0.2, rad = 120 + r() * 50, w = 50 + r() * 40, h = 14 + r() * 22;
+    const hill = new THREE.Mesh(new THREE.SphereGeometry(1, 14, 8, 0, Math.PI * 2, 0, Math.PI / 2), toon(hillCols[i % 4]));
+    hill.scale.set(w / 2, h, w / 2.6); hill.position.set(Math.cos(a) * rad, -1, Math.sin(a) * rad); hill.castShadow = false; root.add(hill);
+  }
+  if (skyline) {
+    const cols = ["#e7c9a0", "#d9a98a", "#efe0bd", "#c7b48f", "#9fb8c9", "#e6b8b8", "#b8b0d8"];
+    for (let i = 0; i < 26; i++) {
+      const a = Math.PI * (1.05 + (i / 25) * 0.9) + r() * 0.03, rad = 78 + r() * 20, h = 10 + r() * 18, w = 8 + r() * 6;
+      const b = box(root, w, h, 8, cols[i % 7], Math.cos(a) * rad, h / 2, Math.sin(a) * rad, 0.08); b.rotation.y = -a + Math.PI / 2; b.castShadow = false;
+      box(root, w * 0.9, 1.2, 6, ["#9c4a3a", "#566a8c", "#7a5a3c"][i % 3], Math.cos(a) * rad, h + 0.6, Math.sin(a) * rad, false).rotation.y = -a + Math.PI / 2;
+    }
+  }
+  for (let i = 0; i < 26; i++) {
+    const a = r() * Math.PI * 2, rad = 25 + r() * 110;
+    cloud(root, Math.cos(a) * rad, 30 + r() * 28, Math.sin(a) * rad - 10, 1.4 + r() * 1.6);
+  }
+};
 const room = (g: THREE.Object3D, w: number, d: number, h: number, wall: string, floor: THREE.Material, trim = "#ffffff") => {
-  const fl = new THREE.Mesh(new THREE.PlaneGeometry(w, d), floor); fl.rotation.x = -Math.PI / 2; fl.receiveShadow = true; g.add(fl);
+  // A closed room: the back wall stays at z = -d/2 (spots depend on it); the room runs 14 units past z = +d/2 so
+  // every camera position sits inside it, and a ceiling closes the top so upward shots never show empty sky.
+  h = Math.max(h, 15); const front = d / 2 + 14, len = front + d / 2, mid = (front - d / 2) / 2;
+  const fl = new THREE.Mesh(new THREE.PlaneGeometry(w, len), floor); fl.rotation.x = -Math.PI / 2; fl.position.z = mid; fl.receiveShadow = true; g.add(fl);
   box(g, w, h, 0.6, wall, 0, h / 2, -d / 2, false);
-  box(g, 0.6, h, d, wall, -w / 2, h / 2, 0, false);
-  box(g, 0.6, h, d, wall, w / 2, h / 2, 0, false);
+  box(g, 0.6, h, len, wall, -w / 2, h / 2, mid, false);
+  box(g, 0.6, h, len, wall, w / 2, h / 2, mid, false);
+  box(g, w, h, 0.6, wall, 0, h / 2, front, false);
+  const ceil = box(g, w + 1, 0.6, len + 1, "#f7f2e8", 0, h + 0.3, mid, false); ceil.castShadow = false;
   box(g, w, 0.5, 0.7, trim, 0, 0.25, -d / 2 + 0.1, false);
+  box(g, 0.7, 0.5, len, trim, -w / 2 + 0.1, 0.25, mid, false); box(g, 0.7, 0.5, len, trim, w / 2 - 0.1, 0.25, mid, false);
+  box(g, w, 0.6, 0.7, trim, 0, h - 0.3, -d / 2 + 0.1, false);
+  for (const z of [-d / 4, d / 4, d / 2 + 6]) for (const x of [-w / 4, w / 4]) { const l = box(g, 2.4, 0.3, 2.4, toon("#fff6d8", 0.7), x, h - 0.2, z, 0.03); l.castShadow = false; }
+  // decorate the side and front walls so no angle lands on a bare wall
+  const art = ["#e0304a", "#3d8fd6", "#5fae5a", "#f2c230", "#ff8fc0", "#7a5cff"];
+  let k = 0;
+  for (const sx of [-1, 1]) for (const z of [-d / 4, d / 4 - 2, d / 2 + 5]) {
+    const x = sx * (w / 2 - 0.4);
+    box(g, 0.2, 3.4, 4.2, "#6b4a2b", x, 6.5, z, 0.04);
+    box(g, 0.25, 2.8, 3.6, art[k++ % 6], x, 6.5, z, false);
+    box(g, 0.25, 1.2, 1.2, "#fff6d8", x, 6.9, z - 0.6, false);
+  }
+  for (const x of [-w / 4, w / 4]) { box(g, 5, 4.5, 0.3, "#ffffff", x, 7, front - 0.4, 0.04); box(g, 4.2, 3.7, 0.3, "#9fd3f0", x, 7, front - 0.5, false); }
+  box(g, 0.2, 0.2, len, trim, -w / 2 + 0.4, 4, mid, false); box(g, 0.2, 0.2, len, trim, w / 2 - 0.4, 4, mid, false);
   return fl;
 };
-
 const boardCache = new Map<string, THREE.Texture>();
 export const boardTex = (text: string) => {
   if (boardCache.has(text)) return boardCache.get(text)!;
@@ -183,6 +228,7 @@ export class World {
     [[-27, -10], [27, -10], [-27, 20], [27, 22], [-10, 26], [12, 27]].forEach(([x, z], i) => tree(g, x, z, 1 + (i % 2) * 0.2));
     [[-8, -12], [8, -12], [-14, 10], [14, 10]].forEach(([x, z]) => lamp(g, x, z));
     bench(g, -20, 6, Math.PI / 2); bench(g, 21, 4, -Math.PI / 2);
+    backdrop(g, 11);
     return { interior: false, floor, floorMat, spots: { c: [0, 0], l: [-2.4, 0.5], r: [2.4, 0.5], back: [0, -4], front: [0, 4], hall: [0, -15], bakery: [-15, -14], candy: [15, -14], far_l: [-12, 2], far_r: [12, 2], fountain: [0, -4.5] } as Record<string, [number, number]>,
       wide: { p: [0, 9, 24], l: [0, 4, -6] } as SetDef["wide"], crowdRing: [...this.ring(0, -2, 9, 8), [-14, 6], [14, 6], [-9, -12], [9, -12], [-18, -2], [18, -3]] };
   }
@@ -195,6 +241,7 @@ export class World {
     for (let i = -3; i <= 3; i++) building(g, { x: i * 15, z: -13, w: 11, h: 8 + (i & 1) * 2, d: 10, wall: cols[(i + 3) % 6], roof: ["#9c4a3a", "#566a8c", "#7a5a3c"][(i + 3) % 3], face: 0 });
     for (let i = -3; i <= 3; i++) { tree(g, i * 15 + 7, -6, 0.8); }
     for (let i = -3; i <= 3; i++) building(g, { x: i * 15, z: 26, w: 11, h: 8, d: 10, wall: cols[(i + 5) % 6], roof: "#7a5a3c", face: Math.PI });
+    backdrop(g, 23);
     // a parked car
     const car = new THREE.Group(); car.position.set(-9, 0, 6.5); g.add(car);
     box(car, 6, 1.4, 3, "#e0304a", 0, 1.1, 0, 0.05); box(car, 3.4, 1.2, 2.8, "#e0304a", -0.3, 2.3, 0, 0.05); box(car, 3.2, 0.9, 2.9, "#9fd3f0", -0.3, 2.35, 0, false);
@@ -237,6 +284,7 @@ export class World {
     const sl = box(g, 2.6, 0.3, 9, "#3d8fd6", 11.2, 3.2, -6.5, 0.04); sl.rotation.x = 0.62;
     for (let i = 0; i < 12; i++) { const a = (i / 12) * Math.PI * 2; tree(g, Math.cos(a) * (32 + (i % 3) * 5), Math.sin(a) * (28 + (i % 2) * 6) - 8, 1 + (i % 3) * 0.25); }
     bench(g, -5, -4, 0); bench(g, 5, 6, Math.PI);
+    backdrop(g, 37);
     [[-30, -40, 1.6], [0, -50, 2], [30, -42, 1.7]].forEach(([x, z, s]) => tree(g, x, z, s));
     return { interior: false, floor, floorMat, spots: { c: [0, 0], l: [-2.4, 0], r: [2.4, 0], bench: [-5, -3], slide: [11.2, -2], pond: [-8, -6], far_l: [-12, 3], far_r: [12, 3], back: [0, -10] } as Record<string, [number, number]>,
       wide: { p: [0, 9, 24], l: [0, 3.5, -6] } as SetDef["wide"], crowdRing: this.ring(0, -2, 10, 14, 190, 350) };
@@ -251,10 +299,26 @@ export class World {
       wide: { p: [0, 9, 15], l: [0, 4, -7] } as SetDef["wide"], crowdRing: [[-5, 2], [5, 2], [-3, 5], [3, 5], [-6, -5], [6, -5], [0, 4], [-7, 4], [7, 4], [-2, 7], [2, 7], [-5, 7], [5, 7], [0, 8]] };
   }
   stage(g: THREE.Group) {
-    const floorMat = toon("#ffd8a8"); const floor = this.ground(g, floorMat);
-    const back = new THREE.Mesh(new THREE.CylinderGeometry(60, 60, 80, 32, 1, true, Math.PI * 0.75, Math.PI * 1.5), new THREE.MeshBasicMaterial({ color: "#ffb86b", side: THREE.BackSide }));
-    back.position.set(0, 30, 10); g.add(back);
-    return { interior: true, floor, floorMat, spots: { c: [0, 0], l: [-2.4, 0], r: [2.4, 0], back: [0, -8], far_l: [-12, -2], far_r: [12, -2] } as Record<string, [number, number]>,
+    // Size comparisons: a height-chart wall (1 unit ~ 1 ft) on a field at the edge of town.
+    const floorMat = toon("#8fcf5f"); const floor = this.ground(g, floorMat);
+    const pad = box(g, 46, 0.1, 14, "#e9dcc0", 0, 0.05, -1, false); pad.receiveShadow = true;
+    const chart = canvasTex(1024, 1024, (c) => {
+      c.fillStyle = "#fffbe8"; c.fillRect(0, 0, 1024, 1024);
+      const ft = 1024 / 48;
+      for (let i = 0; i <= 48; i++) {
+        const y = 1024 - i * ft; const major = i % 5 === 0;
+        c.fillStyle = major ? "#1b1b1f" : "#8a8f99"; c.fillRect(0, y - (major ? 3 : 1), 1024, major ? 6 : 2);
+        if (major && i > 0) { c.fillStyle = "#e0304a"; c.font = '900 30px "Lilita One", "DejaVu Sans", sans-serif'; c.textAlign = "left"; c.fillText(i + " FT", 10, y + 30); c.textAlign = "right"; c.fillText(i + " FT", 1014, y + 30); }
+      }
+    });
+    const wallM = new THREE.MeshBasicMaterial({ map: chart });
+    const wall = new THREE.Mesh(new THREE.PlaneGeometry(48, 48), wallM); wall.position.set(0, 24, -8.6); g.add(wall);
+    box(g, 49, 49, 0.6, "#3d8fd6", 0, 24.2, -9.1, 0.08).castShadow = false;
+    box(g, 50, 1.2, 1.4, "#f2c230", 0, 48.8, -8.8, 0.05);
+    for (const x of [-25, 25]) box(g, 1.4, 49, 1.4, "#f2c230", x, 24.5, -8.8, 0.05);
+    backdrop(g, 53);
+    [[-34, -14], [34, -14], [-30, 10], [30, 12]].forEach(([x, z], i) => tree(g, x, z, 1.2 + (i % 2) * 0.3));
+    return { interior: false, floor, floorMat, spots: { c: [0, 0], l: [-2.4, 0], r: [2.4, 0], back: [0, -5], far_l: [-12, -2], far_r: [12, -2] } as Record<string, [number, number]>,
       wide: { p: [0, 7, 24], l: [0, 4, -2] } as SetDef["wide"], crowdRing: this.ring(0, 0, 11, 14, 200, 340) };
   }
   setBoard(text: string) { const b = this.sets.school.board!; (b.material as THREE.MeshBasicMaterial).map = boardTex(text); }

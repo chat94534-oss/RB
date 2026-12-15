@@ -141,6 +141,11 @@ export class Director {
       }
       default: p = O.clone().add(v3(set.wide.p)); l = O.clone().add(v3(set.wide.l)); fov = 54; break;
     }
+    if (set.interior) {
+      // stay inside the room (walls at x = +-15, back wall z = -13, front wall z = +27, ceiling y = 15)
+      const lx = p.x - O.x; p.x = O.x + Math.max(-13.5, Math.min(13.5, lx));
+      p.z = Math.max(-11.5, Math.min(25.5, p.z)); p.y = Math.max(0.6, Math.min(13.4, p.y));
+    }
     if (s.fx?.includes("slowpush")) creep = 0.006;
     p.lerp(l, Math.min(0.3, creep * (f - s.a)));
     if (s.fx?.includes("zoom")) { const z = f - s.a; if (z < 6) fov = lerp(fov + 22, fov, smooth(z / 6)); }

@@ -1,9 +1,21 @@
 {
- "id": "candy-rain", "format": "whatif",
+ "id": "candy-rain",
+ "format": "whatif",
  "title": "What If It Rained Candy In {TOWN}? 🍬 #shorts",
  "description": "What if the rain in {TOWN} turned into candy? Every kid's dream, until the dentist showed up.",
- "tags": ["what if", "candy", "funny story", "animation"],
- "keys": ["candy", "rain", "three", "days", "dentist"],
+ "tags": [
+  "what if",
+  "candy",
+  "funny story",
+  "animation"
+ ],
+ "keys": [
+  "candy",
+  "rain",
+  "three",
+  "days",
+  "dentist"
+ ],
  "lines": [
   "What if it rained candy in {TOWN}?",
   "Day one, every kid ran outside with a bucket.",
@@ -19,19 +31,280 @@
   "Would you go outside in candy rain?"
  ],
  "shots": [
-  {"line": 0, "set": "street", "cam": "wide", "fx": ["confetti"], "crowd": {"mood": "shocked"}, "acts": {"me": {"at": "c", "expr": "awe", "pose": "arms_up"}}},
-  {"line": 0, "w": 4, "cam": "close", "on": "me", "fx": ["confetti"], "acts": {"me": {"at": "c", "expr": "love"}}, "stickers": [{"text": "CANDY", "color": "#ff8fc0", "w": 4}]},
-  {"line": 1, "set": "park", "cam": "wide", "fx": ["confetti"], "crowd": {"mood": "run", "prop": "cup"}, "stickers": [{"text": "DAY 1", "color": "#ffffff", "w": 0}]},
-  {"line": 2, "cam": "close", "on": "sis", "fx": ["confetti", "shake"], "acts": {"sis": {"at": "c", "prop": "candy", "pose": "hold", "expr": "dizzy"}}},
-  {"line": 3, "set": "street", "cam": "drone", "fx": ["confetti"], "crowd": {"mood": "walk", "tint": "#ff8fc0"}, "stickers": [{"text": "DAY 2", "color": "#ffffff", "w": 0}]},
-  {"line": 4, "cam": "medium", "on": "cop", "fx": ["confetti"], "acts": {"cop": {"at": "road", "pose": "run", "expr": "worried"}}},
-  {"line": 4, "w": 6, "set": "square", "cam": "low", "on": "mayor", "fx": ["confetti", "zoom"], "acts": {"mayor": {"at": "c", "tint": "#ff8fc0", "pose": "crossed", "expr": "angry"}}, "stickers": [{"text": "STUCK", "color": "#ffffff", "w": 7}]},
-  {"line": 5, "set": "home", "cam": "medium", "on": "mom", "fx": ["confetti", "redalert"], "acts": {"mom": {"at": "c", "prop": "umbrella", "pose": "hold", "expr": "worried"}}, "stickers": [{"text": "DAY 3", "color": "#ff5a4a", "w": 0}]},
-  {"line": 6, "set": "street", "cam": "low", "on": "me", "fx": ["confetti", "shake"], "acts": {"me": {"at": "door", "pose": "scared", "expr": "shocked"}}, "props": [{"name": "gift", "at": "c", "scale": 3}]},
-  {"line": 7, "cam": "low", "on": "teacher", "fx": ["flash"], "acts": {"teacher": {"at": "c", "pose": "cheer", "expr": "proud"}}, "stickers": [{"text": "HERO", "color": "#ffd21f", "w": 2}]},
-  {"line": 8, "cam": "two", "on": "teacher", "with": "me", "acts": {"teacher": {"at": "l", "prop": "broom", "pose": "hold", "expr": "smile", "talk": true}, "me": {"at": "r", "expr": "suspicious"}}},
-  {"line": 9, "set": "square", "cam": "wide", "crowd": {"mood": "dance", "prop": "broom"}, "stickers": [{"text": "3 DAYS", "color": "#ffffff", "w": 6}]},
-  {"line": 10, "set": "street", "cam": "medium", "on": "me", "fx": ["confetti"], "acts": {"me": {"at": "c", "prop": "umbrella", "pose": "hold", "expr": "grin"}}},
-  {"line": 11, "cam": "close", "on": "me", "acts": {"me": {"at": "c", "prop": "", "expr": "wink", "talk": true}}}
+  {
+   "line": 0,
+   "set": "street",
+   "cam": "wide",
+   "fx": [
+    "confetti"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "arms_up"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 4,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "confetti"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "love"
+    }
+   },
+   "stickers": [
+    {
+     "text": "CANDY",
+     "color": "#ff8fc0",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "set": "park",
+   "cam": "wide",
+   "fx": [
+    "confetti"
+   ],
+   "crowd": {
+    "mood": "run",
+    "prop": "cup"
+   },
+   "stickers": [
+    {
+     "text": "DAY 1",
+     "color": "#ffffff",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "close",
+   "on": "sis",
+   "fx": [
+    "confetti",
+    "shake"
+   ],
+   "acts": {
+    "sis": {
+     "at": "c",
+     "prop": "candy",
+     "pose": "hold",
+     "expr": "dizzy"
+    }
+   }
+  },
+  {
+   "line": 3,
+   "set": "street",
+   "cam": "drone",
+   "fx": [
+    "confetti"
+   ],
+   "crowd": {
+    "mood": "walk",
+    "tint": "#ff8fc0"
+   },
+   "stickers": [
+    {
+     "text": "DAY 2",
+     "color": "#ffffff",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "medium",
+   "on": "cop",
+   "fx": [
+    "confetti"
+   ],
+   "acts": {
+    "cop": {
+     "at": "road",
+     "pose": "run",
+     "expr": "worried"
+    }
+   }
+  },
+  {
+   "line": 4,
+   "w": 6,
+   "set": "square",
+   "cam": "low",
+   "on": "mayor",
+   "fx": [
+    "confetti",
+    "zoom"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "tint": "#ff8fc0",
+     "pose": "crossed",
+     "expr": "angry"
+    }
+   },
+   "stickers": [
+    {
+     "text": "STUCK",
+     "color": "#ffffff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "set": "home",
+   "cam": "medium",
+   "on": "mom",
+   "fx": [
+    "confetti",
+    "redalert"
+   ],
+   "acts": {
+    "mom": {
+     "at": "c",
+     "prop": "umbrella",
+     "pose": "hold",
+     "expr": "worried"
+    }
+   },
+   "stickers": [
+    {
+     "text": "DAY 3",
+     "color": "#ff5a4a",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "set": "street",
+   "cam": "low",
+   "on": "me",
+   "fx": [
+    "confetti",
+    "shake"
+   ],
+   "acts": {
+    "me": {
+     "at": "door",
+     "pose": "scared",
+     "expr": "shocked"
+    }
+   },
+   "props": [
+    {
+     "name": "gift",
+     "at": [
+      4.5,
+      -4
+     ],
+     "scale": 1.3
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "low",
+   "on": "teacher",
+   "fx": [
+    "flash"
+   ],
+   "acts": {
+    "teacher": {
+     "at": "c",
+     "pose": "cheer",
+     "expr": "proud"
+    }
+   },
+   "stickers": [
+    {
+     "text": "HERO",
+     "color": "#ffd21f",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "two",
+   "on": "teacher",
+   "with": "me",
+   "acts": {
+    "teacher": {
+     "at": "l",
+     "prop": "broom",
+     "pose": "hold",
+     "expr": "smile",
+     "talk": true
+    },
+    "me": {
+     "at": "r",
+     "expr": "suspicious"
+    }
+   }
+  },
+  {
+   "line": 9,
+   "set": "square",
+   "cam": "wide",
+   "crowd": {
+    "mood": "dance",
+    "prop": "broom"
+   },
+   "stickers": [
+    {
+     "text": "3 DAYS",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "set": "street",
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "confetti"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "prop": "umbrella",
+     "pose": "hold",
+     "expr": "grin"
+    }
+   }
+  },
+  {
+   "line": 11,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "prop": "",
+     "expr": "wink",
+     "talk": true
+    }
+   }
+  }
  ]
 }

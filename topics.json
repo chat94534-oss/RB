@@ -1087,7 +1087,7 @@
    {
     "line": 7,
     "set": "home",
-    "cam": "top",
+    "cam": "medium",
     "on": "me",
     "fx": [
      "night"
@@ -2232,357 +2232,6 @@
   ]
  },
  {
-  "id": "giraffe-tall",
-  "format": "size",
-  "title": "How Tall Is A Giraffe Next To You? 🦒 #shorts",
-  "description": "The tallest animal on Earth, lined up next to the people of {TOWN}.",
-  "tags": [
-   "size comparison",
-   "giraffe",
-   "animals",
-   "facts",
-   "animation"
-  ],
-  "keys": [
-   "eighteen",
-   "six",
-   "seven",
-   "twenty-five",
-   "twenty"
-  ],
-  "lines": [
-   "How tall is a giraffe next to you?",
-   "This is me. Four foot six.",
-   "My dad, six feet.",
-   "A giraffe can be eighteen feet tall. That's three dads stacked up.",
-   "Its neck alone is about six feet long. Taller than my dad.",
-   "But here's the weird part.",
-   "A giraffe's neck has seven bones. The same number as yours.",
-   "They're just really, really long.",
-   "Its heart weighs about twenty-five pounds.",
-   "And its tongue is almost twenty inches long.",
-   "In {TOWN}, the mayor says he could beat a giraffe in a staring contest.",
-   "He had to stand on the roof.",
-   "Who would win, you or the giraffe?"
-  ],
-  "shots": [
-   {
-    "line": 0,
-    "set": "stage",
-    "cam": "crane",
-    "on": "pip",
-    "crowd": {
-     "mood": "hidden"
-    },
-    "acts": {
-     "pip": {
-      "at": "c",
-      "tint": "#e8b04a",
-      "neck": 9,
-      "expr": "smile"
-     }
-    }
-   },
-   {
-    "line": 1,
-    "cam": "medium",
-    "on": "me",
-    "acts": {
-     "me": {
-      "at": "far_l",
-      "scale": 0.82,
-      "expr": "grin",
-      "pose": "wave"
-     }
-    },
-    "stickers": [
-     {
-      "text": "4'6\"",
-      "color": "#ffffff",
-      "w": 2
-     }
-    ]
-   },
-   {
-    "line": 2,
-    "cam": "two",
-    "on": "me",
-    "with": "dad",
-    "acts": {
-     "me": {
-      "at": "far_l"
-     },
-     "dad": {
-      "at": [
-       -7,
-       0
-      ],
-      "scale": 1.1,
-      "face": "cam",
-      "expr": "smile"
-     }
-    },
-    "stickers": [
-     {
-      "text": "6'0\"",
-      "color": "#ffffff",
-      "w": 2
-     }
-    ]
-   },
-   {
-    "line": 3,
-    "cam": "wide",
-    "acts": {
-     "me": {
-      "at": "far_l",
-      "expr": "awe"
-     },
-     "dad": {
-      "at": [
-       -7,
-       0
-      ],
-      "face": "cam",
-      "expr": "awe"
-     },
-     "pip": {
-      "at": [
-       1.5,
-       0
-      ],
-      "face": "cam",
-      "expr": "smile"
-     }
-    }
-   },
-   {
-    "line": 3,
-    "w": 3,
-    "cam": "crane",
-    "on": "pip",
-    "fx": [
-     "shake"
-    ],
-    "acts": {
-     "pip": {
-      "at": [
-       1.5,
-       0
-      ],
-      "face": "cam",
-      "expr": "proud"
-     }
-    },
-    "stickers": [
-     {
-      "text": "18 FT",
-      "color": "#ffd21f",
-      "w": 4
-     }
-    ]
-   },
-   {
-    "line": 4,
-    "cam": "low",
-    "on": "pip",
-    "acts": {
-     "pip": {
-      "at": [
-       1.5,
-       0
-      ],
-      "face": "cam",
-      "expr": "smug"
-     }
-    },
-    "stickers": [
-     {
-      "text": "6 FT NECK",
-      "color": "#ffffff",
-      "w": 2
-     }
-    ]
-   },
-   {
-    "line": 5,
-    "cam": "close",
-    "on": "me",
-    "fx": [
-     "zoom"
-    ],
-    "acts": {
-     "me": {
-      "at": "far_l",
-      "expr": "suspicious"
-     }
-    }
-   },
-   {
-    "line": 6,
-    "cam": "crane",
-    "on": "pip",
-    "acts": {
-     "pip": {
-      "at": [
-       1.5,
-       0
-      ],
-      "face": "cam",
-      "expr": "smile"
-     }
-    },
-    "stickers": [
-     {
-      "text": "7",
-      "color": "#ffd21f",
-      "w": 4
-     }
-    ]
-   },
-   {
-    "line": 6,
-    "w": 6,
-    "cam": "medium",
-    "on": "me",
-    "acts": {
-     "me": {
-      "at": "far_l",
-      "pose": "point",
-      "expr": "shocked"
-     }
-    },
-    "stickers": [
-     {
-      "text": "7",
-      "color": "#ffd21f",
-      "w": 8
-     }
-    ]
-   },
-   {
-    "line": 7,
-    "cam": "pull",
-    "on": "pip",
-    "acts": {
-     "pip": {
-      "at": [
-       1.5,
-       0
-      ],
-      "neck": 11,
-      "grow": true,
-      "face": "cam",
-      "expr": "grin"
-     }
-    }
-   },
-   {
-    "line": 8,
-    "cam": "medium",
-    "on": "pip",
-    "acts": {
-     "pip": {
-      "at": [
-       1.5,
-       0
-      ],
-      "face": "cam",
-      "prop": "heart",
-      "pose": "hold",
-      "expr": "love"
-     }
-    },
-    "stickers": [
-     {
-      "text": "25 LB",
-      "color": "#ff5a4a",
-      "w": 3
-     }
-    ]
-   },
-   {
-    "line": 9,
-    "cam": "close",
-    "on": "pip",
-    "acts": {
-     "pip": {
-      "at": [
-       1.5,
-       0
-      ],
-      "face": "cam",
-      "prop": "",
-      "expr": "grin",
-      "talk": true
-     }
-    },
-    "stickers": [
-     {
-      "text": "20 IN",
-      "color": "#ffffff",
-      "w": 6
-     }
-    ]
-   },
-   {
-    "line": 10,
-    "set": "square",
-    "cam": "low",
-    "on": "mayor",
-    "crowd": {
-     "mood": "watch",
-     "expr": "suspicious"
-    },
-    "acts": {
-     "mayor": {
-      "at": "c",
-      "expr": "smug",
-      "pose": "point",
-      "talk": true
-     }
-    }
-   },
-   {
-    "line": 11,
-    "set": "street",
-    "cam": "crane",
-    "on": "mayor",
-    "acts": {
-     "mayor": {
-      "at": "c",
-      "lift": 9,
-      "expr": "angry",
-      "pose": "crossed"
-     },
-     "pip": {
-      "at": [
-       3,
-       -2
-      ],
-      "tint": "#e8b04a",
-      "neck": 11,
-      "face": "cam",
-      "expr": "smug"
-     }
-    }
-   },
-   {
-    "line": 12,
-    "cam": "close",
-    "on": "me",
-    "acts": {
-     "me": {
-      "at": "l",
-      "scale": 0.82,
-      "expr": "wink",
-      "talk": true
-     }
-    }
-   }
-  ]
- },
- {
   "id": "ten-words",
   "format": "rule",
   "title": "In {TOWN}, You Only Get 10 Words A Day 🤐 #shorts",
@@ -3603,8 +3252,11 @@
     "props": [
      {
       "name": "tree",
-      "at": "c",
-      "scale": 1.5
+      "at": [
+       -7,
+       -9
+      ],
+      "scale": 1.4
      }
     ],
     "acts": {
@@ -3654,7 +3306,7 @@
     "on": "dad",
     "acts": {
      "dad": {
-      "at": "door",
+      "at": "c",
       "prop": "shovel",
       "pose": "hold",
       "expr": "proud",
@@ -3724,7 +3376,10 @@
       "color": "#ff5a4a",
       "w": 3
      }
-    ]
+    ],
+    "crowd": {
+     "mood": "hidden"
+    }
    },
    {
     "line": 6,
@@ -4258,11 +3913,11 @@
    {
     "line": 2,
     "set": "street",
-    "cam": "medium",
+    "cam": "wide",
     "on": "sis",
     "acts": {
      "sis": {
-      "at": "door",
+      "at": "c",
       "scale": 1.7,
       "pose": "bow",
       "prop": "book",
@@ -5267,8 +4922,11 @@
     "props": [
      {
       "name": "gift",
-      "at": "c",
-      "scale": 3
+      "at": [
+       4.5,
+       -4
+      ],
+      "scale": 1.3
      }
     ]
    },
