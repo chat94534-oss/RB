@@ -1,0 +1,37 @@
+{
+ "id": "gravity-double", "format": "whatif",
+ "title": "What If Gravity Got Twice As Strong In {TOWN}? 🪨 #shorts",
+ "description": "What if gravity in {TOWN} suddenly doubled? Getting out of bed became an Olympic sport.",
+ "tags": ["what if", "gravity", "funny story", "animation"],
+ "keys": ["gravity", "twice", "double", "heavy", "bed"],
+ "lines": [
+  "What if gravity got twice as strong in {TOWN}?",
+  "Everything would weigh double. Including you.",
+  "Getting out of bed became an Olympic sport.",
+  "Dad tried to lift his coffee. He needed both hands.",
+  "Basketball got really boring. Nobody could jump.",
+  "The bully tried to throw a ball at me. It went two feet.",
+  "Grandma was the only one who loved it.",
+  "She finally had an excuse to sit all day.",
+  "Then the mayor made a new law.",
+  "Everybody has to be carried by someone stronger.",
+  "The cop carried twelve people to work.",
+  "Would you rather be twice as heavy or twice as light?"
+ ],
+ "shots": [
+  {"line": 0, "set": "square", "cam": "wide", "fx": ["shake"], "crowd": {"mood": "shocked"}, "acts": {"me": {"at": "c", "expr": "shocked", "pose": "fall"}}},
+  {"line": 0, "w": 4, "cam": "close", "on": "me", "acts": {"me": {"at": "c", "expr": "dizzy"}}, "stickers": [{"text": "x2", "color": "#ffd21f", "w": 5}]},
+  {"line": 1, "cam": "medium", "on": "pip", "acts": {"pip": {"at": "c", "pose": "shiver", "expr": "worried", "talk": true}}},
+  {"line": 2, "set": "home", "cam": "medium", "on": "me", "acts": {"me": {"at": "couch", "pose": "fall", "expr": "sleepy"}}, "stickers": [{"text": "GOLD?", "color": "#ffd21f", "w": 4}]},
+  {"line": 3, "cam": "close", "on": "dad", "acts": {"dad": {"at": "kitchen", "prop": "cup", "pose": "hold", "expr": "angry"}}},
+  {"line": 4, "set": "park", "cam": "wide", "crowd": {"mood": "idle", "expr": "bored"}, "acts": {"pip": {"at": "c", "prop": "ball", "pose": "hold", "expr": "bored"}}},
+  {"line": 5, "set": "street", "cam": "two", "on": "bully", "with": "me", "acts": {"bully": {"at": "l", "prop": "ball", "pose": "hold", "expr": "angry"}, "me": {"at": "r", "expr": "smug"}}},
+  {"line": 5, "w": 8, "cam": "close", "on": "bully", "acts": {"bully": {"at": "l", "prop": "", "expr": "shocked"}}, "stickers": [{"text": "2 FT", "color": "#ffffff", "w": 9}]},
+  {"line": 6, "set": "home", "cam": "medium", "on": "grandma", "acts": {"grandma": {"at": "couch", "pose": "sit", "expr": "love"}}},
+  {"line": 7, "cam": "close", "on": "grandma", "acts": {"grandma": {"at": "couch", "expr": "smug", "talk": true}}},
+  {"line": 8, "set": "square", "cam": "low", "on": "mayor", "acts": {"mayor": {"at": "c", "prop": "megaphone", "pose": "hold", "expr": "proud", "talk": true}}},
+  {"line": 9, "cam": "wide", "crowd": {"mood": "shocked"}, "acts": {"mayor": {"at": "c", "pose": "point", "expr": "smug"}}},
+  {"line": 10, "set": "street", "cam": "low", "on": "cop", "fx": ["zoom"], "acts": {"cop": {"at": "c", "pose": "arms_up", "expr": "dizzy"}}, "stickers": [{"text": "12", "color": "#ffd21f", "w": 3}]},
+  {"line": 11, "cam": "close", "on": "me", "acts": {"me": {"at": "r", "expr": "wink", "talk": true}}}
+ ]
+}

@@ -6812,5 +6812,538 @@
     }
    }
   ]
+ },
+ {
+  "id": "birthday-age",
+  "format": "rule",
+  "title": "In {TOWN}, You Age Backwards On Your Birthday 🎂 #shorts",
+  "description": "In {TOWN}, every birthday makes you one year younger. Grandma is about to be a baby.",
+  "tags": [
+   "birthday",
+   "age",
+   "funny story",
+   "animation",
+   "town rules"
+  ],
+  "keys": [
+   "birthday",
+   "younger",
+   "eighty",
+   "one",
+   "year"
+  ],
+  "lines": [
+   "In {TOWN}, every birthday makes you one year younger.",
+   "Babies are born old and slowly get younger.",
+   "My teacher is turning thirty. Last year she was thirty-one.",
+   "But Grandma is the scary one.",
+   "She just turned eighty. Going down.",
+   "She asked for one thing this year.",
+   "No candles. Not a single one.",
+   "Because every candle you blow out takes away another year.",
+   "Then my little sister brought the cake.",
+   "With eighty candles on it.",
+   "Grandma blew them out by accident.",
+   "Now Grandma is in my class.",
+   "Would you want to get younger every year?"
+  ],
+  "shots": [
+   {
+    "line": 0,
+    "set": "home",
+    "cam": "wide",
+    "fx": [
+     "confetti"
+    ],
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "smile",
+      "pose": "cheer"
+     }
+    }
+   },
+   {
+    "line": 0,
+    "w": 5,
+    "cam": "close",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "smug",
+      "talk": true
+     }
+    },
+    "stickers": [
+     {
+      "text": "-1",
+      "color": "#ffd21f",
+      "w": 6
+     }
+    ]
+   },
+   {
+    "line": 1,
+    "set": "park",
+    "cam": "medium",
+    "on": "king",
+    "acts": {
+     "king": {
+      "at": "c",
+      "expr": "sleepy",
+      "pose": "sit"
+     }
+    }
+   },
+   {
+    "line": 2,
+    "set": "school",
+    "cam": "medium",
+    "on": "teacher",
+    "board": "31 -> 30",
+    "acts": {
+     "teacher": {
+      "at": "teacher",
+      "expr": "proud",
+      "pose": "point",
+      "talk": true
+     }
+    }
+   },
+   {
+    "line": 3,
+    "set": "home",
+    "cam": "low",
+    "on": "grandma",
+    "fx": [
+     "redalert"
+    ],
+    "acts": {
+     "grandma": {
+      "at": "couch",
+      "expr": "suspicious",
+      "pose": "crossed"
+     }
+    }
+   },
+   {
+    "line": 4,
+    "cam": "close",
+    "on": "grandma",
+    "acts": {
+     "grandma": {
+      "at": "couch",
+      "expr": "smug",
+      "talk": true
+     }
+    },
+    "stickers": [
+     {
+      "text": "80",
+      "color": "#ffffff",
+      "w": 3
+     }
+    ]
+   },
+   {
+    "line": 5,
+    "cam": "two",
+    "on": "grandma",
+    "with": "me",
+    "acts": {
+     "grandma": {
+      "at": "l",
+      "expr": "worried",
+      "pose": "point"
+     },
+     "me": {
+      "at": "r",
+      "expr": "suspicious"
+     }
+    }
+   },
+   {
+    "line": 6,
+    "cam": "close",
+    "on": "grandma",
+    "acts": {
+     "grandma": {
+      "at": "l",
+      "expr": "angry",
+      "talk": true
+     }
+    },
+    "stickers": [
+     {
+      "text": "NO!",
+      "color": "#ff5a4a",
+      "w": 0
+     }
+    ]
+   },
+   {
+    "line": 7,
+    "cam": "medium",
+    "on": "grandma",
+    "acts": {
+     "grandma": {
+      "at": "l",
+      "expr": "nervous",
+      "pose": "shrug"
+     }
+    }
+   },
+   {
+    "line": 8,
+    "cam": "medium",
+    "on": "sis",
+    "acts": {
+     "sis": {
+      "at": "kitchen",
+      "prop": "cake",
+      "pose": "hold",
+      "expr": "grin"
+     }
+    }
+   },
+   {
+    "line": 9,
+    "cam": "close",
+    "on": "sis",
+    "fx": [
+     "zoom"
+    ],
+    "acts": {
+     "sis": {
+      "at": "kitchen",
+      "expr": "proud"
+     }
+    },
+    "stickers": [
+     {
+      "text": "80",
+      "color": "#ffd21f",
+      "w": 1
+     }
+    ]
+   },
+   {
+    "line": 10,
+    "cam": "wide",
+    "fx": [
+     "flash",
+     "shake"
+    ],
+    "acts": {
+     "grandma": {
+      "at": "c",
+      "scale": 0.8,
+      "grow": true,
+      "expr": "shocked",
+      "pose": "arms_up"
+     },
+     "sis": {
+      "at": "kitchen",
+      "expr": "shocked"
+     }
+    }
+   },
+   {
+    "line": 11,
+    "set": "school",
+    "cam": "two",
+    "on": "grandma",
+    "with": "me",
+    "acts": {
+     "grandma": {
+      "at": "l",
+      "scale": 0.8,
+      "prop": "backpack",
+      "pose": "hold",
+      "expr": "grin"
+     },
+     "me": {
+      "at": "r",
+      "expr": "shocked"
+     }
+    }
+   },
+   {
+    "line": 12,
+    "cam": "close",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "r",
+      "expr": "wink",
+      "talk": true
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "gravity-double",
+  "format": "whatif",
+  "title": "What If Gravity Got Twice As Strong In {TOWN}? 🪨 #shorts",
+  "description": "What if gravity in {TOWN} suddenly doubled? Getting out of bed became an Olympic sport.",
+  "tags": [
+   "what if",
+   "gravity",
+   "funny story",
+   "animation"
+  ],
+  "keys": [
+   "gravity",
+   "twice",
+   "double",
+   "heavy",
+   "bed"
+  ],
+  "lines": [
+   "What if gravity got twice as strong in {TOWN}?",
+   "Everything would weigh double. Including you.",
+   "Getting out of bed became an Olympic sport.",
+   "Dad tried to lift his coffee. He needed both hands.",
+   "Basketball got really boring. Nobody could jump.",
+   "The bully tried to throw a ball at me. It went two feet.",
+   "Grandma was the only one who loved it.",
+   "She finally had an excuse to sit all day.",
+   "Then the mayor made a new law.",
+   "Everybody has to be carried by someone stronger.",
+   "The cop carried twelve people to work.",
+   "Would you rather be twice as heavy or twice as light?"
+  ],
+  "shots": [
+   {
+    "line": 0,
+    "set": "square",
+    "cam": "wide",
+    "fx": [
+     "shake"
+    ],
+    "crowd": {
+     "mood": "shocked"
+    },
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "shocked",
+      "pose": "fall"
+     }
+    }
+   },
+   {
+    "line": 0,
+    "w": 4,
+    "cam": "close",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "dizzy"
+     }
+    },
+    "stickers": [
+     {
+      "text": "x2",
+      "color": "#ffd21f",
+      "w": 5
+     }
+    ]
+   },
+   {
+    "line": 1,
+    "cam": "medium",
+    "on": "pip",
+    "acts": {
+     "pip": {
+      "at": "c",
+      "pose": "shiver",
+      "expr": "worried",
+      "talk": true
+     }
+    }
+   },
+   {
+    "line": 2,
+    "set": "home",
+    "cam": "medium",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "couch",
+      "pose": "fall",
+      "expr": "sleepy"
+     }
+    },
+    "stickers": [
+     {
+      "text": "GOLD?",
+      "color": "#ffd21f",
+      "w": 4
+     }
+    ]
+   },
+   {
+    "line": 3,
+    "cam": "close",
+    "on": "dad",
+    "acts": {
+     "dad": {
+      "at": "kitchen",
+      "prop": "cup",
+      "pose": "hold",
+      "expr": "angry"
+     }
+    }
+   },
+   {
+    "line": 4,
+    "set": "park",
+    "cam": "wide",
+    "crowd": {
+     "mood": "idle",
+     "expr": "bored"
+    },
+    "acts": {
+     "pip": {
+      "at": "c",
+      "prop": "ball",
+      "pose": "hold",
+      "expr": "bored"
+     }
+    }
+   },
+   {
+    "line": 5,
+    "set": "street",
+    "cam": "two",
+    "on": "bully",
+    "with": "me",
+    "acts": {
+     "bully": {
+      "at": "l",
+      "prop": "ball",
+      "pose": "hold",
+      "expr": "angry"
+     },
+     "me": {
+      "at": "r",
+      "expr": "smug"
+     }
+    }
+   },
+   {
+    "line": 5,
+    "w": 8,
+    "cam": "close",
+    "on": "bully",
+    "acts": {
+     "bully": {
+      "at": "l",
+      "prop": "",
+      "expr": "shocked"
+     }
+    },
+    "stickers": [
+     {
+      "text": "2 FT",
+      "color": "#ffffff",
+      "w": 9
+     }
+    ]
+   },
+   {
+    "line": 6,
+    "set": "home",
+    "cam": "medium",
+    "on": "grandma",
+    "acts": {
+     "grandma": {
+      "at": "couch",
+      "pose": "sit",
+      "expr": "love"
+     }
+    }
+   },
+   {
+    "line": 7,
+    "cam": "close",
+    "on": "grandma",
+    "acts": {
+     "grandma": {
+      "at": "couch",
+      "expr": "smug",
+      "talk": true
+     }
+    }
+   },
+   {
+    "line": 8,
+    "set": "square",
+    "cam": "low",
+    "on": "mayor",
+    "acts": {
+     "mayor": {
+      "at": "c",
+      "prop": "megaphone",
+      "pose": "hold",
+      "expr": "proud",
+      "talk": true
+     }
+    }
+   },
+   {
+    "line": 9,
+    "cam": "wide",
+    "crowd": {
+     "mood": "shocked"
+    },
+    "acts": {
+     "mayor": {
+      "at": "c",
+      "pose": "point",
+      "expr": "smug"
+     }
+    }
+   },
+   {
+    "line": 10,
+    "set": "street",
+    "cam": "low",
+    "on": "cop",
+    "fx": [
+     "zoom"
+    ],
+    "acts": {
+     "cop": {
+      "at": "c",
+      "pose": "arms_up",
+      "expr": "dizzy"
+     }
+    },
+    "stickers": [
+     {
+      "text": "12",
+      "color": "#ffd21f",
+      "w": 3
+     }
+    ]
+   },
+   {
+    "line": 11,
+    "cam": "close",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "r",
+      "expr": "wink",
+      "talk": true
+     }
+    }
+   }
+  ]
  }
 ]
