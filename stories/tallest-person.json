@@ -1,0 +1,37 @@
+{
+ "id": "tallest-person", "format": "size",
+ "title": "How Tall Was The Tallest Person Ever, Next To You? 📏 #shorts",
+ "description": "The tallest person ever measured, lined up next to the people of {TOWN}.",
+ "tags": ["size comparison", "tallest person", "height", "facts", "animation"],
+ "keys": ["four", "six", "seven", "eight", "eleven", "thirty-seven", "twenty-two"],
+ "lines": [
+  "How tall was the tallest person who ever lived?",
+  "This is me. I'm four foot six.",
+  "My dad is a normal six feet.",
+  "The tallest basketball players are about seven foot six.",
+  "But the tallest person ever measured was Robert Wadlow.",
+  "Eight feet, eleven inches.",
+  "He wore shoes in size thirty-seven.",
+  "He had to duck through every door he ever walked through.",
+  "And doctors say he was still growing at twenty-two.",
+  "Back in {TOWN}, the mayor says he's taller.",
+  "He's standing on a box.",
+  "How tall are you next to him?"
+ ],
+ "shots": [
+  {"line": 0, "set": "stage", "cam": "low", "on": "teacher", "crowd": {"mood": "hidden"}, "acts": {"teacher": {"at": "c", "scale": 1.65, "expr": "smile"}}},
+  {"line": 0, "w": 4, "cam": "crane", "on": "teacher", "acts": {"teacher": {"at": "c", "expr": "proud"}}, "stickers": [{"text": "???", "color": "#ffd21f"}]},
+  {"line": 1, "cam": "medium", "on": "me", "acts": {"me": {"at": "far_l", "scale": 0.82, "expr": "grin", "pose": "wave"}}, "stickers": [{"text": "4'6\"", "color": "#ffffff", "w": 4}]},
+  {"line": 2, "cam": "two", "on": "me", "with": "dad", "acts": {"me": {"at": "far_l"}, "dad": {"at": [-7, 0], "scale": 1.1, "expr": "smile", "face": "cam"}}, "stickers": [{"text": "6'0\"", "color": "#ffffff", "w": 4}]},
+  {"line": 3, "cam": "two", "on": "dad", "with": "cop", "acts": {"me": {"at": "far_l"}, "dad": {"at": [-7, 0], "face": "cam"}, "cop": {"at": [-3, 0], "scale": 1.38, "prop": "ball", "pose": "hold", "expr": "smug", "face": "cam"}}, "stickers": [{"text": "7'6\"", "color": "#ffffff", "w": 7}]},
+  {"line": 4, "cam": "wide", "acts": {"me": {"at": "far_l", "expr": "awe"}, "dad": {"at": [-7, 0], "face": "cam", "expr": "awe"}, "cop": {"at": [-3, 0], "expr": "awe", "face": "cam"}, "teacher": {"at": [2.5, 0], "expr": "smile", "face": "cam"}}},
+  {"line": 5, "cam": "low", "on": "teacher", "fx": ["shake"], "acts": {"teacher": {"at": [2.5, 0], "expr": "proud", "face": "cam"}}, "stickers": [{"text": "8'11\"", "color": "#ffd21f"}]},
+  {"line": 5, "w": 2, "cam": "pull", "on": "teacher", "acts": {"me": {"at": "far_l", "expr": "shocked"}, "dad": {"at": [-7, 0], "face": "cam", "expr": "shocked"}, "cop": {"at": [-3, 0], "face": "cam", "expr": "shocked"}, "teacher": {"at": [2.5, 0], "expr": "smile", "face": "cam"}}},
+  {"line": 6, "cam": "low", "on": "teacher", "acts": {"teacher": {"at": "c", "expr": "grin", "pose": "point"}}, "stickers": [{"text": "SIZE 37", "color": "#ffffff", "w": 4}]},
+  {"line": 7, "set": "home", "cam": "medium", "on": "teacher", "acts": {"teacher": {"at": "door", "pose": "bow", "expr": "nervous", "face": "cam"}}},
+  {"line": 8, "set": "stage", "cam": "crane", "on": "teacher", "acts": {"teacher": {"at": "c", "scale": 1.75, "grow": true, "expr": "awe"}}, "stickers": [{"text": "STILL", "color": "#ffd21f", "w": 4}, {"text": "GROWING", "color": "#ffd21f", "w": 5}]},
+  {"line": 9, "set": "square", "cam": "low", "on": "mayor", "crowd": {"mood": "watch", "expr": "suspicious"}, "acts": {"mayor": {"at": "c", "expr": "smug", "pose": "point", "talk": true}}},
+  {"line": 10, "cam": "pull", "on": "mayor", "fx": ["zoom"], "acts": {"mayor": {"at": "c", "lift": 3, "expr": "smug", "pose": "crossed"}}, "props": [{"name": "gift", "at": [0, 0], "scale": 1.6}], "crowd": {"mood": "laugh"}},
+  {"line": 11, "cam": "close", "on": "me", "acts": {"me": {"at": "l", "scale": 0.82, "expr": "wink", "talk": true}}}
+ ]
+}

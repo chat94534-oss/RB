@@ -1,0 +1,42 @@
+{
+ "id": "no-sleep", "format": "science",
+ "title": "What Happens To Your Body If You Stop Sleeping? 😵 #shorts",
+ "description": "Real science of staying awake, starring Pip from {TOWN}.",
+ "tags": ["science", "sleep", "facts", "what happens if", "animation"],
+ "keys": ["one", "two", "three", "microsleeps", "eleven", "fourteen", "9:15"],
+ "lines": [
+  "What happens to your body if you stop sleeping?",
+  "After one sleepless night, your reactions get as slow as someone who's had a few drinks.",
+  "After two days, your brain starts falling asleep for seconds at a time.",
+  "You don't even notice. Scientists call them microsleeps.",
+  "After three days, some people start seeing things that aren't there.",
+  "In 1964, a student named Randy Gardner stayed awake for eleven days.",
+  "By the end, he struggled to remember simple words.",
+  "Then he slept for fourteen hours, and he was fine.",
+  "So please, don't try it.",
+  "In {TOWN}, Pip tried it anyway.",
+  "He made it to 9:15 p.m.",
+  "How long could you stay awake?"
+ ],
+ "shots": [
+  {"line": 0, "set": "home", "cam": "medium", "on": "pip", "fx": ["night"], "crowd": {"mood": "hidden"}, "acts": {"pip": {"at": "couch", "pose": "sit", "expr": "suspicious", "prop": "cup"}}},
+  {"line": 0, "w": 4, "cam": "close", "on": "pip", "fx": ["night"], "acts": {"pip": {"at": "couch", "pose": "sit", "expr": "nervous"}}},
+  {"line": 1, "set": "street", "cam": "medium", "on": "pip", "acts": {"pip": {"at": "c", "prop": "", "pose": "walk", "expr": "sleepy"}}, "stickers": [{"text": "DAY 1", "color": "#ffffff"}]},
+  {"line": 1, "w": 6, "cam": "two", "on": "pip", "with": "cop", "fx": ["shake"], "acts": {"pip": {"at": "l", "pose": "fall", "expr": "dizzy"}, "cop": {"at": "r", "expr": "shocked", "pose": "scared"}}, "crowd": {"mood": "watch"}},
+  {"line": 2, "set": "school", "cam": "medium", "on": "pip", "crowd": {"mood": "idle"}, "acts": {"pip": {"at": "desk2", "pose": "sit", "expr": "sleepy"}}, "stickers": [{"text": "DAY 2", "color": "#ffffff"}]},
+  {"line": 2, "w": 8, "cam": "close", "on": "pip", "acts": {"pip": {"at": "desk2", "pose": "sit", "expr": "sleepy"}}, "stickers": [{"text": "ZZ", "color": "#ffffff", "w": 10}]},
+  {"line": 3, "cam": "close", "on": "pip", "fx": ["zoom"], "acts": {"pip": {"at": "desk2", "pose": "sit", "expr": "shocked"}}},
+  {"line": 3, "w": 4, "cam": "medium", "on": "teacher", "board": "MICROSLEEPS", "acts": {"teacher": {"at": "board", "pose": "point", "expr": "proud", "talk": true}}},
+  {"line": 4, "set": "park", "cam": "medium", "on": "pip", "fx": ["slowpush"], "crowd": {"mood": "hidden"}, "acts": {"pip": {"at": "c", "expr": "dizzy", "pose": "idle"}}, "stickers": [{"text": "DAY 3", "color": "#ffffff"}]},
+  {"line": 4, "w": 6, "cam": "two", "on": "pip", "with": "king", "fx": ["hearts"], "acts": {"pip": {"at": "l", "expr": "awe"}, "king": {"at": "r", "tint": "ghost", "pose": "dance", "expr": "grin"}}},
+  {"line": 5, "set": "stage", "cam": "medium", "on": "me", "acts": {"me": {"at": "c", "expr": "proud", "pose": "point", "talk": true}}, "stickers": [{"text": "1964", "color": "#ffd21f", "w": 1}]},
+  {"line": 5, "w": 8, "cam": "close", "on": "me", "acts": {"me": {"at": "c", "expr": "awe"}}, "stickers": [{"text": "11 DAYS", "color": "#ffd21f", "w": 10}]},
+  {"line": 6, "cam": "medium", "on": "me", "acts": {"me": {"at": "c", "expr": "dizzy", "pose": "think"}}, "stickers": [{"text": "UHH...", "color": "#ffffff", "w": 4}]},
+  {"line": 7, "set": "home", "cam": "top", "on": "me", "fx": ["night"], "acts": {"me": {"at": "couch", "pose": "fall", "expr": "sleepy"}}, "stickers": [{"text": "14 HRS", "color": "#ffffff", "w": 4}]},
+  {"line": 7, "w": 8, "cam": "medium", "on": "me", "acts": {"me": {"at": "c", "pose": "cheer", "expr": "grin"}}},
+  {"line": 8, "cam": "close", "on": "mom", "fx": ["redalert"], "acts": {"mom": {"at": "c", "pose": "point", "expr": "angry", "talk": true}}, "stickers": [{"text": "NO!", "color": "#ff5a4a", "w": 3}]},
+  {"line": 9, "set": "square", "cam": "low", "on": "pip", "crowd": {"mood": "watch"}, "acts": {"pip": {"at": "c", "pose": "arms_up", "expr": "proud", "talk": true}}, "stickers": [{"text": "DAY 1", "color": "#ffd21f"}]},
+  {"line": 10, "cam": "push", "on": "pip", "fx": ["night"], "crowd": {"mood": "sleep"}, "acts": {"pip": {"at": "c", "pose": "fall", "expr": "sleepy"}}, "stickers": [{"text": "9:15 PM", "color": "#ffffff", "w": 3}]},
+  {"line": 11, "cam": "close", "on": "me", "fx": ["night"], "acts": {"me": {"at": "l", "expr": "wink", "talk": true}}}
+ ]
+}

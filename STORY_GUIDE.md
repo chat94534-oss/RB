@@ -1,0 +1,67 @@
+# Town story guide (for whoever refills topics.json)
+
+Every video is one entry in `topics.json`: the narration lines plus a shot plan. The renderer
+(`town/`) turns it into a 1080x1920 Short with the recurring cast, word-by-word captions,
+an original music bed and sound effects. Narration is edge-tts `en-US-JennyNeural` at +55% / +30Hz
+(about 300 words per minute).
+
+The town's name is never written in this repo: write `{TOWN}` and it is filled in at render time from the
+`TOWN_NAME` secret.
+
+## Formats (rotated by `make_video.py`: rule, whatif, rule, size, rule, science)
+| format | opener | shape |
+|---|---|---|
+| `rule` | "In {TOWN}, [one visual rule]." | rule, 2-3 townsfolk living with it, "except me / my mom", it goes wrong, twist, question |
+| `whatif` | "What if [everyday thing] happened in {TOWN}?" | the change, 3 escalating consequences, a twist, "would you...?" |
+| `science` | "What happens if [real science question]?" (true science, told with the cast) | 3-4 real facts staged as scenes, a surprising last fact, a question |
+| `size` | "How big is [thing] next to [the cast]?" | 4-6 comparisons on the `stage` set (scale up), the last one huge, a question |
+
+Script rules (from the Dec 15 analysis of top "In this town" Shorts):
+- 30-40 s: about 120-150 words over 12-18 lines. Hard cap 45 s.
+- The first words state the rule or the question. No intro.
+- Prefer rules with a number, an age or a time ("at 13", "every Tuesday", "3 times").
+- Each line gets its own shot, and long lines get two or three (a cut every 1-1.5 s).
+- The last line ends on a twist or a question with a clear choice. Never end on a plain description.
+- Avoid saturated rules: huss/partying, dancing on your name, "pick one power at 13", name-said-3-times.
+- Title: "In {TOWN}, [Rule] [one emoji] #shorts" in title case. Never use "Roblox".
+- Use the recurring cast so the channel reads as a show.
+
+## Plan fields
+```json
+{ "id": "kebab-id", "format": "rule", "title": "...", "description": "one line", "tags": ["..."],
+  "keys": ["words to caption in yellow"],
+  "lines": ["one narration sentence per line"],
+  "shots": [ { "line": 0, "w": 0, "set": "square", "cam": "wide", "on": "me", "with": "pip",
+               "acts": { "me": { "at": "l", "expr": "smug", "pose": "point", "talk": true } },
+               "crowd": { "mood": "watch" }, "stickers": [ { "text": "+1", "color": "#ffd21f", "w": 3 } ],
+               "fx": ["shake"], "board": "TEXT ON THE CHALKBOARD", "props": [ { "name": "cake", "at": "c" } ] } ] }
+```
+- A shot starts on word `w` (0-based) of narration line `line`. Shots must be in order.
+- `set` carries over to later shots until it changes. Sets and their spots:
+  - `square`: c l r back front hall bakery candy far_l far_r fountain (the town hall, the bakery and the candy shop)
+  - `street`: c l r door road far_l far_r car
+  - `school` (classroom): c board teacher desk1-desk6 l r door. `board` sets the chalkboard text.
+  - `home` (living room and kitchen): c couch kitchen table door l r tv
+  - `park`: c l r bench slide pond far_l far_r back
+  - `shop`: c counter aisle l r door
+  - `stage` (plain orange studio, for size comparisons): c l r back far_l far_r
+  - `at` can also be `[x, z]` in set coordinates (characters are about 5.4 units tall).
+- Cast ids: `me` (the narrator, yellow shirt), `pip` (best friend, blue cap), `mom`, `dad`, `sis`, `grandma`,
+  `mayor` (top hat), `teacher`, `baker`, `bully`, `cop`, `king`.
+  A character appears in a shot only if it is `on`, `with` or listed in `acts`.
+- `cam`: wide, drone, medium, close, two (on + with), ots (over with's shoulder onto on), low (hero/tall),
+  crane (rises from face to top: tall things), pull (close to wide), push (wide to close), top, pov.
+- `acts` per character: `at`, `expr`, `pose`, `talk`, `face` ("cam", "away" or a cast id).
+  These persist into later shots until changed: `scale` (1 = normal, 0.25 tiny, 3 giant), `neck` (extra neck
+  length), `stack` (number of blocks on the head) + `stackColor`, `tint` (whole-body colour, null to clear),
+  `prop`. Add `"grow": true` to animate a change over the shot.
+- `expr`: neutral smile smug grin suspicious proud shocked awe nervous bored wink worried angry sad cry sleepy love dizzy
+- `pose`: idle wave arms_up cheer point shrug facepalm think run walk sit fall dance hug hold crossed scared shiver jump bow sneak float spin
+- `prop` (held): phone book cake candy ball umbrella money trophy flower gift icecream pizza cup sword wand balloon broom
+  megaphone clipboard burger donut key clock heart backpack lamp shovel fish, or `sign:TEXT`
+- `crowd.mood`: walk idle watch cheer shocked laugh scared run frozen dance sleep hidden. Crowd extras can also get
+  `stack` / `scale` / `neck` as [min, max] ranges, `tint`, `prop` and `expr` (for "everyone in town has...").
+- `stickers`: short pop-up text (8 characters or fewer reads best), timed to word `w`.
+- `fx`: shake flash zoom lava night rain snow confetti redalert slowpush freeze hearts
+
+Check a plan locally without TTS: `python make_video.py --no-upload --plan p.json --words w.json`.

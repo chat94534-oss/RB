@@ -1,0 +1,83 @@
+name: post
+on:
+  schedule:
+    # One generation run builds the day's videos and hands them to YouTube's scheduler (publishAt).
+    # Two later runs only catch up if the first one was dropped. Times are UTC.
+    - cron: "0 14 * * *"
+    - cron: "0 17 * * *"
+    - cron: "30 20 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "fill-day (schedule today), test (build one, no upload) or now (post now)"
+        default: "fill-day"
+      count:
+        description: "how many to post when mode=now"
+        default: "1"
+
+concurrency:
+  group: post
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: town/package-lock.json
+      - name: install ffmpeg + fonts
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+      - name: install deps
+        run: |
+          pip install -q -r requirements.txt
+          cd town && npm ci --no-audit --no-fund
+      - name: write secrets
+        env:
+          CLIENT_SECRET_JSON: ${{ secrets.CLIENT_SECRET_JSON }}
+          TOKEN_JSON: ${{ secrets.TOKEN_JSON }}
+        run: |
+          printf '%s' "$CLIENT_SECRET_JSON" > client_secret.json
+          printf '%s' "$TOKEN_JSON" > token.json
+      - name: build and schedule
+        env:
+          TOWN_NAME: ${{ secrets.TOWN_NAME }}
+          X264_PRESET: veryfast
+          PYTHONIOENCODING: utf-8
+          REDACT_LOGS: "1"
+        run: |
+          MODE="${{ github.event.inputs.mode || 'fill-day' }}"
+          if [ "$MODE" = "test" ]; then python make_video.py --no-upload
+          elif [ "$MODE" = "now" ]; then python make_video.py --count "${{ github.event.inputs.count || 1 }}"
+          else python make_video.py --fill-day; fi
+      - name: keep test video (test mode only, private to the repo's Actions page for 3 days)
+        if: github.event.inputs.mode == 'test'
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-video
+          path: out/*.mp4
+          retention-days: 3
+      - name: remove secrets
+        if: always()
+        run: rm -f client_secret.json token.json
+      - name: persist bank/state
+        if: always() && github.event.inputs.mode != 'test'
+        run: |
+          git config user.name "autopost"
+          git config user.email "autopost@users.noreply.github.com"
+          git add topics.json state.json logs/history.csv 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "state: $(date -u +%Y-%m-%d\ %H:%M) UTC [skip ci]"
+            git pull --rebase
+            git push
+          fi

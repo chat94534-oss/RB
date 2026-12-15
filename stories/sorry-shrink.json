@@ -1,0 +1,577 @@
+{
+ "id": "sorry-shrink",
+ "format": "rule",
+ "title": "In {TOWN}, Saying Sorry Makes You Shrink 😳 #shorts",
+ "keys": [
+  "sorry",
+  "shrink",
+  "inch",
+  "teacup",
+  "tall",
+  "pip"
+ ],
+ "lines": [
+  "In {TOWN}, every time you say sorry, you shrink.",
+  "Say it once, you lose an inch.",
+  "Grandma apologized to her cat for fifty years. Now she's the size of a teacup.",
+  "The mayor has never said sorry. He's eleven feet tall.",
+  "Everyone is careful. Except my best friend Pip.",
+  "Pip says sorry to everything. Doors. Chairs. Pigeons.",
+  "This morning he walked into a wall. \"Sorry,\" he said.",
+  "Now he's the size of my shoe.",
+  "So I made him a deal. One whole day without saying it.",
+  "He made it to lunch. Then the mayor stepped on him.",
+  "And the mayor said, \"Sorry.\"",
+  "The whole town went quiet.",
+  "The mayor shrank so fast his hat landed on Pip.",
+  "Now Pip is the mayor.",
+  "Which word would shrink you?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "square",
+   "cam": "wide",
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "nervous",
+     "talk": true
+    }
+   },
+   "crowd": {
+    "mood": "walk"
+   }
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "expr": "nervous",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 8,
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "scale": 0.8,
+     "grow": true,
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "-1",
+     "color": "#ff5a4a"
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "two",
+   "on": "baker",
+   "with": "me",
+   "acts": {
+    "baker": {
+     "at": "l",
+     "expr": "worried",
+     "talk": true,
+     "pose": "bow"
+    },
+    "me": {
+     "at": "r",
+     "expr": "smug"
+    }
+   }
+  },
+  {
+   "line": 1,
+   "w": 4,
+   "cam": "medium",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "at": "c",
+     "scale": 0.9,
+     "grow": true,
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "-1 INCH",
+     "color": "#ff5a4a"
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "set": "home",
+   "cam": "medium",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "couch",
+     "pose": "sit",
+     "expr": "worried",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 2,
+   "w": 6,
+   "cam": "close",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "couch",
+     "pose": "sit",
+     "expr": "sad",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "50 YEARS",
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "w": 8,
+   "cam": "low",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "table",
+     "scale": 0.2,
+     "expr": "smile",
+     "pose": "wave"
+    }
+   },
+   "props": [
+    {
+     "name": "cup",
+     "at": [
+      3.4,
+      -1
+     ],
+     "scale": 0.6
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "set": "square",
+   "cam": "low",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "scale": 2.2,
+     "expr": "smug",
+     "pose": "crossed"
+    }
+   },
+   "crowd": {
+    "mood": "watch"
+   }
+  },
+  {
+   "line": 3,
+   "w": 5,
+   "cam": "crane",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "crossed"
+    }
+   },
+   "stickers": [
+    {
+     "text": "11 FT",
+     "color": "#ffd21f"
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "drone",
+   "crowd": {
+    "mood": "walk",
+    "expr": "suspicious"
+   }
+  },
+  {
+   "line": 4,
+   "w": 3,
+   "cam": "two",
+   "on": "me",
+   "with": "pip",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "smile"
+    },
+    "pip": {
+     "at": "r",
+     "scale": 0.8,
+     "expr": "grin",
+     "pose": "wave"
+    }
+   }
+  },
+  {
+   "line": 5,
+   "set": "street",
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "door",
+     "expr": "nervous",
+     "pose": "bow",
+     "talk": true,
+     "face": "away"
+    }
+   }
+  },
+  {
+   "line": 5,
+   "w": 5,
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "nervous",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "SORRY!",
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "w": 6,
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "c",
+     "scale": 0.7,
+     "grow": true,
+     "expr": "nervous",
+     "pose": "bow",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 6,
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "door",
+     "pose": "walk",
+     "expr": "neutral",
+     "face": "away"
+    }
+   }
+  },
+  {
+   "line": 6,
+   "w": 6,
+   "cam": "close",
+   "on": "pip",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "pip": {
+     "at": "door",
+     "expr": "dizzy",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 6,
+   "w": 8,
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "door",
+     "scale": 0.25,
+     "grow": true,
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "-1",
+     "color": "#ff5a4a"
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "top",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe"
+    },
+    "pip": {
+     "at": [
+      1.6,
+      1.0
+     ],
+     "scale": 0.25,
+     "expr": "worried",
+     "pose": "wave"
+    }
+   }
+  },
+  {
+   "line": 8,
+   "set": "school",
+   "cam": "two",
+   "on": "me",
+   "with": "pip",
+   "board": "NO SORRY DAY",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "proud",
+     "pose": "point",
+     "talk": true
+    },
+    "pip": {
+     "at": [
+      -1.6,
+      -4
+     ],
+     "expr": "nervous"
+    }
+   }
+  },
+  {
+   "line": 8,
+   "w": 6,
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "arms_up"
+    }
+   },
+   "stickers": [
+    {
+     "text": "DEAL",
+     "color": "#7cf08a"
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "set": "square",
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "cheer"
+    }
+   },
+   "crowd": {
+    "mood": "watch"
+   }
+  },
+  {
+   "line": 9,
+   "w": 5,
+   "cam": "low",
+   "on": "mayor",
+   "with": "pip",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "mayor": {
+     "at": [
+      0.5,
+      2.5
+     ],
+     "pose": "walk",
+     "expr": "bored",
+     "face": "cam"
+    },
+    "pip": {
+     "at": [
+      0.2,
+      3.6
+     ],
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "cam": "close",
+   "on": "mayor",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "expr": "nervous",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "SORRY",
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "wide",
+   "fx": [
+    "freeze"
+   ],
+   "crowd": {
+    "mood": "frozen",
+    "expr": "shocked"
+   },
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "expr": "shocked"
+    },
+    "pip": {
+     "at": [
+      1.5,
+      1.5
+     ],
+     "expr": "awe"
+    }
+   }
+  },
+  {
+   "line": 12,
+   "cam": "pull",
+   "on": "mayor",
+   "fx": [
+    "flash"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "scale": 0.25,
+     "grow": true,
+     "expr": "shocked"
+    },
+    "pip": {
+     "at": [
+      1.5,
+      1.5
+     ],
+     "expr": "awe"
+    }
+   },
+   "crowd": {
+    "mood": "shocked"
+   }
+  },
+  {
+   "line": 12,
+   "w": 6,
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": [
+      1.5,
+      1.5
+     ],
+     "expr": "smug"
+    },
+    "mayor": {
+     "at": "c"
+    }
+   },
+   "stickers": [
+    {
+     "text": "HAT",
+     "color": "#ffd21f"
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "low",
+   "on": "pip",
+   "fx": [
+    "confetti"
+   ],
+   "acts": {
+    "pip": {
+     "at": "c",
+     "scale": 0.8,
+     "expr": "proud",
+     "pose": "cheer",
+     "prop": "trophy"
+    }
+   },
+   "crowd": {
+    "mood": "cheer"
+   }
+  },
+  {
+   "line": 14,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "talk": true
+    }
+   }
+  }
+ ],
+ "description": "In {TOWN}, every time you say sorry, you shrink. My best friend Pip says it to everything.",
+ "tags": [
+  "shrink",
+  "sorry",
+  "funny story",
+  "animation"
+ ]
+}
