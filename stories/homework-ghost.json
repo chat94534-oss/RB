@@ -1,0 +1,39 @@
+{
+ "id": "homework-ghost", "format": "rule",
+ "title": "In {TOWN}, Skip Homework And You Turn Invisible 👻 #shorts",
+ "description": "In {TOWN}, every skipped homework makes you a little more see-through. Pip went full ghost.",
+ "tags": ["homework", "invisible", "ghost", "funny story", "animation"],
+ "keys": ["homework", "invisible", "ghost", "seven", "days"],
+ "lines": [
+  "In {TOWN}, every time you skip your homework, you turn a little more see-through.",
+  "Skip one, you look a bit pale.",
+  "Skip a whole week, and you're a full ghost.",
+  "Teachers can see right through excuses here. Literally.",
+  "My best friend Pip thought this was amazing.",
+  "He skipped seven days in a row.",
+  "Full ghost. He walked through walls. Into the candy shop.",
+  "He didn't pay for anything.",
+  "But then, nobody could see him at his birthday party.",
+  "Everyone sang to an empty chair.",
+  "He did all his homework that night. Every page.",
+  "By morning, he was back.",
+  "Would you skip homework to be invisible?"
+ ],
+ "shots": [
+  {"line": 0, "set": "school", "cam": "wide", "board": "HOMEWORK DUE", "acts": {"teacher": {"at": "teacher", "expr": "suspicious"}, "pip": {"at": "desk3", "expr": "bored"}}},
+  {"line": 0, "w": 8, "cam": "close", "on": "pip", "acts": {"pip": {"at": "desk3", "tint": "ghost", "expr": "shocked"}}, "stickers": [{"text": "SKIP", "color": "#ff5a4a", "w": 0}]},
+  {"line": 1, "cam": "medium", "on": "pip", "acts": {"pip": {"at": "desk3", "tint": null, "expr": "nervous"}}},
+  {"line": 2, "cam": "medium", "on": "pip", "fx": ["flash"], "acts": {"pip": {"at": "desk3", "tint": "ghost", "pose": "float", "expr": "awe"}}, "stickers": [{"text": "BOO", "color": "#ffffff", "w": 5}]},
+  {"line": 3, "cam": "low", "on": "teacher", "acts": {"teacher": {"at": "teacher", "expr": "smug", "pose": "crossed", "talk": true}}},
+  {"line": 4, "set": "square", "cam": "two", "on": "pip", "with": "me", "acts": {"pip": {"at": "l", "tint": null, "pose": "cheer", "expr": "grin"}, "me": {"at": "r", "expr": "suspicious"}}},
+  {"line": 5, "set": "home", "cam": "medium", "on": "pip", "acts": {"pip": {"at": "couch", "pose": "sit", "prop": "phone", "expr": "smug"}}, "stickers": [{"text": "7 DAYS", "color": "#ffd21f", "w": 2}]},
+  {"line": 6, "set": "square", "cam": "low", "on": "pip", "acts": {"pip": {"at": "c", "tint": "ghost", "prop": "", "pose": "float", "expr": "grin"}}},
+  {"line": 6, "w": 5, "cam": "medium", "on": "pip", "acts": {"pip": {"at": "candy", "tint": "ghost", "pose": "walk", "expr": "smug"}}},
+  {"line": 7, "set": "shop", "cam": "two", "on": "pip", "with": "baker", "acts": {"pip": {"at": "l", "tint": "ghost", "prop": "candy", "pose": "hold", "expr": "love"}, "baker": {"at": "r", "expr": "suspicious", "face": "cam"}}},
+  {"line": 8, "set": "home", "cam": "wide", "fx": ["confetti"], "acts": {"mom": {"at": "l", "prop": "cake", "pose": "hold", "expr": "smile"}, "dad": {"at": "r", "pose": "cheer", "expr": "smile"}, "pip": {"at": "table", "tint": "ghost", "prop": "", "pose": "wave", "expr": "sad"}}},
+  {"line": 9, "cam": "close", "on": "pip", "acts": {"pip": {"at": "table", "tint": "ghost", "expr": "cry"}}, "stickers": [{"text": "HELLO?", "color": "#ffffff", "w": 2}]},
+  {"line": 10, "cam": "medium", "on": "pip", "fx": ["night", "slowpush"], "acts": {"pip": {"at": "table", "tint": "ghost", "prop": "book", "pose": "hold", "expr": "worried"}}},
+  {"line": 11, "set": "square", "cam": "medium", "on": "pip", "fx": ["flash"], "crowd": {"mood": "cheer"}, "acts": {"pip": {"at": "c", "tint": null, "prop": "", "pose": "cheer", "expr": "grin"}}},
+  {"line": 12, "cam": "close", "on": "me", "acts": {"me": {"at": "c", "expr": "wink", "talk": true}}}
+ ]
+}

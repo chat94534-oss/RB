@@ -25,7 +25,7 @@
   {"line": 0, "w": 4, "cam": "close", "on": "me", "fx": ["night"], "acts": {"me": {"at": "desk2", "pose": "sit", "expr": "sleepy"}}, "stickers": [{"text": "12:00", "color": "#ffffff", "w": 6}]},
   {"line": 1, "set": "home", "cam": "medium", "on": "me", "fx": ["night"], "acts": {"me": {"at": "table", "prop": "cup", "pose": "hold", "expr": "bored"}}, "stickers": [{"text": "11 PM", "color": "#ffd21f"}]},
   {"line": 2, "cam": "two", "on": "mom", "with": "me", "acts": {"mom": {"at": "l", "expr": "smile", "pose": "wave", "talk": true}, "me": {"at": "couch", "pose": "sit", "expr": "sleepy"}}},
-  {"line": 3, "set": "park", "cam": "wide", "fx": ["night"], "crowd": {"mood": "run", "expr": "scared"}},
+  {"line": 3, "set": "park", "cam": "wide", "fx": ["night"], "crowd": {"mood": "run", "expr": "shocked"}},
   {"line": 3, "w": 6, "cam": "close", "on": "pip", "fx": ["night", "zoom"], "acts": {"pip": {"at": "c", "expr": "shocked", "pose": "scared"}}, "stickers": [{"text": "TAG!", "color": "#ff5a4a", "w": 7}]},
   {"line": 4, "set": "school", "cam": "medium", "on": "teacher", "fx": ["night"], "crowd": {"mood": "hidden"}, "acts": {"teacher": {"at": "teacher", "prop": "cup", "pose": "hold", "expr": "dizzy"}}, "stickers": [{"text": "x7", "color": "#ffd21f", "w": 3}]},
   {"line": 5, "cam": "close", "on": "teacher", "fx": ["night"], "acts": {"teacher": {"at": "teacher", "prop": "", "pose": "bow", "expr": "sleepy"}}, "stickers": [{"text": "ZZZ", "color": "#ffffff"}]},

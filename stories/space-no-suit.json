@@ -1,0 +1,277 @@
+{
+ "id": "space-no-suit",
+ "format": "science",
+ "title": "What Happens If You Go To Space Without A Suit? 🚀 #shorts",
+ "description": "Would you explode in space without a suit? The real answer, told in {TOWN}.",
+ "tags": [
+  "science",
+  "space",
+  "astronaut",
+  "facts",
+  "animation"
+ ],
+ "keys": [
+  "fifteen",
+  "seconds",
+  "explode",
+  "boil",
+  "breath"
+ ],
+ "lines": [
+  "What happens if you go to space without a suit?",
+  "In the movies, people explode. Pop.",
+  "In real life, you don't explode.",
+  "First, never hold your breath. The air in your lungs would push out and hurt them.",
+  "Then, the water on your tongue starts to boil. Even though it's freezing.",
+  "Your skin swells up, but your skin is strong enough to hold you together.",
+  "You'd stay awake for about fifteen seconds.",
+  "That actually happened to a NASA test subject in a vacuum room in nineteen sixty-six.",
+  "The last thing he remembered was his spit bubbling.",
+  "They pumped the air back in fast. He was okay.",
+  "So in {TOWN}, the space suit is always the first thing you pack.",
+  "Would you still go to space?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "park",
+   "cam": "wide",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "lift": 4,
+     "pose": "float",
+     "expr": "awe"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 5,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "lift": 4,
+     "expr": "shocked"
+    }
+   }
+  },
+  {
+   "line": 1,
+   "set": "home",
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "couch",
+     "pose": "sit",
+     "prop": "phone",
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "POP",
+     "color": "#ff5a4a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "set": "school",
+   "cam": "low",
+   "on": "teacher",
+   "fx": [
+    "flash"
+   ],
+   "board": "NO EXPLODING",
+   "acts": {
+    "teacher": {
+     "at": "teacher",
+     "pose": "crossed",
+     "expr": "smug"
+    }
+   }
+  },
+  {
+   "line": 3,
+   "cam": "medium",
+   "on": "teacher",
+   "fx": [
+    "redalert"
+   ],
+   "board": "DON'T HOLD YOUR BREATH",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "pose": "point",
+     "expr": "worried",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 4,
+   "set": "park",
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "lift": 4,
+     "pose": "float",
+     "expr": "dizzy"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BOIL",
+     "color": "#7cc8f0",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "lift": 4,
+     "scale": 1.15,
+     "grow": true,
+     "pose": "float",
+     "expr": "shocked"
+    }
+   }
+  },
+  {
+   "line": 6,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night",
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "scale": 1,
+     "expr": "sleepy"
+    }
+   },
+   "stickers": [
+    {
+     "text": "15 SEC",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "set": "school",
+   "cam": "medium",
+   "on": "teacher",
+   "board": "1966",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "pose": "point",
+     "expr": "smile",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "1966",
+     "color": "#ffd21f",
+     "w": 13
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "close",
+   "on": "cop",
+   "acts": {
+    "cop": {
+     "at": "c",
+     "expr": "dizzy"
+    }
+   }
+  },
+  {
+   "line": 9,
+   "cam": "two",
+   "on": "cop",
+   "with": "teacher",
+   "fx": [
+    "flash"
+   ],
+   "acts": {
+    "cop": {
+     "at": "l",
+     "pose": "cheer",
+     "expr": "grin"
+    },
+    "teacher": {
+     "at": "r",
+     "pose": "cheer",
+     "expr": "proud"
+    }
+   },
+   "stickers": [
+    {
+     "text": "OK!",
+     "color": "#7cf08a",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "set": "home",
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "lift": 0,
+     "prop": "backpack",
+     "pose": "hold",
+     "expr": "proud"
+    }
+   }
+  },
+  {
+   "line": 11,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "prop": "",
+     "expr": "wink",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

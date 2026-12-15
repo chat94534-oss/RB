@@ -9,7 +9,7 @@ logs/*
 !logs/history.csv
 __pycache__/
 *.pyc
-town/node_modules/
+town/node_modules
 town/public/run/
 town/out/
 out/

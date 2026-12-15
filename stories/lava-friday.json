@@ -1,0 +1,362 @@
+{
+ "id": "lava-friday",
+ "format": "rule",
+ "title": "In {TOWN}, The Floor Is Lava Every Friday At 3 🌋 #shorts",
+ "description": "In {TOWN}, the floor really turns into lava every Friday at 3. My dad was not ready.",
+ "tags": [
+  "floor is lava",
+  "funny story",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "lava",
+  "friday",
+  "three",
+  "ten",
+  "seconds"
+ ],
+ "lines": [
+  "In {TOWN}, every Friday at three, the floor turns into real lava for ten seconds.",
+  "So at two fifty-nine, everyone climbs.",
+  "Kids jump on the slide. Grandma stands on the bench.",
+  "The baker hides in the cake display.",
+  "I always pick the kitchen table.",
+  "But this Friday, my dad was in the shower.",
+  "Two fifty-nine. No dad.",
+  "Three o'clock. The floor started bubbling.",
+  "Mom screamed his name.",
+  "Then the bathroom door opened.",
+  "Dad came out riding the bathtub. Like a boat.",
+  "He surfed the lava across the whole living room.",
+  "Ten seconds later, the floor was normal again.",
+  "Now every dad in town wants a bathtub boat.",
+  "Where would you climb when the floor is lava?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "square",
+   "cam": "wide",
+   "crowd": {
+    "mood": "walk"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "smile"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 3,
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "point"
+    }
+   },
+   "stickers": [
+    {
+     "text": "3:00",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 7,
+   "cam": "drone",
+   "fx": [
+    "lava",
+    "shake"
+   ],
+   "crowd": {
+    "mood": "scared"
+   },
+   "stickers": [
+    {
+     "text": "LAVA",
+     "color": "#ff6a1f",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "2:59",
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "set": "park",
+   "cam": "wide",
+   "crowd": {
+    "mood": "run"
+   },
+   "acts": {
+    "sis": {
+     "at": "slide",
+     "lift": 2,
+     "pose": "cheer",
+     "expr": "grin"
+    }
+   }
+  },
+  {
+   "line": 2,
+   "w": 5,
+   "cam": "low",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "bench",
+     "lift": 1,
+     "pose": "crossed",
+     "expr": "smug"
+    }
+   }
+  },
+  {
+   "line": 3,
+   "set": "shop",
+   "cam": "medium",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "at": "counter",
+     "lift": 1.5,
+     "pose": "hold",
+     "prop": "cake",
+     "expr": "nervous"
+    }
+   }
+  },
+  {
+   "line": 4,
+   "set": "home",
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "table",
+     "lift": 2,
+     "pose": "cheer",
+     "expr": "proud"
+    }
+   }
+  },
+  {
+   "line": 5,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "table",
+     "expr": "shocked"
+    }
+   }
+  },
+  {
+   "line": 6,
+   "cam": "two",
+   "on": "mom",
+   "with": "me",
+   "acts": {
+    "mom": {
+     "at": "couch",
+     "lift": 1.2,
+     "pose": "scared",
+     "expr": "worried"
+    },
+    "me": {
+     "at": "table",
+     "lift": 2,
+     "expr": "worried"
+    }
+   },
+   "stickers": [
+    {
+     "text": "2:59",
+     "color": "#ff5a4a"
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "wide",
+   "fx": [
+    "lava",
+    "redalert",
+    "shake"
+   ],
+   "acts": {
+    "mom": {
+     "at": "couch",
+     "lift": 1.2
+    },
+    "me": {
+     "at": "table",
+     "lift": 2,
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "3:00",
+     "color": "#ff5a4a"
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "close",
+   "on": "mom",
+   "fx": [
+    "lava"
+   ],
+   "acts": {
+    "mom": {
+     "at": "couch",
+     "expr": "shocked",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 9,
+   "cam": "medium",
+   "on": "dad",
+   "fx": [
+    "lava"
+   ],
+   "acts": {
+    "dad": {
+     "at": "door",
+     "expr": "neutral"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "cam": "low",
+   "on": "dad",
+   "fx": [
+    "lava",
+    "zoom"
+   ],
+   "acts": {
+    "dad": {
+     "at": "c",
+     "lift": 1.3,
+     "pose": "cheer",
+     "expr": "grin"
+    }
+   },
+   "props": [
+    {
+     "name": "tub",
+     "at": "c",
+     "scale": 1
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "pull",
+   "on": "dad",
+   "fx": [
+    "lava"
+   ],
+   "acts": {
+    "dad": {
+     "at": "c",
+     "lift": 1.3,
+     "pose": "spin",
+     "expr": "proud"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SURF",
+     "color": "#ffd21f",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "wide",
+   "acts": {
+    "dad": {
+     "at": "c",
+     "lift": 1.3,
+     "pose": "bow",
+     "expr": "smug"
+    },
+    "mom": {
+     "at": "couch",
+     "lift": 0,
+     "pose": "facepalm"
+    },
+    "me": {
+     "at": "table",
+     "lift": 0,
+     "pose": "cheer",
+     "expr": "awe"
+    }
+   }
+  },
+  {
+   "line": 13,
+   "set": "street",
+   "cam": "wide",
+   "crowd": {
+    "mood": "cheer"
+   },
+   "fx": [
+    "confetti"
+   ],
+   "acts": {
+    "dad": {
+     "at": "c",
+     "pose": "cheer",
+     "expr": "grin",
+     "lift": 0
+    }
+   }
+  },
+  {
+   "line": 14,
+   "set": "home",
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

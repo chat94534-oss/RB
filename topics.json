@@ -706,7 +706,7 @@
     ],
     "crowd": {
      "mood": "run",
-     "expr": "scared"
+     "expr": "shocked"
     }
    },
    {
@@ -2653,6 +2653,4159 @@
     "acts": {
      "me": {
       "at": "l",
+      "expr": "wink",
+      "talk": true
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "lie-stack",
+  "format": "rule",
+  "title": "In {TOWN}, Every Lie Puts A Block On Your Head 🧱 #shorts",
+  "description": "In {TOWN}, every lie you tell stacks one more block on your head. My best friend has a problem.",
+  "tags": [
+   "lies",
+   "funny story",
+   "animation",
+   "town rules"
+  ],
+  "keys": [
+   "lie",
+   "block",
+   "forty",
+   "one",
+   "zero"
+  ],
+  "lines": [
+   "In {TOWN}, every time you tell a lie, a block appears on your head.",
+   "Little lies, little blocks. Big lies, big blocks.",
+   "My mom has one. She said she loved my drawing.",
+   "The mayor has twelve. Nobody asks why.",
+   "But my best friend Pip has forty.",
+   "He has to walk through doors sideways.",
+   "Today, the teacher asked who ate the class cake.",
+   "Pip said, not me.",
+   "Block forty-one. The whole stack started to wobble.",
+   "Everyone ducked.",
+   "Then Pip said, okay, it was me.",
+   "And every single block fell off.",
+   "Turns out the truth clears all of them.",
+   "Zero blocks. He's never been so short.",
+   "Would you tell the truth to lose your blocks?"
+  ],
+  "shots": [
+   {
+    "line": 0,
+    "set": "square",
+    "cam": "wide",
+    "crowd": {
+     "mood": "walk",
+     "stack": [
+      0,
+      3
+     ],
+     "stackColor": "#c9a27a"
+    },
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "smile"
+     }
+    }
+   },
+   {
+    "line": 0,
+    "w": 6,
+    "cam": "close",
+    "on": "me",
+    "fx": [
+     "zoom"
+    ],
+    "acts": {
+     "me": {
+      "at": "c",
+      "stack": 1,
+      "stackColor": "#c9a27a",
+      "expr": "shocked"
+     }
+    },
+    "stickers": [
+     {
+      "text": "LIE",
+      "color": "#ff5a4a",
+      "w": 7
+     }
+    ]
+   },
+   {
+    "line": 1,
+    "cam": "medium",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "c",
+      "stack": 0,
+      "expr": "smug",
+      "pose": "shrug",
+      "talk": true
+     }
+    }
+   },
+   {
+    "line": 1,
+    "w": 4,
+    "cam": "low",
+    "on": "bully",
+    "acts": {
+     "bully": {
+      "at": "c",
+      "stack": 6,
+      "stackColor": "#8a6a4a",
+      "expr": "angry",
+      "pose": "crossed"
+     }
+    }
+   },
+   {
+    "line": 2,
+    "set": "home",
+    "cam": "two",
+    "on": "mom",
+    "with": "me",
+    "acts": {
+     "mom": {
+      "at": "l",
+      "stack": 1,
+      "stackColor": "#c9a27a",
+      "expr": "smile",
+      "prop": "sign:ART",
+      "pose": "hold"
+     },
+     "me": {
+      "at": "r",
+      "expr": "suspicious"
+     }
+    }
+   },
+   {
+    "line": 3,
+    "set": "square",
+    "cam": "low",
+    "on": "mayor",
+    "acts": {
+     "mayor": {
+      "at": "hall",
+      "stack": 12,
+      "stackColor": "#d4b07a",
+      "expr": "smug",
+      "pose": "wave"
+     }
+    },
+    "stickers": [
+     {
+      "text": "12",
+      "color": "#ffd21f"
+     }
+    ]
+   },
+   {
+    "line": 4,
+    "set": "street",
+    "cam": "crane",
+    "on": "pip",
+    "acts": {
+     "pip": {
+      "at": "c",
+      "stack": 40,
+      "stackColor": "#c9a27a",
+      "expr": "grin",
+      "pose": "wave"
+     }
+    },
+    "stickers": [
+     {
+      "text": "40",
+      "color": "#ffd21f",
+      "w": 5
+     }
+    ]
+   },
+   {
+    "line": 5,
+    "cam": "medium",
+    "on": "pip",
+    "acts": {
+     "pip": {
+      "at": "door",
+      "pose": "sneak",
+      "expr": "nervous"
+     }
+    }
+   },
+   {
+    "line": 6,
+    "set": "school",
+    "cam": "medium",
+    "on": "teacher",
+    "board": "WHO ATE THE CAKE?",
+    "acts": {
+     "teacher": {
+      "at": "teacher",
+      "expr": "angry",
+      "pose": "point",
+      "talk": true
+     }
+    }
+   },
+   {
+    "line": 7,
+    "cam": "close",
+    "on": "pip",
+    "acts": {
+     "pip": {
+      "at": "desk2",
+      "expr": "smug",
+      "talk": true
+     }
+    }
+   },
+   {
+    "line": 8,
+    "cam": "crane",
+    "on": "pip",
+    "fx": [
+     "shake"
+    ],
+    "acts": {
+     "pip": {
+      "at": "desk2",
+      "stack": 41,
+      "expr": "nervous"
+     }
+    },
+    "stickers": [
+     {
+      "text": "41",
+      "color": "#ff5a4a",
+      "w": 1
+     }
+    ]
+   },
+   {
+    "line": 9,
+    "cam": "wide",
+    "fx": [
+     "redalert"
+    ],
+    "acts": {
+     "me": {
+      "at": "desk4",
+      "pose": "scared",
+      "expr": "shocked"
+     },
+     "teacher": {
+      "at": "teacher",
+      "pose": "scared",
+      "expr": "shocked"
+     },
+     "pip": {
+      "at": "desk2"
+     }
+    }
+   },
+   {
+    "line": 10,
+    "cam": "close",
+    "on": "pip",
+    "acts": {
+     "pip": {
+      "at": "desk2",
+      "expr": "sad",
+      "talk": true
+     }
+    }
+   },
+   {
+    "line": 11,
+    "cam": "medium",
+    "on": "pip",
+    "fx": [
+     "shake",
+     "flash"
+    ],
+    "acts": {
+     "pip": {
+      "at": "desk2",
+      "stack": 0,
+      "grow": true,
+      "expr": "shocked",
+      "pose": "arms_up"
+     }
+    }
+   },
+   {
+    "line": 12,
+    "cam": "two",
+    "on": "teacher",
+    "with": "pip",
+    "acts": {
+     "teacher": {
+      "at": "l",
+      "expr": "proud",
+      "pose": "cheer"
+     },
+     "pip": {
+      "at": "r",
+      "expr": "awe"
+     }
+    }
+   },
+   {
+    "line": 13,
+    "set": "square",
+    "cam": "medium",
+    "on": "pip",
+    "fx": [
+     "confetti"
+    ],
+    "crowd": {
+     "mood": "cheer"
+    },
+    "acts": {
+     "pip": {
+      "at": "c",
+      "expr": "grin",
+      "pose": "cheer"
+     }
+    },
+    "stickers": [
+     {
+      "text": "0",
+      "color": "#7cf08a",
+      "w": 0
+     }
+    ]
+   },
+   {
+    "line": 14,
+    "cam": "close",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "wink",
+      "talk": true
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "hear-thoughts",
+  "format": "whatif",
+  "title": "What If Everyone In {TOWN} Could Hear Your Thoughts? 🧠 #shorts",
+  "description": "What if everyone in {TOWN} could hear what you think? Dinner got awkward fast.",
+  "tags": [
+   "what if",
+   "mind reading",
+   "funny story",
+   "animation"
+  ],
+  "keys": [
+   "thoughts",
+   "hear",
+   "everyone",
+   "pizza",
+   "quiet"
+  ],
+  "lines": [
+   "What if everyone in {TOWN} could hear your thoughts?",
+   "At first, it was fun. No more texting.",
+   "Then dinner happened.",
+   "Mom made her famous soup. Everyone thought the same thing. Gross.",
+   "Mom heard it. Mom was not happy.",
+   "At school, the whole class heard Pip think about the quiz answers.",
+   "Everyone got a hundred.",
+   "The mayor gave a big speech about saving money.",
+   "But everyone heard him thinking about pizza.",
+   "So the town voted. Pizza for everyone.",
+   "Now the only quiet place in town is the library. Even in your head.",
+   "What thought would you hide?"
+  ],
+  "shots": [
+   {
+    "line": 0,
+    "set": "square",
+    "cam": "wide",
+    "crowd": {
+     "mood": "idle",
+     "expr": "suspicious"
+    },
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "suspicious"
+     }
+    }
+   },
+   {
+    "line": 0,
+    "w": 6,
+    "cam": "close",
+    "on": "me",
+    "fx": [
+     "zoom"
+    ],
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "shocked"
+     }
+    },
+    "stickers": [
+     {
+      "text": "!?",
+      "color": "#ffd21f",
+      "w": 7
+     }
+    ]
+   },
+   {
+    "line": 1,
+    "cam": "two",
+    "on": "me",
+    "with": "pip",
+    "acts": {
+     "me": {
+      "at": "l",
+      "expr": "grin"
+     },
+     "pip": {
+      "at": "r",
+      "expr": "grin",
+      "pose": "cheer"
+     }
+    }
+   },
+   {
+    "line": 2,
+    "set": "home",
+    "cam": "wide",
+    "acts": {
+     "mom": {
+      "at": "kitchen",
+      "prop": "cup",
+      "pose": "hold",
+      "expr": "proud"
+     },
+     "dad": {
+      "at": "table",
+      "expr": "smile"
+     },
+     "me": {
+      "at": [
+       1.6,
+       1
+      ],
+      "expr": "smile"
+     }
+    }
+   },
+   {
+    "line": 3,
+    "cam": "medium",
+    "on": "mom",
+    "acts": {
+     "mom": {
+      "at": "kitchen",
+      "expr": "grin",
+      "talk": true
+     }
+    }
+   },
+   {
+    "line": 3,
+    "w": 6,
+    "cam": "two",
+    "on": "dad",
+    "with": "me",
+    "acts": {
+     "dad": {
+      "at": "l",
+      "expr": "nervous"
+     },
+     "me": {
+      "at": "r",
+      "expr": "nervous"
+     }
+    },
+    "stickers": [
+     {
+      "text": "GROSS",
+      "color": "#7cf08a",
+      "w": 10
+     }
+    ]
+   },
+   {
+    "line": 4,
+    "cam": "close",
+    "on": "mom",
+    "fx": [
+     "redalert",
+     "shake"
+    ],
+    "acts": {
+     "mom": {
+      "at": "kitchen",
+      "expr": "angry"
+     }
+    }
+   },
+   {
+    "line": 5,
+    "set": "school",
+    "cam": "wide",
+    "board": "QUIZ",
+    "acts": {
+     "teacher": {
+      "at": "teacher",
+      "expr": "bored"
+     },
+     "pip": {
+      "at": "desk3",
+      "expr": "suspicious",
+      "pose": "think"
+     }
+    }
+   },
+   {
+    "line": 5,
+    "w": 6,
+    "cam": "close",
+    "on": "pip",
+    "acts": {
+     "pip": {
+      "at": "desk3",
+      "pose": "think",
+      "expr": "smug"
+     }
+    },
+    "stickers": [
+     {
+      "text": "B, C, A",
+      "color": "#ffffff",
+      "w": 9
+     }
+    ]
+   },
+   {
+    "line": 6,
+    "cam": "wide",
+    "fx": [
+     "confetti"
+    ],
+    "acts": {
+     "teacher": {
+      "at": "teacher",
+      "pose": "facepalm"
+     },
+     "pip": {
+      "at": "desk3",
+      "pose": "cheer",
+      "expr": "grin"
+     },
+     "me": {
+      "at": "desk5",
+      "pose": "cheer",
+      "expr": "grin"
+     }
+    },
+    "stickers": [
+     {
+      "text": "100",
+      "color": "#7cf08a",
+      "w": 2
+     }
+    ]
+   },
+   {
+    "line": 7,
+    "set": "square",
+    "cam": "low",
+    "on": "mayor",
+    "crowd": {
+     "mood": "watch"
+    },
+    "acts": {
+     "mayor": {
+      "at": "c",
+      "prop": "megaphone",
+      "pose": "hold",
+      "expr": "proud",
+      "talk": true
+     }
+    }
+   },
+   {
+    "line": 8,
+    "cam": "close",
+    "on": "mayor",
+    "acts": {
+     "mayor": {
+      "at": "c",
+      "expr": "love"
+     }
+    },
+    "stickers": [
+     {
+      "text": "PIZZA",
+      "color": "#ffb340",
+      "w": 5
+     }
+    ]
+   },
+   {
+    "line": 9,
+    "cam": "drone",
+    "fx": [
+     "confetti"
+    ],
+    "crowd": {
+     "mood": "cheer",
+     "prop": "pizza"
+    },
+    "acts": {
+     "mayor": {
+      "at": "c",
+      "prop": "pizza",
+      "pose": "cheer"
+     }
+    }
+   },
+   {
+    "line": 10,
+    "set": "school",
+    "cam": "medium",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "desk1",
+      "prop": "book",
+      "pose": "hold",
+      "expr": "sleepy"
+     }
+    },
+    "stickers": [
+     {
+      "text": "SHH",
+      "color": "#ffffff",
+      "w": 6
+     }
+    ]
+   },
+   {
+    "line": 11,
+    "cam": "close",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "desk1",
+      "prop": "",
+      "expr": "wink",
+      "talk": true
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "lava-friday",
+  "format": "rule",
+  "title": "In {TOWN}, The Floor Is Lava Every Friday At 3 🌋 #shorts",
+  "description": "In {TOWN}, the floor really turns into lava every Friday at 3. My dad was not ready.",
+  "tags": [
+   "floor is lava",
+   "funny story",
+   "animation",
+   "town rules"
+  ],
+  "keys": [
+   "lava",
+   "friday",
+   "three",
+   "ten",
+   "seconds"
+  ],
+  "lines": [
+   "In {TOWN}, every Friday at three, the floor turns into real lava for ten seconds.",
+   "So at two fifty-nine, everyone climbs.",
+   "Kids jump on the slide. Grandma stands on the bench.",
+   "The baker hides in the cake display.",
+   "I always pick the kitchen table.",
+   "But this Friday, my dad was in the shower.",
+   "Two fifty-nine. No dad.",
+   "Three o'clock. The floor started bubbling.",
+   "Mom screamed his name.",
+   "Then the bathroom door opened.",
+   "Dad came out riding the bathtub. Like a boat.",
+   "He surfed the lava across the whole living room.",
+   "Ten seconds later, the floor was normal again.",
+   "Now every dad in town wants a bathtub boat.",
+   "Where would you climb when the floor is lava?"
+  ],
+  "shots": [
+   {
+    "line": 0,
+    "set": "square",
+    "cam": "wide",
+    "crowd": {
+     "mood": "walk"
+    },
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "smile"
+     }
+    }
+   },
+   {
+    "line": 0,
+    "w": 3,
+    "cam": "low",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "smug",
+      "pose": "point"
+     }
+    },
+    "stickers": [
+     {
+      "text": "3:00",
+      "color": "#ffffff",
+      "w": 4
+     }
+    ]
+   },
+   {
+    "line": 0,
+    "w": 7,
+    "cam": "drone",
+    "fx": [
+     "lava",
+     "shake"
+    ],
+    "crowd": {
+     "mood": "scared"
+    },
+    "stickers": [
+     {
+      "text": "LAVA",
+      "color": "#ff6a1f",
+      "w": 10
+     }
+    ]
+   },
+   {
+    "line": 1,
+    "cam": "close",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "nervous",
+      "talk": true
+     }
+    },
+    "stickers": [
+     {
+      "text": "2:59",
+      "color": "#ffffff"
+     }
+    ]
+   },
+   {
+    "line": 2,
+    "set": "park",
+    "cam": "wide",
+    "crowd": {
+     "mood": "run"
+    },
+    "acts": {
+     "sis": {
+      "at": "slide",
+      "lift": 2,
+      "pose": "cheer",
+      "expr": "grin"
+     }
+    }
+   },
+   {
+    "line": 2,
+    "w": 5,
+    "cam": "low",
+    "on": "grandma",
+    "acts": {
+     "grandma": {
+      "at": "bench",
+      "lift": 1,
+      "pose": "crossed",
+      "expr": "smug"
+     }
+    }
+   },
+   {
+    "line": 3,
+    "set": "shop",
+    "cam": "medium",
+    "on": "baker",
+    "acts": {
+     "baker": {
+      "at": "counter",
+      "lift": 1.5,
+      "pose": "hold",
+      "prop": "cake",
+      "expr": "nervous"
+     }
+    }
+   },
+   {
+    "line": 4,
+    "set": "home",
+    "cam": "medium",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "table",
+      "lift": 2,
+      "pose": "cheer",
+      "expr": "proud"
+     }
+    }
+   },
+   {
+    "line": 5,
+    "cam": "close",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "table",
+      "expr": "shocked"
+     }
+    }
+   },
+   {
+    "line": 6,
+    "cam": "two",
+    "on": "mom",
+    "with": "me",
+    "acts": {
+     "mom": {
+      "at": "couch",
+      "lift": 1.2,
+      "pose": "scared",
+      "expr": "worried"
+     },
+     "me": {
+      "at": "table",
+      "lift": 2,
+      "expr": "worried"
+     }
+    },
+    "stickers": [
+     {
+      "text": "2:59",
+      "color": "#ff5a4a"
+     }
+    ]
+   },
+   {
+    "line": 7,
+    "cam": "wide",
+    "fx": [
+     "lava",
+     "redalert",
+     "shake"
+    ],
+    "acts": {
+     "mom": {
+      "at": "couch",
+      "lift": 1.2
+     },
+     "me": {
+      "at": "table",
+      "lift": 2,
+      "expr": "shocked",
+      "pose": "scared"
+     }
+    },
+    "stickers": [
+     {
+      "text": "3:00",
+      "color": "#ff5a4a"
+     }
+    ]
+   },
+   {
+    "line": 8,
+    "cam": "close",
+    "on": "mom",
+    "fx": [
+     "lava"
+    ],
+    "acts": {
+     "mom": {
+      "at": "couch",
+      "expr": "shocked",
+      "talk": true
+     }
+    }
+   },
+   {
+    "line": 9,
+    "cam": "medium",
+    "on": "dad",
+    "fx": [
+     "lava"
+    ],
+    "acts": {
+     "dad": {
+      "at": "door",
+      "expr": "neutral"
+     }
+    }
+   },
+   {
+    "line": 10,
+    "cam": "low",
+    "on": "dad",
+    "fx": [
+     "lava",
+     "zoom"
+    ],
+    "acts": {
+     "dad": {
+      "at": "c",
+      "lift": 1.3,
+      "pose": "cheer",
+      "expr": "grin"
+     }
+    },
+    "props": [
+     {
+      "name": "tub",
+      "at": "c",
+      "scale": 1
+     }
+    ]
+   },
+   {
+    "line": 11,
+    "cam": "pull",
+    "on": "dad",
+    "fx": [
+     "lava"
+    ],
+    "acts": {
+     "dad": {
+      "at": "c",
+      "lift": 1.3,
+      "pose": "spin",
+      "expr": "proud"
+     }
+    },
+    "stickers": [
+     {
+      "text": "SURF",
+      "color": "#ffd21f",
+      "w": 1
+     }
+    ]
+   },
+   {
+    "line": 12,
+    "cam": "wide",
+    "acts": {
+     "dad": {
+      "at": "c",
+      "lift": 1.3,
+      "pose": "bow",
+      "expr": "smug"
+     },
+     "mom": {
+      "at": "couch",
+      "lift": 0,
+      "pose": "facepalm"
+     },
+     "me": {
+      "at": "table",
+      "lift": 0,
+      "pose": "cheer",
+      "expr": "awe"
+     }
+    }
+   },
+   {
+    "line": 13,
+    "set": "street",
+    "cam": "wide",
+    "crowd": {
+     "mood": "cheer"
+    },
+    "fx": [
+     "confetti"
+    ],
+    "acts": {
+     "dad": {
+      "at": "c",
+      "pose": "cheer",
+      "expr": "grin",
+      "lift": 0
+     }
+    }
+   },
+   {
+    "line": 14,
+    "set": "home",
+    "cam": "close",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "wink",
+      "talk": true
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "giraffe-tall",
+  "format": "size",
+  "title": "How Tall Is A Giraffe Next To You? 🦒 #shorts",
+  "description": "The tallest animal on Earth, lined up next to the people of {TOWN}.",
+  "tags": [
+   "size comparison",
+   "giraffe",
+   "animals",
+   "facts",
+   "animation"
+  ],
+  "keys": [
+   "eighteen",
+   "six",
+   "seven",
+   "twenty-five",
+   "twenty"
+  ],
+  "lines": [
+   "How tall is a giraffe next to you?",
+   "This is me. Four foot six.",
+   "My dad, six feet.",
+   "A giraffe can be eighteen feet tall. That's three dads stacked up.",
+   "Its neck alone is about six feet long. Taller than my dad.",
+   "But here's the weird part.",
+   "A giraffe's neck has seven bones. The same number as yours.",
+   "They're just really, really long.",
+   "Its heart weighs about twenty-five pounds.",
+   "And its tongue is almost twenty inches long.",
+   "In {TOWN}, the mayor says he could beat a giraffe in a staring contest.",
+   "He had to stand on the roof.",
+   "Who would win, you or the giraffe?"
+  ],
+  "shots": [
+   {
+    "line": 0,
+    "set": "stage",
+    "cam": "crane",
+    "on": "pip",
+    "crowd": {
+     "mood": "hidden"
+    },
+    "acts": {
+     "pip": {
+      "at": "c",
+      "tint": "#e8b04a",
+      "neck": 9,
+      "expr": "smile"
+     }
+    }
+   },
+   {
+    "line": 1,
+    "cam": "medium",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "far_l",
+      "scale": 0.82,
+      "expr": "grin",
+      "pose": "wave"
+     }
+    },
+    "stickers": [
+     {
+      "text": "4'6\"",
+      "color": "#ffffff",
+      "w": 2
+     }
+    ]
+   },
+   {
+    "line": 2,
+    "cam": "two",
+    "on": "me",
+    "with": "dad",
+    "acts": {
+     "me": {
+      "at": "far_l"
+     },
+     "dad": {
+      "at": [
+       -7,
+       0
+      ],
+      "scale": 1.1,
+      "face": "cam",
+      "expr": "smile"
+     }
+    },
+    "stickers": [
+     {
+      "text": "6'0\"",
+      "color": "#ffffff",
+      "w": 2
+     }
+    ]
+   },
+   {
+    "line": 3,
+    "cam": "wide",
+    "acts": {
+     "me": {
+      "at": "far_l",
+      "expr": "awe"
+     },
+     "dad": {
+      "at": [
+       -7,
+       0
+      ],
+      "face": "cam",
+      "expr": "awe"
+     },
+     "pip": {
+      "at": [
+       1.5,
+       0
+      ],
+      "face": "cam",
+      "expr": "smile"
+     }
+    }
+   },
+   {
+    "line": 3,
+    "w": 3,
+    "cam": "crane",
+    "on": "pip",
+    "fx": [
+     "shake"
+    ],
+    "acts": {
+     "pip": {
+      "at": [
+       1.5,
+       0
+      ],
+      "face": "cam",
+      "expr": "proud"
+     }
+    },
+    "stickers": [
+     {
+      "text": "18 FT",
+      "color": "#ffd21f",
+      "w": 4
+     }
+    ]
+   },
+   {
+    "line": 4,
+    "cam": "low",
+    "on": "pip",
+    "acts": {
+     "pip": {
+      "at": [
+       1.5,
+       0
+      ],
+      "face": "cam",
+      "expr": "smug"
+     }
+    },
+    "stickers": [
+     {
+      "text": "6 FT NECK",
+      "color": "#ffffff",
+      "w": 2
+     }
+    ]
+   },
+   {
+    "line": 5,
+    "cam": "close",
+    "on": "me",
+    "fx": [
+     "zoom"
+    ],
+    "acts": {
+     "me": {
+      "at": "far_l",
+      "expr": "suspicious"
+     }
+    }
+   },
+   {
+    "line": 6,
+    "cam": "crane",
+    "on": "pip",
+    "acts": {
+     "pip": {
+      "at": [
+       1.5,
+       0
+      ],
+      "face": "cam",
+      "expr": "smile"
+     }
+    },
+    "stickers": [
+     {
+      "text": "7",
+      "color": "#ffd21f",
+      "w": 4
+     }
+    ]
+   },
+   {
+    "line": 6,
+    "w": 6,
+    "cam": "medium",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "far_l",
+      "pose": "point",
+      "expr": "shocked"
+     }
+    },
+    "stickers": [
+     {
+      "text": "7",
+      "color": "#ffd21f",
+      "w": 8
+     }
+    ]
+   },
+   {
+    "line": 7,
+    "cam": "pull",
+    "on": "pip",
+    "acts": {
+     "pip": {
+      "at": [
+       1.5,
+       0
+      ],
+      "neck": 11,
+      "grow": true,
+      "face": "cam",
+      "expr": "grin"
+     }
+    }
+   },
+   {
+    "line": 8,
+    "cam": "medium",
+    "on": "pip",
+    "acts": {
+     "pip": {
+      "at": [
+       1.5,
+       0
+      ],
+      "face": "cam",
+      "prop": "heart",
+      "pose": "hold",
+      "expr": "love"
+     }
+    },
+    "stickers": [
+     {
+      "text": "25 LB",
+      "color": "#ff5a4a",
+      "w": 3
+     }
+    ]
+   },
+   {
+    "line": 9,
+    "cam": "close",
+    "on": "pip",
+    "acts": {
+     "pip": {
+      "at": [
+       1.5,
+       0
+      ],
+      "face": "cam",
+      "prop": "",
+      "expr": "grin",
+      "talk": true
+     }
+    },
+    "stickers": [
+     {
+      "text": "20 IN",
+      "color": "#ffffff",
+      "w": 6
+     }
+    ]
+   },
+   {
+    "line": 10,
+    "set": "square",
+    "cam": "low",
+    "on": "mayor",
+    "crowd": {
+     "mood": "watch",
+     "expr": "suspicious"
+    },
+    "acts": {
+     "mayor": {
+      "at": "c",
+      "expr": "smug",
+      "pose": "point",
+      "talk": true
+     }
+    }
+   },
+   {
+    "line": 11,
+    "set": "street",
+    "cam": "crane",
+    "on": "mayor",
+    "acts": {
+     "mayor": {
+      "at": "c",
+      "lift": 9,
+      "expr": "angry",
+      "pose": "crossed"
+     },
+     "pip": {
+      "at": [
+       3,
+       -2
+      ],
+      "tint": "#e8b04a",
+      "neck": 11,
+      "face": "cam",
+      "expr": "smug"
+     }
+    }
+   },
+   {
+    "line": 12,
+    "cam": "close",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "l",
+      "scale": 0.82,
+      "expr": "wink",
+      "talk": true
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "ten-words",
+  "format": "rule",
+  "title": "In {TOWN}, You Only Get 10 Words A Day 🤐 #shorts",
+  "description": "In {TOWN}, everyone gets ten words a day. My sister wasted all of hers before breakfast.",
+  "tags": [
+   "ten words",
+   "funny story",
+   "animation",
+   "town rules"
+  ],
+  "keys": [
+   "ten",
+   "words",
+   "zero",
+   "one",
+   "midnight"
+  ],
+  "lines": [
+   "In {TOWN}, you only get ten words a day.",
+   "Say an eleventh, and your mouth zips shut until midnight.",
+   "So everyone talks very carefully.",
+   "The cop just points.",
+   "Grandma saves all hers for bingo.",
+   "But my little sister used all ten before breakfast.",
+   "Mom, mom, mom, mom, mom, mom, mom, mom, mom, mom.",
+   "Zero words left.",
+   "Then at school, the teacher called on her.",
+   "What's the answer?",
+   "She couldn't say anything.",
+   "So she wrote it on her arm. Correct.",
+   "The teacher gave her a gold star.",
+   "And now the whole class writes on their arms.",
+   "What would you use your ten words on?"
+  ],
+  "shots": [
+   {
+    "line": 0,
+    "set": "square",
+    "cam": "wide",
+    "crowd": {
+     "mood": "idle"
+    },
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "smile"
+     }
+    }
+   },
+   {
+    "line": 0,
+    "w": 5,
+    "cam": "close",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "smug",
+      "talk": true
+     }
+    },
+    "stickers": [
+     {
+      "text": "10",
+      "color": "#ffd21f",
+      "w": 5
+     }
+    ]
+   },
+   {
+    "line": 1,
+    "cam": "medium",
+    "on": "pip",
+    "acts": {
+     "pip": {
+      "at": "c",
+      "expr": "grin",
+      "talk": true
+     }
+    },
+    "stickers": [
+     {
+      "text": "11",
+      "color": "#ff5a4a",
+      "w": 3
+     }
+    ]
+   },
+   {
+    "line": 1,
+    "w": 5,
+    "cam": "close",
+    "on": "pip",
+    "fx": [
+     "shake"
+    ],
+    "acts": {
+     "pip": {
+      "at": "c",
+      "expr": "shocked",
+      "pose": "scared"
+     }
+    },
+    "stickers": [
+     {
+      "text": "ZIP",
+      "color": "#ffffff",
+      "w": 5
+     }
+    ]
+   },
+   {
+    "line": 2,
+    "cam": "wide",
+    "crowd": {
+     "mood": "watch",
+     "expr": "suspicious"
+    }
+   },
+   {
+    "line": 3,
+    "set": "street",
+    "cam": "low",
+    "on": "cop",
+    "acts": {
+     "cop": {
+      "at": "c",
+      "pose": "point",
+      "expr": "smug"
+     }
+    }
+   },
+   {
+    "line": 4,
+    "set": "park",
+    "cam": "medium",
+    "on": "grandma",
+    "acts": {
+     "grandma": {
+      "at": "bench",
+      "pose": "sit",
+      "prop": "sign:BINGO",
+      "expr": "proud"
+     }
+    }
+   },
+   {
+    "line": 5,
+    "set": "home",
+    "cam": "medium",
+    "on": "sis",
+    "acts": {
+     "sis": {
+      "at": "kitchen",
+      "expr": "grin",
+      "pose": "wave"
+     }
+    }
+   },
+   {
+    "line": 6,
+    "cam": "close",
+    "on": "sis",
+    "acts": {
+     "sis": {
+      "at": "kitchen",
+      "expr": "grin",
+      "talk": true
+     }
+    },
+    "stickers": [
+     {
+      "text": "1",
+      "color": "#ffffff",
+      "w": 0
+     },
+     {
+      "text": "5",
+      "color": "#ffffff",
+      "w": 4
+     },
+     {
+      "text": "10",
+      "color": "#ff5a4a",
+      "w": 9
+     }
+    ]
+   },
+   {
+    "line": 6,
+    "w": 6,
+    "cam": "two",
+    "on": "mom",
+    "with": "sis",
+    "acts": {
+     "mom": {
+      "at": "l",
+      "pose": "facepalm",
+      "expr": "bored"
+     },
+     "sis": {
+      "at": "r",
+      "talk": true
+     }
+    }
+   },
+   {
+    "line": 7,
+    "cam": "close",
+    "on": "sis",
+    "fx": [
+     "zoom"
+    ],
+    "acts": {
+     "sis": {
+      "at": "kitchen",
+      "expr": "worried"
+     }
+    },
+    "stickers": [
+     {
+      "text": "0",
+      "color": "#ff5a4a"
+     }
+    ]
+   },
+   {
+    "line": 8,
+    "set": "school",
+    "cam": "medium",
+    "on": "teacher",
+    "board": "7 x 8 = ?",
+    "acts": {
+     "teacher": {
+      "at": "teacher",
+      "pose": "point",
+      "expr": "smile"
+     }
+    }
+   },
+   {
+    "line": 9,
+    "cam": "close",
+    "on": "teacher",
+    "acts": {
+     "teacher": {
+      "at": "teacher",
+      "expr": "suspicious",
+      "talk": true
+     }
+    }
+   },
+   {
+    "line": 10,
+    "cam": "close",
+    "on": "sis",
+    "fx": [
+     "redalert"
+    ],
+    "acts": {
+     "sis": {
+      "at": "desk1",
+      "expr": "nervous"
+     }
+    }
+   },
+   {
+    "line": 11,
+    "cam": "medium",
+    "on": "sis",
+    "acts": {
+     "sis": {
+      "at": "desk1",
+      "pose": "hold",
+      "prop": "sign:56",
+      "expr": "smug"
+     }
+    }
+   },
+   {
+    "line": 11,
+    "w": 7,
+    "cam": "close",
+    "on": "teacher",
+    "fx": [
+     "flash"
+    ],
+    "acts": {
+     "teacher": {
+      "at": "teacher",
+      "expr": "awe"
+     }
+    },
+    "stickers": [
+     {
+      "text": "56",
+      "color": "#7cf08a"
+     }
+    ]
+   },
+   {
+    "line": 12,
+    "cam": "two",
+    "on": "teacher",
+    "with": "sis",
+    "fx": [
+     "confetti"
+    ],
+    "acts": {
+     "teacher": {
+      "at": "l",
+      "pose": "cheer",
+      "expr": "proud"
+     },
+     "sis": {
+      "at": "r",
+      "pose": "cheer",
+      "prop": null,
+      "expr": "love"
+     }
+    },
+    "stickers": [
+     {
+      "text": "★",
+      "color": "#ffd21f"
+     }
+    ]
+   },
+   {
+    "line": 13,
+    "cam": "wide",
+    "crowd": {
+     "mood": "cheer",
+     "prop": "sign:ARMS"
+    },
+    "acts": {
+     "me": {
+      "at": "desk4",
+      "pose": "cheer",
+      "expr": "grin"
+     }
+    }
+   },
+   {
+    "line": 14,
+    "set": "square",
+    "cam": "close",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "wink",
+      "talk": true
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "swallow-gum",
+  "format": "science",
+  "title": "What Happens If You Swallow Gum? 🍬 #shorts",
+  "description": "Does swallowed gum really stay in your stomach for seven years? The people of {TOWN} find out.",
+  "tags": [
+   "science",
+   "gum",
+   "myth",
+   "facts",
+   "animation"
+  ],
+  "keys": [
+   "seven",
+   "years",
+   "days",
+   "thousand",
+   "gum"
+  ],
+  "lines": [
+   "What happens if you swallow gum?",
+   "Everyone in {TOWN} says it stays in your stomach for seven years.",
+   "Grandma says she's been carrying hers since nineteen sixty.",
+   "But that's a myth.",
+   "Your stomach can't break down the gum base. That part is true.",
+   "But it doesn't stick around.",
+   "It just slides through, like everything else.",
+   "In a few days, it's gone.",
+   "Doctors only worry when someone swallows a lot of it, all at once.",
+   "People have been chewing gum for thousands of years. Some old gum still has tooth marks in it.",
+   "So grandma's gum? Long gone.",
+   "Did you believe the seven year rule?"
+  ],
+  "shots": [
+   {
+    "line": 0,
+    "set": "square",
+    "cam": "medium",
+    "on": "me",
+    "crowd": {
+     "mood": "walk"
+    },
+    "acts": {
+     "me": {
+      "at": "c",
+      "prop": "candy",
+      "pose": "hold",
+      "expr": "suspicious"
+     }
+    }
+   },
+   {
+    "line": 0,
+    "w": 3,
+    "cam": "close",
+    "on": "me",
+    "fx": [
+     "zoom"
+    ],
+    "acts": {
+     "me": {
+      "at": "c",
+      "prop": "",
+      "expr": "shocked"
+     }
+    },
+    "stickers": [
+     {
+      "text": "GULP",
+      "color": "#ffffff",
+      "w": 3
+     }
+    ]
+   },
+   {
+    "line": 1,
+    "cam": "wide",
+    "crowd": {
+     "mood": "shocked"
+    },
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "nervous"
+     }
+    }
+   },
+   {
+    "line": 1,
+    "w": 9,
+    "cam": "medium",
+    "on": "pip",
+    "acts": {
+     "pip": {
+      "at": "c",
+      "pose": "point",
+      "expr": "shocked",
+      "talk": true
+     }
+    },
+    "stickers": [
+     {
+      "text": "7 YEARS",
+      "color": "#ff5a4a",
+      "w": 3
+     }
+    ]
+   },
+   {
+    "line": 2,
+    "set": "home",
+    "cam": "medium",
+    "on": "grandma",
+    "acts": {
+     "grandma": {
+      "at": "couch",
+      "pose": "sit",
+      "expr": "proud",
+      "talk": true
+     }
+    },
+    "stickers": [
+     {
+      "text": "1960",
+      "color": "#ffd21f",
+      "w": 6
+     }
+    ]
+   },
+   {
+    "line": 3,
+    "set": "school",
+    "cam": "low",
+    "on": "teacher",
+    "fx": [
+     "flash"
+    ],
+    "board": "MYTH",
+    "acts": {
+     "teacher": {
+      "at": "teacher",
+      "pose": "crossed",
+      "expr": "smug"
+     }
+    }
+   },
+   {
+    "line": 4,
+    "cam": "medium",
+    "on": "teacher",
+    "board": "GUM BASE = NOT DIGESTED",
+    "acts": {
+     "teacher": {
+      "at": "board",
+      "pose": "point",
+      "expr": "smile",
+      "talk": true
+     }
+    }
+   },
+   {
+    "line": 5,
+    "cam": "close",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "desk2",
+      "expr": "suspicious"
+     }
+    }
+   },
+   {
+    "line": 6,
+    "cam": "medium",
+    "on": "teacher",
+    "board": "IN -> OUT",
+    "acts": {
+     "teacher": {
+      "at": "board",
+      "pose": "wave",
+      "expr": "grin"
+     }
+    }
+   },
+   {
+    "line": 7,
+    "cam": "close",
+    "on": "teacher",
+    "acts": {
+     "teacher": {
+      "at": "board",
+      "expr": "wink",
+      "talk": true
+     }
+    },
+    "stickers": [
+     {
+      "text": "2-3 DAYS",
+      "color": "#7cf08a",
+      "w": 3
+     }
+    ]
+   },
+   {
+    "line": 8,
+    "cam": "medium",
+    "on": "teacher",
+    "fx": [
+     "redalert"
+    ],
+    "board": "LOTS AT ONCE = BAD",
+    "acts": {
+     "teacher": {
+      "at": "board",
+      "pose": "point",
+      "expr": "worried"
+     }
+    }
+   },
+   {
+    "line": 9,
+    "set": "park",
+    "cam": "wide",
+    "acts": {
+     "king": {
+      "at": "c",
+      "pose": "hold",
+      "prop": "candy",
+      "expr": "grin"
+     }
+    },
+    "stickers": [
+     {
+      "text": "5000 YRS",
+      "color": "#ffd21f",
+      "w": 7
+     }
+    ]
+   },
+   {
+    "line": 10,
+    "set": "home",
+    "cam": "two",
+    "on": "grandma",
+    "with": "me",
+    "acts": {
+     "grandma": {
+      "at": "l",
+      "pose": "shrug",
+      "expr": "shocked"
+     },
+     "me": {
+      "at": "r",
+      "expr": "grin"
+     }
+    }
+   },
+   {
+    "line": 11,
+    "cam": "close",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "r",
+      "expr": "wink",
+      "talk": true
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "yawn-sleep",
+  "format": "rule",
+  "title": "In {TOWN}, If You Yawn, Everyone Near You Falls Asleep 😴 #shorts",
+  "description": "In {TOWN}, one yawn puts everyone around you to sleep. Don't let grandma near the mall.",
+  "tags": [
+   "yawn",
+   "sleep",
+   "funny story",
+   "animation",
+   "town rules"
+  ],
+  "keys": [
+   "yawn",
+   "asleep",
+   "five",
+   "one",
+   "hundred"
+  ],
+  "lines": [
+   "In {TOWN}, if you yawn, everyone within five steps falls asleep.",
+   "So yawning in public is basically a crime.",
+   "Teachers wear earmuffs. Bus drivers drink six coffees.",
+   "Grandma is the most dangerous person in town.",
+   "She yawns every eight minutes.",
+   "Yesterday she walked into the grocery store.",
+   "Everyone saw her coming. The baker started to run.",
+   "Too late. She yawned.",
+   "One hundred people. Fast asleep.",
+   "Grandma looked around. Shrugged.",
+   "And had the whole store to herself.",
+   "No lines, no waiting.",
+   "Now she does all her shopping like that.",
+   "Would you rather yawn or never sleep again?"
+  ],
+  "shots": [
+   {
+    "line": 0,
+    "set": "square",
+    "cam": "wide",
+    "crowd": {
+     "mood": "walk"
+    },
+    "acts": {
+     "pip": {
+      "at": "c",
+      "expr": "neutral"
+     }
+    }
+   },
+   {
+    "line": 0,
+    "w": 3,
+    "cam": "close",
+    "on": "pip",
+    "acts": {
+     "pip": {
+      "at": "c",
+      "expr": "sleepy",
+      "talk": true
+     }
+    },
+    "stickers": [
+     {
+      "text": "YAWN",
+      "color": "#ffffff",
+      "w": 3
+     }
+    ]
+   },
+   {
+    "line": 0,
+    "w": 7,
+    "cam": "wide",
+    "fx": [
+     "shake"
+    ],
+    "crowd": {
+     "mood": "sleep"
+    },
+    "acts": {
+     "pip": {
+      "at": "c",
+      "expr": "shocked",
+      "pose": "shrug"
+     }
+    },
+    "stickers": [
+     {
+      "text": "ZZZ",
+      "color": "#ffffff",
+      "w": 9
+     }
+    ]
+   },
+   {
+    "line": 1,
+    "set": "street",
+    "cam": "low",
+    "on": "cop",
+    "acts": {
+     "cop": {
+      "at": "c",
+      "pose": "point",
+      "expr": "angry",
+      "prop": "megaphone"
+     }
+    }
+   },
+   {
+    "line": 2,
+    "set": "school",
+    "cam": "medium",
+    "on": "teacher",
+    "board": "NO YAWNING",
+    "acts": {
+     "teacher": {
+      "at": "teacher",
+      "expr": "suspicious",
+      "pose": "crossed"
+     }
+    }
+   },
+   {
+    "line": 2,
+    "w": 4,
+    "set": "street",
+    "cam": "medium",
+    "on": "dad",
+    "acts": {
+     "dad": {
+      "at": "c",
+      "prop": "cup",
+      "pose": "hold",
+      "expr": "dizzy"
+     }
+    },
+    "stickers": [
+     {
+      "text": "x6",
+      "color": "#ffd21f",
+      "w": 3
+     }
+    ]
+   },
+   {
+    "line": 3,
+    "set": "home",
+    "cam": "low",
+    "on": "grandma",
+    "fx": [
+     "redalert"
+    ],
+    "acts": {
+     "grandma": {
+      "at": "c",
+      "expr": "smug",
+      "pose": "crossed"
+     }
+    }
+   },
+   {
+    "line": 4,
+    "cam": "close",
+    "on": "grandma",
+    "acts": {
+     "grandma": {
+      "at": "c",
+      "expr": "sleepy",
+      "talk": true
+     }
+    },
+    "stickers": [
+     {
+      "text": "8 MIN",
+      "color": "#ffffff",
+      "w": 3
+     }
+    ]
+   },
+   {
+    "line": 5,
+    "set": "shop",
+    "cam": "wide",
+    "crowd": {
+     "mood": "walk"
+    },
+    "acts": {
+     "grandma": {
+      "at": "door",
+      "pose": "walk",
+      "expr": "smile"
+     }
+    }
+   },
+   {
+    "line": 6,
+    "cam": "medium",
+    "on": "baker",
+    "crowd": {
+     "mood": "scared"
+    },
+    "acts": {
+     "baker": {
+      "at": "counter",
+      "pose": "scared",
+      "expr": "shocked"
+     }
+    }
+   },
+   {
+    "line": 6,
+    "w": 4,
+    "cam": "medium",
+    "on": "baker",
+    "acts": {
+     "baker": {
+      "at": "aisle",
+      "pose": "run",
+      "expr": "shocked"
+     }
+    }
+   },
+   {
+    "line": 7,
+    "cam": "close",
+    "on": "grandma",
+    "fx": [
+     "zoom"
+    ],
+    "acts": {
+     "grandma": {
+      "at": "c",
+      "expr": "sleepy",
+      "pose": "arms_up"
+     }
+    },
+    "stickers": [
+     {
+      "text": "YAWN",
+      "color": "#ffffff",
+      "w": 2
+     }
+    ]
+   },
+   {
+    "line": 8,
+    "cam": "drone",
+    "fx": [
+     "shake"
+    ],
+    "crowd": {
+     "mood": "sleep"
+    },
+    "acts": {
+     "grandma": {
+      "at": "c"
+     },
+     "baker": {
+      "at": "aisle",
+      "pose": "fall",
+      "expr": "sleepy"
+     }
+    },
+    "stickers": [
+     {
+      "text": "100",
+      "color": "#ffd21f",
+      "w": 0
+     }
+    ]
+   },
+   {
+    "line": 9,
+    "cam": "medium",
+    "on": "grandma",
+    "acts": {
+     "grandma": {
+      "at": "c",
+      "pose": "shrug",
+      "expr": "bored"
+     }
+    }
+   },
+   {
+    "line": 10,
+    "cam": "pull",
+    "on": "grandma",
+    "acts": {
+     "grandma": {
+      "at": "aisle",
+      "pose": "walk",
+      "prop": "cake",
+      "expr": "proud"
+     }
+    }
+   },
+   {
+    "line": 11,
+    "cam": "medium",
+    "on": "grandma",
+    "acts": {
+     "grandma": {
+      "at": "counter",
+      "pose": "cheer",
+      "expr": "grin"
+     }
+    },
+    "stickers": [
+     {
+      "text": "0 LINE",
+      "color": "#7cf08a"
+     }
+    ]
+   },
+   {
+    "line": 12,
+    "set": "street",
+    "cam": "two",
+    "on": "grandma",
+    "with": "me",
+    "crowd": {
+     "mood": "sleep"
+    },
+    "acts": {
+     "grandma": {
+      "at": "l",
+      "pose": "hold",
+      "prop": "gift",
+      "expr": "smug"
+     },
+     "me": {
+      "at": "r",
+      "pose": "facepalm"
+     }
+    }
+   },
+   {
+    "line": 13,
+    "cam": "close",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "r",
+      "expr": "wink",
+      "talk": true
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "money-trees",
+  "format": "whatif",
+  "title": "What If Money Really Grew On Trees In {TOWN}? 💸 #shorts",
+  "description": "What if money really grew on trees? In {TOWN}, we found out the hard way.",
+  "tags": [
+   "what if",
+   "money",
+   "funny story",
+   "animation"
+  ],
+  "keys": [
+   "money",
+   "trees",
+   "dollar",
+   "million",
+   "leaf"
+  ],
+  "lines": [
+   "What if money really grew on trees in {TOWN}?",
+   "At first, everyone was rich.",
+   "Dad quit his job to become a full-time gardener.",
+   "Grandma planted forty trees in her backyard.",
+   "But then, everyone had a million dollars.",
+   "So a single donut cost a million dollars.",
+   "The baker got so rich, he couldn't find his bakery. It was under a pile of cash.",
+   "Then fall came.",
+   "And all the money fell off the trees.",
+   "We had to rake it. For weeks.",
+   "Now the most valuable thing in town is a leaf blower.",
+   "Would you want a money tree?"
+  ],
+  "shots": [
+   {
+    "line": 0,
+    "set": "park",
+    "cam": "wide",
+    "props": [
+     {
+      "name": "tree",
+      "at": "c",
+      "scale": 1.5
+     }
+    ],
+    "acts": {
+     "me": {
+      "at": "l",
+      "expr": "awe"
+     }
+    }
+   },
+   {
+    "line": 0,
+    "w": 3,
+    "cam": "low",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "l",
+      "prop": "money",
+      "pose": "hold",
+      "expr": "grin"
+     }
+    },
+    "stickers": [
+     {
+      "text": "$$$",
+      "color": "#7cf08a",
+      "w": 3
+     }
+    ]
+   },
+   {
+    "line": 1,
+    "set": "square",
+    "cam": "wide",
+    "fx": [
+     "confetti"
+    ],
+    "crowd": {
+     "mood": "cheer",
+     "prop": "money"
+    }
+   },
+   {
+    "line": 2,
+    "set": "home",
+    "cam": "medium",
+    "on": "dad",
+    "acts": {
+     "dad": {
+      "at": "door",
+      "prop": "shovel",
+      "pose": "hold",
+      "expr": "proud",
+      "talk": true
+     }
+    }
+   },
+   {
+    "line": 3,
+    "set": "park",
+    "cam": "medium",
+    "on": "grandma",
+    "acts": {
+     "grandma": {
+      "at": "r",
+      "prop": "shovel",
+      "pose": "hold",
+      "expr": "smug"
+     }
+    },
+    "stickers": [
+     {
+      "text": "40",
+      "color": "#ffd21f",
+      "w": 2
+     }
+    ]
+   },
+   {
+    "line": 4,
+    "set": "square",
+    "cam": "drone",
+    "crowd": {
+     "mood": "dance",
+     "prop": "money"
+    },
+    "stickers": [
+     {
+      "text": "$1,000,000",
+      "color": "#7cf08a",
+      "w": 4
+     }
+    ]
+   },
+   {
+    "line": 5,
+    "set": "shop",
+    "cam": "two",
+    "on": "baker",
+    "with": "me",
+    "acts": {
+     "baker": {
+      "at": "counter",
+      "prop": "donut",
+      "pose": "hold",
+      "expr": "smug",
+      "talk": true
+     },
+     "me": {
+      "at": "l",
+      "expr": "shocked"
+     }
+    },
+    "stickers": [
+     {
+      "text": "$1M",
+      "color": "#ff5a4a",
+      "w": 3
+     }
+    ]
+   },
+   {
+    "line": 6,
+    "cam": "medium",
+    "on": "baker",
+    "acts": {
+     "baker": {
+      "at": "c",
+      "prop": "money",
+      "pose": "hold",
+      "expr": "love"
+     }
+    }
+   },
+   {
+    "line": 6,
+    "w": 8,
+    "cam": "low",
+    "on": "baker",
+    "fx": [
+     "shake"
+    ],
+    "acts": {
+     "baker": {
+      "at": "c",
+      "pose": "shrug",
+      "expr": "dizzy"
+     }
+    },
+    "props": [
+     {
+      "name": "crate",
+      "at": "c",
+      "scale": 1
+     }
+    ],
+    "stickers": [
+     {
+      "text": "WHERE?",
+      "color": "#ffffff",
+      "w": 8
+     }
+    ]
+   },
+   {
+    "line": 7,
+    "set": "park",
+    "cam": "wide",
+    "fx": [
+     "rain"
+    ],
+    "acts": {
+     "me": {
+      "at": "l",
+      "prop": "",
+      "expr": "worried"
+     }
+    }
+   },
+   {
+    "line": 8,
+    "cam": "crane",
+    "on": "me",
+    "fx": [
+     "confetti",
+     "shake"
+    ],
+    "crowd": {
+     "mood": "shocked"
+    },
+    "acts": {
+     "me": {
+      "at": "l",
+      "pose": "arms_up",
+      "expr": "shocked"
+     }
+    }
+   },
+   {
+    "line": 9,
+    "cam": "medium",
+    "on": "dad",
+    "acts": {
+     "dad": {
+      "at": "c",
+      "prop": "broom",
+      "pose": "hold",
+      "expr": "bored"
+     }
+    },
+    "stickers": [
+     {
+      "text": "WEEKS",
+      "color": "#ffffff",
+      "w": 4
+     }
+    ]
+   },
+   {
+    "line": 10,
+    "set": "square",
+    "cam": "low",
+    "on": "mayor",
+    "acts": {
+     "mayor": {
+      "at": "c",
+      "prop": "lamp",
+      "pose": "hold",
+      "expr": "proud"
+     }
+    },
+    "crowd": {
+     "mood": "watch",
+     "expr": "awe"
+    }
+   },
+   {
+    "line": 11,
+    "cam": "close",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "wink",
+      "talk": true
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "nosy-neck",
+  "format": "rule",
+  "title": "In {TOWN}, Your Neck Grows Every Time You're Nosy 🦒 #shorts",
+  "description": "In {TOWN}, being nosy makes your neck longer. Our neighbor's neck is out of control.",
+  "tags": [
+   "nosy",
+   "neighbor",
+   "funny story",
+   "animation",
+   "town rules"
+  ],
+  "keys": [
+   "nosy",
+   "neck",
+   "inch",
+   "fifteen",
+   "feet"
+  ],
+  "lines": [
+   "In {TOWN}, every time you're nosy, your neck grows one inch.",
+   "Read someone's text? One inch.",
+   "Listen through a wall? Two inches.",
+   "Most people have normal necks.",
+   "But our neighbor, the bully, is fifteen feet tall now.",
+   "He watches everyone over the fences.",
+   "He knows who ate whose lunch. He knows everything.",
+   "Then one day, he peeked into the mayor's office.",
+   "His neck grew so high, he got stuck in a tree.",
+   "The whole town came to look.",
+   "Which, of course, made everyone's neck grow.",
+   "Now the whole town is fifteen feet tall.",
+   "Would you rather be nosy or normal?"
+  ],
+  "shots": [
+   {
+    "line": 0,
+    "set": "street",
+    "cam": "wide",
+    "crowd": {
+     "mood": "walk"
+    },
+    "acts": {
+     "pip": {
+      "at": "c",
+      "expr": "suspicious"
+     }
+    }
+   },
+   {
+    "line": 0,
+    "w": 6,
+    "cam": "low",
+    "on": "pip",
+    "acts": {
+     "pip": {
+      "at": "c",
+      "neck": 1,
+      "grow": true,
+      "expr": "shocked"
+     }
+    },
+    "stickers": [
+     {
+      "text": "+1",
+      "color": "#ffd21f",
+      "w": 8
+     }
+    ]
+   },
+   {
+    "line": 1,
+    "cam": "two",
+    "on": "pip",
+    "with": "sis",
+    "acts": {
+     "pip": {
+      "at": "l",
+      "neck": 1.6,
+      "grow": true,
+      "expr": "suspicious",
+      "pose": "sneak"
+     },
+     "sis": {
+      "at": "r",
+      "prop": "phone",
+      "pose": "hold",
+      "expr": "smile"
+     }
+    }
+   },
+   {
+    "line": 2,
+    "set": "home",
+    "cam": "medium",
+    "on": "pip",
+    "acts": {
+     "pip": {
+      "at": "door",
+      "neck": 3,
+      "grow": true,
+      "pose": "sneak",
+      "expr": "suspicious"
+     }
+    },
+    "stickers": [
+     {
+      "text": "+2",
+      "color": "#ffd21f",
+      "w": 3
+     }
+    ]
+   },
+   {
+    "line": 3,
+    "set": "square",
+    "cam": "wide",
+    "crowd": {
+     "mood": "idle"
+    },
+    "acts": {
+     "pip": {
+      "at": "c",
+      "neck": 0,
+      "expr": "smile"
+     }
+    }
+   },
+   {
+    "line": 4,
+    "set": "street",
+    "cam": "crane",
+    "on": "bully",
+    "acts": {
+     "bully": {
+      "at": "c",
+      "neck": 14,
+      "expr": "smug",
+      "pose": "crossed"
+     }
+    },
+    "stickers": [
+     {
+      "text": "15 FT",
+      "color": "#ffd21f",
+      "w": 6
+     }
+    ]
+   },
+   {
+    "line": 5,
+    "cam": "top",
+    "on": "bully",
+    "acts": {
+     "bully": {
+      "at": "c",
+      "expr": "suspicious",
+      "face": "away"
+     }
+    }
+   },
+   {
+    "line": 6,
+    "cam": "top",
+    "on": "bully",
+    "acts": {
+     "bully": {
+      "at": "c",
+      "expr": "smug",
+      "pose": "point",
+      "talk": true
+     }
+    }
+   },
+   {
+    "line": 7,
+    "set": "square",
+    "cam": "low",
+    "on": "bully",
+    "acts": {
+     "bully": {
+      "at": "hall",
+      "neck": 14,
+      "expr": "suspicious",
+      "pose": "sneak"
+     }
+    }
+   },
+   {
+    "line": 8,
+    "set": "park",
+    "cam": "wide",
+    "on": "bully",
+    "fx": [
+     "shake"
+    ],
+    "acts": {
+     "bully": {
+      "at": "c",
+      "neck": 22,
+      "grow": true,
+      "expr": "shocked",
+      "pose": "scared"
+     }
+    },
+    "props": [
+     {
+      "name": "tree",
+      "at": [
+       0,
+       -6
+      ],
+      "scale": 2.2
+     }
+    ],
+    "stickers": [
+     {
+      "text": "STUCK",
+      "color": "#ff5a4a",
+      "w": 5
+     }
+    ]
+   },
+   {
+    "line": 9,
+    "cam": "wide",
+    "crowd": {
+     "mood": "watch",
+     "expr": "awe"
+    },
+    "acts": {
+     "bully": {
+      "at": "c",
+      "neck": 22
+     }
+    }
+   },
+   {
+    "line": 10,
+    "cam": "wide",
+    "fx": [
+     "zoom"
+    ],
+    "crowd": {
+     "mood": "shocked",
+     "neck": [
+      6,
+      12
+     ]
+    },
+    "acts": {
+     "bully": {
+      "at": "c",
+      "neck": 22
+     }
+    }
+   },
+   {
+    "line": 11,
+    "set": "square",
+    "cam": "drone",
+    "crowd": {
+     "mood": "cheer",
+     "neck": [
+      10,
+      12
+     ]
+    },
+    "acts": {
+     "me": {
+      "at": "c",
+      "neck": 10,
+      "expr": "grin"
+     }
+    }
+   },
+   {
+    "line": 12,
+    "cam": "close",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "c",
+      "neck": 10,
+      "expr": "wink",
+      "talk": true
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "grades-height",
+  "format": "rule",
+  "title": "In {TOWN}, Your Height Depends On Your Grades 📏 #shorts",
+  "description": "In {TOWN}, an A makes you taller and an F makes you shrink. Report card day is wild.",
+  "tags": [
+   "report card",
+   "grades",
+   "funny story",
+   "animation",
+   "town rules"
+  ],
+  "keys": [
+   "A",
+   "F",
+   "inch",
+   "taller",
+   "shrink"
+  ],
+  "lines": [
+   "In {TOWN}, your height depends on your grades.",
+   "Every A makes you one inch taller. Every F shrinks you two.",
+   "The smartest kid in school has to duck under doors.",
+   "The bully is the size of a hamster.",
+   "Today was report card day.",
+   "I opened mine. Five A's.",
+   "I grew so fast I bonked my head on the ceiling.",
+   "Then Pip opened his. All F's.",
+   "He shrank until he was smaller than his pencil.",
+   "I felt bad, so I made him a deal.",
+   "I'll help him study, and he'll ride on my shoulder.",
+   "Next report card, we're the same size.",
+   "Would you study harder to be taller?"
+  ],
+  "shots": [
+   {
+    "line": 0,
+    "set": "school",
+    "cam": "wide",
+    "board": "REPORT CARDS TODAY",
+    "acts": {
+     "teacher": {
+      "at": "teacher",
+      "expr": "smile"
+     },
+     "me": {
+      "at": "desk2",
+      "expr": "nervous"
+     },
+     "pip": {
+      "at": "desk3",
+      "expr": "smile"
+     }
+    }
+   },
+   {
+    "line": 0,
+    "w": 3,
+    "cam": "close",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "desk2",
+      "expr": "worried"
+     }
+    }
+   },
+   {
+    "line": 1,
+    "cam": "low",
+    "on": "teacher",
+    "acts": {
+     "teacher": {
+      "at": "teacher",
+      "scale": 1.2,
+      "grow": true,
+      "pose": "point",
+      "expr": "proud"
+     }
+    },
+    "stickers": [
+     {
+      "text": "A = +1",
+      "color": "#7cf08a",
+      "w": 1
+     }
+    ]
+   },
+   {
+    "line": 1,
+    "w": 7,
+    "cam": "medium",
+    "on": "bully",
+    "acts": {
+     "bully": {
+      "at": "c",
+      "scale": 0.6,
+      "grow": true,
+      "expr": "shocked"
+     }
+    },
+    "stickers": [
+     {
+      "text": "F = -2",
+      "color": "#ff5a4a",
+      "w": 2
+     }
+    ]
+   },
+   {
+    "line": 2,
+    "set": "street",
+    "cam": "medium",
+    "on": "sis",
+    "acts": {
+     "sis": {
+      "at": "door",
+      "scale": 1.7,
+      "pose": "bow",
+      "prop": "book",
+      "expr": "proud"
+     }
+    }
+   },
+   {
+    "line": 3,
+    "cam": "low",
+    "on": "bully",
+    "acts": {
+     "bully": {
+      "at": "c",
+      "scale": 0.15,
+      "expr": "angry",
+      "pose": "crossed"
+     }
+    }
+   },
+   {
+    "line": 4,
+    "set": "school",
+    "cam": "wide",
+    "fx": [
+     "redalert"
+    ],
+    "acts": {
+     "teacher": {
+      "at": "teacher",
+      "scale": 1,
+      "prop": "clipboard",
+      "pose": "hold"
+     },
+     "me": {
+      "at": "desk2"
+     },
+     "pip": {
+      "at": "desk3"
+     }
+    }
+   },
+   {
+    "line": 5,
+    "cam": "close",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "desk2",
+      "prop": "clipboard",
+      "pose": "hold",
+      "expr": "awe"
+     }
+    },
+    "stickers": [
+     {
+      "text": "AAAAA",
+      "color": "#7cf08a",
+      "w": 4
+     }
+    ]
+   },
+   {
+    "line": 6,
+    "cam": "crane",
+    "on": "me",
+    "fx": [
+     "shake"
+    ],
+    "acts": {
+     "me": {
+      "at": "desk2",
+      "scale": 1.9,
+      "grow": true,
+      "pose": "arms_up",
+      "expr": "shocked"
+     }
+    },
+    "stickers": [
+     {
+      "text": "BONK",
+      "color": "#ffffff",
+      "w": 6
+     }
+    ]
+   },
+   {
+    "line": 7,
+    "cam": "close",
+    "on": "pip",
+    "acts": {
+     "pip": {
+      "at": "desk3",
+      "prop": "clipboard",
+      "pose": "hold",
+      "expr": "worried"
+     }
+    },
+    "stickers": [
+     {
+      "text": "FFFFF",
+      "color": "#ff5a4a",
+      "w": 5
+     }
+    ]
+   },
+   {
+    "line": 8,
+    "cam": "medium",
+    "on": "pip",
+    "acts": {
+     "pip": {
+      "at": "desk3",
+      "scale": 0.18,
+      "grow": true,
+      "pose": "scared",
+      "expr": "cry"
+     }
+    }
+   },
+   {
+    "line": 9,
+    "cam": "two",
+    "on": "me",
+    "with": "pip",
+    "acts": {
+     "me": {
+      "at": "l",
+      "scale": 1.9,
+      "expr": "sad"
+     },
+     "pip": {
+      "at": "r",
+      "scale": 0.18,
+      "expr": "cry"
+     }
+    }
+   },
+   {
+    "line": 10,
+    "set": "home",
+    "cam": "medium",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "table",
+      "scale": 1.9,
+      "prop": "book",
+      "pose": "hold",
+      "expr": "proud"
+     },
+     "pip": {
+      "at": [
+       0.9,
+       0
+      ],
+      "lift": 7.5,
+      "scale": 0.18,
+      "expr": "grin",
+      "pose": "cheer"
+     }
+    }
+   },
+   {
+    "line": 11,
+    "set": "school",
+    "cam": "two",
+    "on": "me",
+    "with": "pip",
+    "fx": [
+     "confetti"
+    ],
+    "acts": {
+     "me": {
+      "at": "l",
+      "scale": 1.3,
+      "grow": true,
+      "prop": "",
+      "pose": "cheer",
+      "expr": "grin"
+     },
+     "pip": {
+      "at": "r",
+      "lift": 0,
+      "scale": 1.3,
+      "grow": true,
+      "pose": "cheer",
+      "expr": "grin"
+     }
+    }
+   },
+   {
+    "line": 12,
+    "cam": "close",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "l",
+      "expr": "wink",
+      "talk": true
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "space-no-suit",
+  "format": "science",
+  "title": "What Happens If You Go To Space Without A Suit? 🚀 #shorts",
+  "description": "Would you explode in space without a suit? The real answer, told in {TOWN}.",
+  "tags": [
+   "science",
+   "space",
+   "astronaut",
+   "facts",
+   "animation"
+  ],
+  "keys": [
+   "fifteen",
+   "seconds",
+   "explode",
+   "boil",
+   "breath"
+  ],
+  "lines": [
+   "What happens if you go to space without a suit?",
+   "In the movies, people explode. Pop.",
+   "In real life, you don't explode.",
+   "First, never hold your breath. The air in your lungs would push out and hurt them.",
+   "Then, the water on your tongue starts to boil. Even though it's freezing.",
+   "Your skin swells up, but your skin is strong enough to hold you together.",
+   "You'd stay awake for about fifteen seconds.",
+   "That actually happened to a NASA test subject in a vacuum room in nineteen sixty-six.",
+   "The last thing he remembered was his spit bubbling.",
+   "They pumped the air back in fast. He was okay.",
+   "So in {TOWN}, the space suit is always the first thing you pack.",
+   "Would you still go to space?"
+  ],
+  "shots": [
+   {
+    "line": 0,
+    "set": "park",
+    "cam": "wide",
+    "fx": [
+     "night"
+    ],
+    "acts": {
+     "me": {
+      "at": "c",
+      "lift": 4,
+      "pose": "float",
+      "expr": "awe"
+     }
+    }
+   },
+   {
+    "line": 0,
+    "w": 5,
+    "cam": "close",
+    "on": "me",
+    "fx": [
+     "night"
+    ],
+    "acts": {
+     "me": {
+      "at": "c",
+      "lift": 4,
+      "expr": "shocked"
+     }
+    }
+   },
+   {
+    "line": 1,
+    "set": "home",
+    "cam": "medium",
+    "on": "pip",
+    "acts": {
+     "pip": {
+      "at": "couch",
+      "pose": "sit",
+      "prop": "phone",
+      "expr": "shocked"
+     }
+    },
+    "stickers": [
+     {
+      "text": "POP",
+      "color": "#ff5a4a",
+      "w": 5
+     }
+    ]
+   },
+   {
+    "line": 2,
+    "set": "school",
+    "cam": "low",
+    "on": "teacher",
+    "fx": [
+     "flash"
+    ],
+    "board": "NO EXPLODING",
+    "acts": {
+     "teacher": {
+      "at": "teacher",
+      "pose": "crossed",
+      "expr": "smug"
+     }
+    }
+   },
+   {
+    "line": 3,
+    "cam": "medium",
+    "on": "teacher",
+    "fx": [
+     "redalert"
+    ],
+    "board": "DON'T HOLD YOUR BREATH",
+    "acts": {
+     "teacher": {
+      "at": "board",
+      "pose": "point",
+      "expr": "worried",
+      "talk": true
+     }
+    }
+   },
+   {
+    "line": 4,
+    "set": "park",
+    "cam": "close",
+    "on": "me",
+    "fx": [
+     "night"
+    ],
+    "acts": {
+     "me": {
+      "at": "c",
+      "lift": 4,
+      "pose": "float",
+      "expr": "dizzy"
+     }
+    },
+    "stickers": [
+     {
+      "text": "BOIL",
+      "color": "#7cc8f0",
+      "w": 7
+     }
+    ]
+   },
+   {
+    "line": 5,
+    "cam": "medium",
+    "on": "me",
+    "fx": [
+     "night"
+    ],
+    "acts": {
+     "me": {
+      "at": "c",
+      "lift": 4,
+      "scale": 1.15,
+      "grow": true,
+      "pose": "float",
+      "expr": "shocked"
+     }
+    }
+   },
+   {
+    "line": 6,
+    "cam": "close",
+    "on": "me",
+    "fx": [
+     "night",
+     "slowpush"
+    ],
+    "acts": {
+     "me": {
+      "at": "c",
+      "scale": 1,
+      "expr": "sleepy"
+     }
+    },
+    "stickers": [
+     {
+      "text": "15 SEC",
+      "color": "#ffd21f",
+      "w": 5
+     }
+    ]
+   },
+   {
+    "line": 7,
+    "set": "school",
+    "cam": "medium",
+    "on": "teacher",
+    "board": "1966",
+    "acts": {
+     "teacher": {
+      "at": "board",
+      "pose": "point",
+      "expr": "smile",
+      "talk": true
+     }
+    },
+    "stickers": [
+     {
+      "text": "1966",
+      "color": "#ffd21f",
+      "w": 13
+     }
+    ]
+   },
+   {
+    "line": 8,
+    "cam": "close",
+    "on": "cop",
+    "acts": {
+     "cop": {
+      "at": "c",
+      "expr": "dizzy"
+     }
+    }
+   },
+   {
+    "line": 9,
+    "cam": "two",
+    "on": "cop",
+    "with": "teacher",
+    "fx": [
+     "flash"
+    ],
+    "acts": {
+     "cop": {
+      "at": "l",
+      "pose": "cheer",
+      "expr": "grin"
+     },
+     "teacher": {
+      "at": "r",
+      "pose": "cheer",
+      "expr": "proud"
+     }
+    },
+    "stickers": [
+     {
+      "text": "OK!",
+      "color": "#7cf08a",
+      "w": 6
+     }
+    ]
+   },
+   {
+    "line": 10,
+    "set": "home",
+    "cam": "medium",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "c",
+      "lift": 0,
+      "prop": "backpack",
+      "pose": "hold",
+      "expr": "proud"
+     }
+    }
+   },
+   {
+    "line": 11,
+    "cam": "close",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "c",
+      "prop": "",
+      "expr": "wink",
+      "talk": true
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "homework-ghost",
+  "format": "rule",
+  "title": "In {TOWN}, Skip Homework And You Turn Invisible 👻 #shorts",
+  "description": "In {TOWN}, every skipped homework makes you a little more see-through. Pip went full ghost.",
+  "tags": [
+   "homework",
+   "invisible",
+   "ghost",
+   "funny story",
+   "animation"
+  ],
+  "keys": [
+   "homework",
+   "invisible",
+   "ghost",
+   "seven",
+   "days"
+  ],
+  "lines": [
+   "In {TOWN}, every time you skip your homework, you turn a little more see-through.",
+   "Skip one, you look a bit pale.",
+   "Skip a whole week, and you're a full ghost.",
+   "Teachers can see right through excuses here. Literally.",
+   "My best friend Pip thought this was amazing.",
+   "He skipped seven days in a row.",
+   "Full ghost. He walked through walls. Into the candy shop.",
+   "He didn't pay for anything.",
+   "But then, nobody could see him at his birthday party.",
+   "Everyone sang to an empty chair.",
+   "He did all his homework that night. Every page.",
+   "By morning, he was back.",
+   "Would you skip homework to be invisible?"
+  ],
+  "shots": [
+   {
+    "line": 0,
+    "set": "school",
+    "cam": "wide",
+    "board": "HOMEWORK DUE",
+    "acts": {
+     "teacher": {
+      "at": "teacher",
+      "expr": "suspicious"
+     },
+     "pip": {
+      "at": "desk3",
+      "expr": "bored"
+     }
+    }
+   },
+   {
+    "line": 0,
+    "w": 8,
+    "cam": "close",
+    "on": "pip",
+    "acts": {
+     "pip": {
+      "at": "desk3",
+      "tint": "ghost",
+      "expr": "shocked"
+     }
+    },
+    "stickers": [
+     {
+      "text": "SKIP",
+      "color": "#ff5a4a",
+      "w": 0
+     }
+    ]
+   },
+   {
+    "line": 1,
+    "cam": "medium",
+    "on": "pip",
+    "acts": {
+     "pip": {
+      "at": "desk3",
+      "tint": null,
+      "expr": "nervous"
+     }
+    }
+   },
+   {
+    "line": 2,
+    "cam": "medium",
+    "on": "pip",
+    "fx": [
+     "flash"
+    ],
+    "acts": {
+     "pip": {
+      "at": "desk3",
+      "tint": "ghost",
+      "pose": "float",
+      "expr": "awe"
+     }
+    },
+    "stickers": [
+     {
+      "text": "BOO",
+      "color": "#ffffff",
+      "w": 5
+     }
+    ]
+   },
+   {
+    "line": 3,
+    "cam": "low",
+    "on": "teacher",
+    "acts": {
+     "teacher": {
+      "at": "teacher",
+      "expr": "smug",
+      "pose": "crossed",
+      "talk": true
+     }
+    }
+   },
+   {
+    "line": 4,
+    "set": "square",
+    "cam": "two",
+    "on": "pip",
+    "with": "me",
+    "acts": {
+     "pip": {
+      "at": "l",
+      "tint": null,
+      "pose": "cheer",
+      "expr": "grin"
+     },
+     "me": {
+      "at": "r",
+      "expr": "suspicious"
+     }
+    }
+   },
+   {
+    "line": 5,
+    "set": "home",
+    "cam": "medium",
+    "on": "pip",
+    "acts": {
+     "pip": {
+      "at": "couch",
+      "pose": "sit",
+      "prop": "phone",
+      "expr": "smug"
+     }
+    },
+    "stickers": [
+     {
+      "text": "7 DAYS",
+      "color": "#ffd21f",
+      "w": 2
+     }
+    ]
+   },
+   {
+    "line": 6,
+    "set": "square",
+    "cam": "low",
+    "on": "pip",
+    "acts": {
+     "pip": {
+      "at": "c",
+      "tint": "ghost",
+      "prop": "",
+      "pose": "float",
+      "expr": "grin"
+     }
+    }
+   },
+   {
+    "line": 6,
+    "w": 5,
+    "cam": "medium",
+    "on": "pip",
+    "acts": {
+     "pip": {
+      "at": "candy",
+      "tint": "ghost",
+      "pose": "walk",
+      "expr": "smug"
+     }
+    }
+   },
+   {
+    "line": 7,
+    "set": "shop",
+    "cam": "two",
+    "on": "pip",
+    "with": "baker",
+    "acts": {
+     "pip": {
+      "at": "l",
+      "tint": "ghost",
+      "prop": "candy",
+      "pose": "hold",
+      "expr": "love"
+     },
+     "baker": {
+      "at": "r",
+      "expr": "suspicious",
+      "face": "cam"
+     }
+    }
+   },
+   {
+    "line": 8,
+    "set": "home",
+    "cam": "wide",
+    "fx": [
+     "confetti"
+    ],
+    "acts": {
+     "mom": {
+      "at": "l",
+      "prop": "cake",
+      "pose": "hold",
+      "expr": "smile"
+     },
+     "dad": {
+      "at": "r",
+      "pose": "cheer",
+      "expr": "smile"
+     },
+     "pip": {
+      "at": "table",
+      "tint": "ghost",
+      "prop": "",
+      "pose": "wave",
+      "expr": "sad"
+     }
+    }
+   },
+   {
+    "line": 9,
+    "cam": "close",
+    "on": "pip",
+    "acts": {
+     "pip": {
+      "at": "table",
+      "tint": "ghost",
+      "expr": "cry"
+     }
+    },
+    "stickers": [
+     {
+      "text": "HELLO?",
+      "color": "#ffffff",
+      "w": 2
+     }
+    ]
+   },
+   {
+    "line": 10,
+    "cam": "medium",
+    "on": "pip",
+    "fx": [
+     "night",
+     "slowpush"
+    ],
+    "acts": {
+     "pip": {
+      "at": "table",
+      "tint": "ghost",
+      "prop": "book",
+      "pose": "hold",
+      "expr": "worried"
+     }
+    }
+   },
+   {
+    "line": 11,
+    "set": "square",
+    "cam": "medium",
+    "on": "pip",
+    "fx": [
+     "flash"
+    ],
+    "crowd": {
+     "mood": "cheer"
+    },
+    "acts": {
+     "pip": {
+      "at": "c",
+      "tint": null,
+      "prop": "",
+      "pose": "cheer",
+      "expr": "grin"
+     }
+    }
+   },
+   {
+    "line": 12,
+    "cam": "close",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "wink",
+      "talk": true
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "candy-rain",
+  "format": "whatif",
+  "title": "What If It Rained Candy In {TOWN}? 🍬 #shorts",
+  "description": "What if the rain in {TOWN} turned into candy? Every kid's dream, until the dentist showed up.",
+  "tags": [
+   "what if",
+   "candy",
+   "funny story",
+   "animation"
+  ],
+  "keys": [
+   "candy",
+   "rain",
+   "three",
+   "days",
+   "dentist"
+  ],
+  "lines": [
+   "What if it rained candy in {TOWN}?",
+   "Day one, every kid ran outside with a bucket.",
+   "My sister ate so much, she started to vibrate.",
+   "Day two, the streets turned sticky.",
+   "Cars got stuck. Dogs got stuck. The mayor got stuck.",
+   "Day three, the storm didn't stop.",
+   "Gummy bears piled up to the windows.",
+   "Then a hero showed up. The town dentist.",
+   "She handed every kid a toothbrush.",
+   "And we brushed for three days straight.",
+   "Now when it rains candy, we just close the umbrellas and smile.",
+   "Would you go outside in candy rain?"
+  ],
+  "shots": [
+   {
+    "line": 0,
+    "set": "street",
+    "cam": "wide",
+    "fx": [
+     "confetti"
+    ],
+    "crowd": {
+     "mood": "shocked"
+    },
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "awe",
+      "pose": "arms_up"
+     }
+    }
+   },
+   {
+    "line": 0,
+    "w": 4,
+    "cam": "close",
+    "on": "me",
+    "fx": [
+     "confetti"
+    ],
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "love"
+     }
+    },
+    "stickers": [
+     {
+      "text": "CANDY",
+      "color": "#ff8fc0",
+      "w": 4
+     }
+    ]
+   },
+   {
+    "line": 1,
+    "set": "park",
+    "cam": "wide",
+    "fx": [
+     "confetti"
+    ],
+    "crowd": {
+     "mood": "run",
+     "prop": "cup"
+    },
+    "stickers": [
+     {
+      "text": "DAY 1",
+      "color": "#ffffff",
+      "w": 0
+     }
+    ]
+   },
+   {
+    "line": 2,
+    "cam": "close",
+    "on": "sis",
+    "fx": [
+     "confetti",
+     "shake"
+    ],
+    "acts": {
+     "sis": {
+      "at": "c",
+      "prop": "candy",
+      "pose": "hold",
+      "expr": "dizzy"
+     }
+    }
+   },
+   {
+    "line": 3,
+    "set": "street",
+    "cam": "drone",
+    "fx": [
+     "confetti"
+    ],
+    "crowd": {
+     "mood": "walk",
+     "tint": "#ff8fc0"
+    },
+    "stickers": [
+     {
+      "text": "DAY 2",
+      "color": "#ffffff",
+      "w": 0
+     }
+    ]
+   },
+   {
+    "line": 4,
+    "cam": "medium",
+    "on": "cop",
+    "fx": [
+     "confetti"
+    ],
+    "acts": {
+     "cop": {
+      "at": "road",
+      "pose": "run",
+      "expr": "worried"
+     }
+    }
+   },
+   {
+    "line": 4,
+    "w": 6,
+    "set": "square",
+    "cam": "low",
+    "on": "mayor",
+    "fx": [
+     "confetti",
+     "zoom"
+    ],
+    "acts": {
+     "mayor": {
+      "at": "c",
+      "tint": "#ff8fc0",
+      "pose": "crossed",
+      "expr": "angry"
+     }
+    },
+    "stickers": [
+     {
+      "text": "STUCK",
+      "color": "#ffffff",
+      "w": 7
+     }
+    ]
+   },
+   {
+    "line": 5,
+    "set": "home",
+    "cam": "medium",
+    "on": "mom",
+    "fx": [
+     "confetti",
+     "redalert"
+    ],
+    "acts": {
+     "mom": {
+      "at": "c",
+      "prop": "umbrella",
+      "pose": "hold",
+      "expr": "worried"
+     }
+    },
+    "stickers": [
+     {
+      "text": "DAY 3",
+      "color": "#ff5a4a",
+      "w": 0
+     }
+    ]
+   },
+   {
+    "line": 6,
+    "set": "street",
+    "cam": "low",
+    "on": "me",
+    "fx": [
+     "confetti",
+     "shake"
+    ],
+    "acts": {
+     "me": {
+      "at": "door",
+      "pose": "scared",
+      "expr": "shocked"
+     }
+    },
+    "props": [
+     {
+      "name": "gift",
+      "at": "c",
+      "scale": 3
+     }
+    ]
+   },
+   {
+    "line": 7,
+    "cam": "low",
+    "on": "teacher",
+    "fx": [
+     "flash"
+    ],
+    "acts": {
+     "teacher": {
+      "at": "c",
+      "pose": "cheer",
+      "expr": "proud"
+     }
+    },
+    "stickers": [
+     {
+      "text": "HERO",
+      "color": "#ffd21f",
+      "w": 2
+     }
+    ]
+   },
+   {
+    "line": 8,
+    "cam": "two",
+    "on": "teacher",
+    "with": "me",
+    "acts": {
+     "teacher": {
+      "at": "l",
+      "prop": "broom",
+      "pose": "hold",
+      "expr": "smile",
+      "talk": true
+     },
+     "me": {
+      "at": "r",
+      "expr": "suspicious"
+     }
+    }
+   },
+   {
+    "line": 9,
+    "set": "square",
+    "cam": "wide",
+    "crowd": {
+     "mood": "dance",
+     "prop": "broom"
+    },
+    "stickers": [
+     {
+      "text": "3 DAYS",
+      "color": "#ffffff",
+      "w": 6
+     }
+    ]
+   },
+   {
+    "line": 10,
+    "set": "street",
+    "cam": "medium",
+    "on": "me",
+    "fx": [
+     "confetti"
+    ],
+    "acts": {
+     "me": {
+      "at": "c",
+      "prop": "umbrella",
+      "pose": "hold",
+      "expr": "grin"
+     }
+    }
+   },
+   {
+    "line": 11,
+    "cam": "close",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "c",
+      "prop": "",
       "expr": "wink",
       "talk": true
      }

@@ -1,0 +1,291 @@
+{
+ "id": "nosy-neck",
+ "format": "rule",
+ "title": "In {TOWN}, Your Neck Grows Every Time You're Nosy 🦒 #shorts",
+ "description": "In {TOWN}, being nosy makes your neck longer. Our neighbor's neck is out of control.",
+ "tags": [
+  "nosy",
+  "neighbor",
+  "funny story",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "nosy",
+  "neck",
+  "inch",
+  "fifteen",
+  "feet"
+ ],
+ "lines": [
+  "In {TOWN}, every time you're nosy, your neck grows one inch.",
+  "Read someone's text? One inch.",
+  "Listen through a wall? Two inches.",
+  "Most people have normal necks.",
+  "But our neighbor, the bully, is fifteen feet tall now.",
+  "He watches everyone over the fences.",
+  "He knows who ate whose lunch. He knows everything.",
+  "Then one day, he peeked into the mayor's office.",
+  "His neck grew so high, he got stuck in a tree.",
+  "The whole town came to look.",
+  "Which, of course, made everyone's neck grow.",
+  "Now the whole town is fifteen feet tall.",
+  "Would you rather be nosy or normal?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "street",
+   "cam": "wide",
+   "crowd": {
+    "mood": "walk"
+   },
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "suspicious"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "low",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "c",
+     "neck": 1,
+     "grow": true,
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "+1",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "two",
+   "on": "pip",
+   "with": "sis",
+   "acts": {
+    "pip": {
+     "at": "l",
+     "neck": 1.6,
+     "grow": true,
+     "expr": "suspicious",
+     "pose": "sneak"
+    },
+    "sis": {
+     "at": "r",
+     "prop": "phone",
+     "pose": "hold",
+     "expr": "smile"
+    }
+   }
+  },
+  {
+   "line": 2,
+   "set": "home",
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "door",
+     "neck": 3,
+     "grow": true,
+     "pose": "sneak",
+     "expr": "suspicious"
+    }
+   },
+   "stickers": [
+    {
+     "text": "+2",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "set": "square",
+   "cam": "wide",
+   "crowd": {
+    "mood": "idle"
+   },
+   "acts": {
+    "pip": {
+     "at": "c",
+     "neck": 0,
+     "expr": "smile"
+    }
+   }
+  },
+  {
+   "line": 4,
+   "set": "street",
+   "cam": "crane",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "c",
+     "neck": 14,
+     "expr": "smug",
+     "pose": "crossed"
+    }
+   },
+   "stickers": [
+    {
+     "text": "15 FT",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "top",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "suspicious",
+     "face": "away"
+    }
+   }
+  },
+  {
+   "line": 6,
+   "cam": "top",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "point",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 7,
+   "set": "square",
+   "cam": "low",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "hall",
+     "neck": 14,
+     "expr": "suspicious",
+     "pose": "sneak"
+    }
+   }
+  },
+  {
+   "line": 8,
+   "set": "park",
+   "cam": "wide",
+   "on": "bully",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "neck": 22,
+     "grow": true,
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "props": [
+    {
+     "name": "tree",
+     "at": [
+      0,
+      -6
+     ],
+     "scale": 2.2
+    }
+   ],
+   "stickers": [
+    {
+     "text": "STUCK",
+     "color": "#ff5a4a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "wide",
+   "crowd": {
+    "mood": "watch",
+    "expr": "awe"
+   },
+   "acts": {
+    "bully": {
+     "at": "c",
+     "neck": 22
+    }
+   }
+  },
+  {
+   "line": 10,
+   "cam": "wide",
+   "fx": [
+    "zoom"
+   ],
+   "crowd": {
+    "mood": "shocked",
+    "neck": [
+     6,
+     12
+    ]
+   },
+   "acts": {
+    "bully": {
+     "at": "c",
+     "neck": 22
+    }
+   }
+  },
+  {
+   "line": 11,
+   "set": "square",
+   "cam": "drone",
+   "crowd": {
+    "mood": "cheer",
+    "neck": [
+     10,
+     12
+    ]
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "neck": 10,
+     "expr": "grin"
+    }
+   }
+  },
+  {
+   "line": 12,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "neck": 10,
+     "expr": "wink",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

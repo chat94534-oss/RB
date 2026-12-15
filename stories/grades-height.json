@@ -1,0 +1,39 @@
+{
+ "id": "grades-height", "format": "rule",
+ "title": "In {TOWN}, Your Height Depends On Your Grades 📏 #shorts",
+ "description": "In {TOWN}, an A makes you taller and an F makes you shrink. Report card day is wild.",
+ "tags": ["report card", "grades", "funny story", "animation", "town rules"],
+ "keys": ["A", "F", "inch", "taller", "shrink"],
+ "lines": [
+  "In {TOWN}, your height depends on your grades.",
+  "Every A makes you one inch taller. Every F shrinks you two.",
+  "The smartest kid in school has to duck under doors.",
+  "The bully is the size of a hamster.",
+  "Today was report card day.",
+  "I opened mine. Five A's.",
+  "I grew so fast I bonked my head on the ceiling.",
+  "Then Pip opened his. All F's.",
+  "He shrank until he was smaller than his pencil.",
+  "I felt bad, so I made him a deal.",
+  "I'll help him study, and he'll ride on my shoulder.",
+  "Next report card, we're the same size.",
+  "Would you study harder to be taller?"
+ ],
+ "shots": [
+  {"line": 0, "set": "school", "cam": "wide", "board": "REPORT CARDS TODAY", "acts": {"teacher": {"at": "teacher", "expr": "smile"}, "me": {"at": "desk2", "expr": "nervous"}, "pip": {"at": "desk3", "expr": "smile"}}},
+  {"line": 0, "w": 3, "cam": "close", "on": "me", "acts": {"me": {"at": "desk2", "expr": "worried"}}},
+  {"line": 1, "cam": "low", "on": "teacher", "acts": {"teacher": {"at": "teacher", "scale": 1.2, "grow": true, "pose": "point", "expr": "proud"}}, "stickers": [{"text": "A = +1", "color": "#7cf08a", "w": 1}]},
+  {"line": 1, "w": 7, "cam": "medium", "on": "bully", "acts": {"bully": {"at": "c", "scale": 0.6, "grow": true, "expr": "shocked"}}, "stickers": [{"text": "F = -2", "color": "#ff5a4a", "w": 2}]},
+  {"line": 2, "set": "street", "cam": "medium", "on": "sis", "acts": {"sis": {"at": "door", "scale": 1.7, "pose": "bow", "prop": "book", "expr": "proud"}}},
+  {"line": 3, "cam": "low", "on": "bully", "acts": {"bully": {"at": "c", "scale": 0.15, "expr": "angry", "pose": "crossed"}}},
+  {"line": 4, "set": "school", "cam": "wide", "fx": ["redalert"], "acts": {"teacher": {"at": "teacher", "scale": 1, "prop": "clipboard", "pose": "hold"}, "me": {"at": "desk2"}, "pip": {"at": "desk3"}}},
+  {"line": 5, "cam": "close", "on": "me", "acts": {"me": {"at": "desk2", "prop": "clipboard", "pose": "hold", "expr": "awe"}}, "stickers": [{"text": "AAAAA", "color": "#7cf08a", "w": 4}]},
+  {"line": 6, "cam": "crane", "on": "me", "fx": ["shake"], "acts": {"me": {"at": "desk2", "scale": 1.9, "grow": true, "pose": "arms_up", "expr": "shocked"}}, "stickers": [{"text": "BONK", "color": "#ffffff", "w": 6}]},
+  {"line": 7, "cam": "close", "on": "pip", "acts": {"pip": {"at": "desk3", "prop": "clipboard", "pose": "hold", "expr": "worried"}}, "stickers": [{"text": "FFFFF", "color": "#ff5a4a", "w": 5}]},
+  {"line": 8, "cam": "medium", "on": "pip", "acts": {"pip": {"at": "desk3", "scale": 0.18, "grow": true, "pose": "scared", "expr": "cry"}}},
+  {"line": 9, "cam": "two", "on": "me", "with": "pip", "acts": {"me": {"at": "l", "scale": 1.9, "expr": "sad"}, "pip": {"at": "r", "scale": 0.18, "expr": "cry"}}},
+  {"line": 10, "set": "home", "cam": "medium", "on": "me", "acts": {"me": {"at": "table", "scale": 1.9, "prop": "book", "pose": "hold", "expr": "proud"}, "pip": {"at": [0.9, 0], "lift": 7.5, "scale": 0.18, "expr": "grin", "pose": "cheer"}}},
+  {"line": 11, "set": "school", "cam": "two", "on": "me", "with": "pip", "fx": ["confetti"], "acts": {"me": {"at": "l", "scale": 1.3, "grow": true, "prop": "", "pose": "cheer", "expr": "grin"}, "pip": {"at": "r", "lift": 0, "scale": 1.3, "grow": true, "pose": "cheer", "expr": "grin"}}},
+  {"line": 12, "cam": "close", "on": "me", "acts": {"me": {"at": "l", "expr": "wink", "talk": true}}}
+ ]
+}

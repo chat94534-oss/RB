@@ -1,0 +1,37 @@
+{
+ "id": "swallow-gum", "format": "science",
+ "title": "What Happens If You Swallow Gum? 🍬 #shorts",
+ "description": "Does swallowed gum really stay in your stomach for seven years? The people of {TOWN} find out.",
+ "tags": ["science", "gum", "myth", "facts", "animation"],
+ "keys": ["seven", "years", "days", "thousand", "gum"],
+ "lines": [
+  "What happens if you swallow gum?",
+  "Everyone in {TOWN} says it stays in your stomach for seven years.",
+  "Grandma says she's been carrying hers since nineteen sixty.",
+  "But that's a myth.",
+  "Your stomach can't break down the gum base. That part is true.",
+  "But it doesn't stick around.",
+  "It just slides through, like everything else.",
+  "In a few days, it's gone.",
+  "Doctors only worry when someone swallows a lot of it, all at once.",
+  "People have been chewing gum for thousands of years. Some old gum still has tooth marks in it.",
+  "So grandma's gum? Long gone.",
+  "Did you believe the seven year rule?"
+ ],
+ "shots": [
+  {"line": 0, "set": "square", "cam": "medium", "on": "me", "crowd": {"mood": "walk"}, "acts": {"me": {"at": "c", "prop": "candy", "pose": "hold", "expr": "suspicious"}}},
+  {"line": 0, "w": 3, "cam": "close", "on": "me", "fx": ["zoom"], "acts": {"me": {"at": "c", "prop": "", "expr": "shocked"}}, "stickers": [{"text": "GULP", "color": "#ffffff", "w": 3}]},
+  {"line": 1, "cam": "wide", "crowd": {"mood": "shocked"}, "acts": {"me": {"at": "c", "expr": "nervous"}}},
+  {"line": 1, "w": 9, "cam": "medium", "on": "pip", "acts": {"pip": {"at": "c", "pose": "point", "expr": "shocked", "talk": true}}, "stickers": [{"text": "7 YEARS", "color": "#ff5a4a", "w": 3}]},
+  {"line": 2, "set": "home", "cam": "medium", "on": "grandma", "acts": {"grandma": {"at": "couch", "pose": "sit", "expr": "proud", "talk": true}}, "stickers": [{"text": "1960", "color": "#ffd21f", "w": 6}]},
+  {"line": 3, "set": "school", "cam": "low", "on": "teacher", "fx": ["flash"], "board": "MYTH", "acts": {"teacher": {"at": "teacher", "pose": "crossed", "expr": "smug"}}},
+  {"line": 4, "cam": "medium", "on": "teacher", "board": "GUM BASE = NOT DIGESTED", "acts": {"teacher": {"at": "board", "pose": "point", "expr": "smile", "talk": true}}},
+  {"line": 5, "cam": "close", "on": "me", "acts": {"me": {"at": "desk2", "expr": "suspicious"}}},
+  {"line": 6, "cam": "medium", "on": "teacher", "board": "IN -> OUT", "acts": {"teacher": {"at": "board", "pose": "wave", "expr": "grin"}}},
+  {"line": 7, "cam": "close", "on": "teacher", "acts": {"teacher": {"at": "board", "expr": "wink", "talk": true}}, "stickers": [{"text": "2-3 DAYS", "color": "#7cf08a", "w": 3}]},
+  {"line": 8, "cam": "medium", "on": "teacher", "fx": ["redalert"], "board": "LOTS AT ONCE = BAD", "acts": {"teacher": {"at": "board", "pose": "point", "expr": "worried"}}},
+  {"line": 9, "set": "park", "cam": "wide", "acts": {"king": {"at": "c", "pose": "hold", "prop": "candy", "expr": "grin"}}, "stickers": [{"text": "5000 YRS", "color": "#ffd21f", "w": 7}]},
+  {"line": 10, "set": "home", "cam": "two", "on": "grandma", "with": "me", "acts": {"grandma": {"at": "l", "pose": "shrug", "expr": "shocked"}, "me": {"at": "r", "expr": "grin"}}},
+  {"line": 11, "cam": "close", "on": "me", "acts": {"me": {"at": "r", "expr": "wink", "talk": true}}}
+ ]
+}

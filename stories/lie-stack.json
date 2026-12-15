@@ -1,0 +1,43 @@
+{
+ "id": "lie-stack", "format": "rule",
+ "title": "In {TOWN}, Every Lie Puts A Block On Your Head 🧱 #shorts",
+ "description": "In {TOWN}, every lie you tell stacks one more block on your head. My best friend has a problem.",
+ "tags": ["lies", "funny story", "animation", "town rules"],
+ "keys": ["lie", "block", "forty", "one", "zero"],
+ "lines": [
+  "In {TOWN}, every time you tell a lie, a block appears on your head.",
+  "Little lies, little blocks. Big lies, big blocks.",
+  "My mom has one. She said she loved my drawing.",
+  "The mayor has twelve. Nobody asks why.",
+  "But my best friend Pip has forty.",
+  "He has to walk through doors sideways.",
+  "Today, the teacher asked who ate the class cake.",
+  "Pip said, not me.",
+  "Block forty-one. The whole stack started to wobble.",
+  "Everyone ducked.",
+  "Then Pip said, okay, it was me.",
+  "And every single block fell off.",
+  "Turns out the truth clears all of them.",
+  "Zero blocks. He's never been so short.",
+  "Would you tell the truth to lose your blocks?"
+ ],
+ "shots": [
+  {"line": 0, "set": "square", "cam": "wide", "crowd": {"mood": "walk", "stack": [0, 3], "stackColor": "#c9a27a"}, "acts": {"me": {"at": "c", "expr": "smile"}}},
+  {"line": 0, "w": 6, "cam": "close", "on": "me", "fx": ["zoom"], "acts": {"me": {"at": "c", "stack": 1, "stackColor": "#c9a27a", "expr": "shocked"}}, "stickers": [{"text": "LIE", "color": "#ff5a4a", "w": 7}]},
+  {"line": 1, "cam": "medium", "on": "me", "acts": {"me": {"at": "c", "stack": 0, "expr": "smug", "pose": "shrug", "talk": true}}},
+  {"line": 1, "w": 4, "cam": "low", "on": "bully", "acts": {"bully": {"at": "c", "stack": 6, "stackColor": "#8a6a4a", "expr": "angry", "pose": "crossed"}}},
+  {"line": 2, "set": "home", "cam": "two", "on": "mom", "with": "me", "acts": {"mom": {"at": "l", "stack": 1, "stackColor": "#c9a27a", "expr": "smile", "prop": "sign:ART", "pose": "hold"}, "me": {"at": "r", "expr": "suspicious"}}},
+  {"line": 3, "set": "square", "cam": "low", "on": "mayor", "acts": {"mayor": {"at": "hall", "stack": 12, "stackColor": "#d4b07a", "expr": "smug", "pose": "wave"}}, "stickers": [{"text": "12", "color": "#ffd21f"}]},
+  {"line": 4, "set": "street", "cam": "crane", "on": "pip", "acts": {"pip": {"at": "c", "stack": 40, "stackColor": "#c9a27a", "expr": "grin", "pose": "wave"}}, "stickers": [{"text": "40", "color": "#ffd21f", "w": 5}]},
+  {"line": 5, "cam": "medium", "on": "pip", "acts": {"pip": {"at": "door", "pose": "sneak", "expr": "nervous"}}},
+  {"line": 6, "set": "school", "cam": "medium", "on": "teacher", "board": "WHO ATE THE CAKE?", "acts": {"teacher": {"at": "teacher", "expr": "angry", "pose": "point", "talk": true}}},
+  {"line": 7, "cam": "close", "on": "pip", "acts": {"pip": {"at": "desk2", "expr": "smug", "talk": true}}},
+  {"line": 8, "cam": "crane", "on": "pip", "fx": ["shake"], "acts": {"pip": {"at": "desk2", "stack": 41, "expr": "nervous"}}, "stickers": [{"text": "41", "color": "#ff5a4a", "w": 1}]},
+  {"line": 9, "cam": "wide", "fx": ["redalert"], "acts": {"me": {"at": "desk4", "pose": "scared", "expr": "shocked"}, "teacher": {"at": "teacher", "pose": "scared", "expr": "shocked"}, "pip": {"at": "desk2"}}},
+  {"line": 10, "cam": "close", "on": "pip", "acts": {"pip": {"at": "desk2", "expr": "sad", "talk": true}}},
+  {"line": 11, "cam": "medium", "on": "pip", "fx": ["shake", "flash"], "acts": {"pip": {"at": "desk2", "stack": 0, "grow": true, "expr": "shocked", "pose": "arms_up"}}},
+  {"line": 12, "cam": "two", "on": "teacher", "with": "pip", "acts": {"teacher": {"at": "l", "expr": "proud", "pose": "cheer"}, "pip": {"at": "r", "expr": "awe"}}},
+  {"line": 13, "set": "square", "cam": "medium", "on": "pip", "fx": ["confetti"], "crowd": {"mood": "cheer"}, "acts": {"pip": {"at": "c", "expr": "grin", "pose": "cheer"}}, "stickers": [{"text": "0", "color": "#7cf08a", "w": 0}]},
+  {"line": 14, "cam": "close", "on": "me", "acts": {"me": {"at": "c", "expr": "wink", "talk": true}}}
+ ]
+}

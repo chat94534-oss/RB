@@ -1,0 +1,37 @@
+{
+ "id": "money-trees", "format": "whatif",
+ "title": "What If Money Really Grew On Trees In {TOWN}? 💸 #shorts",
+ "description": "What if money really grew on trees? In {TOWN}, we found out the hard way.",
+ "tags": ["what if", "money", "funny story", "animation"],
+ "keys": ["money", "trees", "dollar", "million", "leaf"],
+ "lines": [
+  "What if money really grew on trees in {TOWN}?",
+  "At first, everyone was rich.",
+  "Dad quit his job to become a full-time gardener.",
+  "Grandma planted forty trees in her backyard.",
+  "But then, everyone had a million dollars.",
+  "So a single donut cost a million dollars.",
+  "The baker got so rich, he couldn't find his bakery. It was under a pile of cash.",
+  "Then fall came.",
+  "And all the money fell off the trees.",
+  "We had to rake it. For weeks.",
+  "Now the most valuable thing in town is a leaf blower.",
+  "Would you want a money tree?"
+ ],
+ "shots": [
+  {"line": 0, "set": "park", "cam": "wide", "props": [{"name": "tree", "at": "c", "scale": 1.5}], "acts": {"me": {"at": "l", "expr": "awe"}}},
+  {"line": 0, "w": 3, "cam": "low", "on": "me", "acts": {"me": {"at": "l", "prop": "money", "pose": "hold", "expr": "grin"}}, "stickers": [{"text": "$$$", "color": "#7cf08a", "w": 3}]},
+  {"line": 1, "set": "square", "cam": "wide", "fx": ["confetti"], "crowd": {"mood": "cheer", "prop": "money"}},
+  {"line": 2, "set": "home", "cam": "medium", "on": "dad", "acts": {"dad": {"at": "door", "prop": "shovel", "pose": "hold", "expr": "proud", "talk": true}}},
+  {"line": 3, "set": "park", "cam": "medium", "on": "grandma", "acts": {"grandma": {"at": "r", "prop": "shovel", "pose": "hold", "expr": "smug"}}, "stickers": [{"text": "40", "color": "#ffd21f", "w": 2}]},
+  {"line": 4, "set": "square", "cam": "drone", "crowd": {"mood": "dance", "prop": "money"}, "stickers": [{"text": "$1,000,000", "color": "#7cf08a", "w": 4}]},
+  {"line": 5, "set": "shop", "cam": "two", "on": "baker", "with": "me", "acts": {"baker": {"at": "counter", "prop": "donut", "pose": "hold", "expr": "smug", "talk": true}, "me": {"at": "l", "expr": "shocked"}}, "stickers": [{"text": "$1M", "color": "#ff5a4a", "w": 3}]},
+  {"line": 6, "cam": "medium", "on": "baker", "acts": {"baker": {"at": "c", "prop": "money", "pose": "hold", "expr": "love"}}},
+  {"line": 6, "w": 8, "cam": "low", "on": "baker", "fx": ["shake"], "acts": {"baker": {"at": "c", "pose": "shrug", "expr": "dizzy"}}, "props": [{"name": "crate", "at": "c", "scale": 1}], "stickers": [{"text": "WHERE?", "color": "#ffffff", "w": 8}]},
+  {"line": 7, "set": "park", "cam": "wide", "fx": ["rain"], "acts": {"me": {"at": "l", "prop": "", "expr": "worried"}}},
+  {"line": 8, "cam": "crane", "on": "me", "fx": ["confetti", "shake"], "crowd": {"mood": "shocked"}, "acts": {"me": {"at": "l", "pose": "arms_up", "expr": "shocked"}}},
+  {"line": 9, "cam": "medium", "on": "dad", "acts": {"dad": {"at": "c", "prop": "broom", "pose": "hold", "expr": "bored"}}, "stickers": [{"text": "WEEKS", "color": "#ffffff", "w": 4}]},
+  {"line": 10, "set": "square", "cam": "low", "on": "mayor", "acts": {"mayor": {"at": "c", "prop": "lamp", "pose": "hold", "expr": "proud"}}, "crowd": {"mood": "watch", "expr": "awe"}},
+  {"line": 11, "cam": "close", "on": "me", "acts": {"me": {"at": "c", "expr": "wink", "talk": true}}}
+ ]
+}

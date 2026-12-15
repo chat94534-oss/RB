@@ -1,0 +1,38 @@
+{
+ "id": "hear-thoughts", "format": "whatif",
+ "title": "What If Everyone In {TOWN} Could Hear Your Thoughts? 🧠 #shorts",
+ "description": "What if everyone in {TOWN} could hear what you think? Dinner got awkward fast.",
+ "tags": ["what if", "mind reading", "funny story", "animation"],
+ "keys": ["thoughts", "hear", "everyone", "pizza", "quiet"],
+ "lines": [
+  "What if everyone in {TOWN} could hear your thoughts?",
+  "At first, it was fun. No more texting.",
+  "Then dinner happened.",
+  "Mom made her famous soup. Everyone thought the same thing. Gross.",
+  "Mom heard it. Mom was not happy.",
+  "At school, the whole class heard Pip think about the quiz answers.",
+  "Everyone got a hundred.",
+  "The mayor gave a big speech about saving money.",
+  "But everyone heard him thinking about pizza.",
+  "So the town voted. Pizza for everyone.",
+  "Now the only quiet place in town is the library. Even in your head.",
+  "What thought would you hide?"
+ ],
+ "shots": [
+  {"line": 0, "set": "square", "cam": "wide", "crowd": {"mood": "idle", "expr": "suspicious"}, "acts": {"me": {"at": "c", "expr": "suspicious"}}},
+  {"line": 0, "w": 6, "cam": "close", "on": "me", "fx": ["zoom"], "acts": {"me": {"at": "c", "expr": "shocked"}}, "stickers": [{"text": "!?", "color": "#ffd21f", "w": 7}]},
+  {"line": 1, "cam": "two", "on": "me", "with": "pip", "acts": {"me": {"at": "l", "expr": "grin"}, "pip": {"at": "r", "expr": "grin", "pose": "cheer"}}},
+  {"line": 2, "set": "home", "cam": "wide", "acts": {"mom": {"at": "kitchen", "prop": "cup", "pose": "hold", "expr": "proud"}, "dad": {"at": "table", "expr": "smile"}, "me": {"at": [1.6, 1], "expr": "smile"}}},
+  {"line": 3, "cam": "medium", "on": "mom", "acts": {"mom": {"at": "kitchen", "expr": "grin", "talk": true}}},
+  {"line": 3, "w": 6, "cam": "two", "on": "dad", "with": "me", "acts": {"dad": {"at": "l", "expr": "nervous"}, "me": {"at": "r", "expr": "nervous"}}, "stickers": [{"text": "GROSS", "color": "#7cf08a", "w": 10}]},
+  {"line": 4, "cam": "close", "on": "mom", "fx": ["redalert", "shake"], "acts": {"mom": {"at": "kitchen", "expr": "angry"}}},
+  {"line": 5, "set": "school", "cam": "wide", "board": "QUIZ", "acts": {"teacher": {"at": "teacher", "expr": "bored"}, "pip": {"at": "desk3", "expr": "suspicious", "pose": "think"}}},
+  {"line": 5, "w": 6, "cam": "close", "on": "pip", "acts": {"pip": {"at": "desk3", "pose": "think", "expr": "smug"}}, "stickers": [{"text": "B, C, A", "color": "#ffffff", "w": 9}]},
+  {"line": 6, "cam": "wide", "fx": ["confetti"], "acts": {"teacher": {"at": "teacher", "pose": "facepalm"}, "pip": {"at": "desk3", "pose": "cheer", "expr": "grin"}, "me": {"at": "desk5", "pose": "cheer", "expr": "grin"}}, "stickers": [{"text": "100", "color": "#7cf08a", "w": 2}]},
+  {"line": 7, "set": "square", "cam": "low", "on": "mayor", "crowd": {"mood": "watch"}, "acts": {"mayor": {"at": "c", "prop": "megaphone", "pose": "hold", "expr": "proud", "talk": true}}},
+  {"line": 8, "cam": "close", "on": "mayor", "acts": {"mayor": {"at": "c", "expr": "love"}}, "stickers": [{"text": "PIZZA", "color": "#ffb340", "w": 5}]},
+  {"line": 9, "cam": "drone", "fx": ["confetti"], "crowd": {"mood": "cheer", "prop": "pizza"}, "acts": {"mayor": {"at": "c", "prop": "pizza", "pose": "cheer"}}},
+  {"line": 10, "set": "school", "cam": "medium", "on": "me", "acts": {"me": {"at": "desk1", "prop": "book", "pose": "hold", "expr": "sleepy"}}, "stickers": [{"text": "SHH", "color": "#ffffff", "w": 6}]},
+  {"line": 11, "cam": "close", "on": "me", "acts": {"me": {"at": "desk1", "prop": "", "expr": "wink", "talk": true}}}
+ ]
+}

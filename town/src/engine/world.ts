@@ -200,7 +200,7 @@ export class World {
     box(car, 6, 1.4, 3, "#e0304a", 0, 1.1, 0, 0.05); box(car, 3.4, 1.2, 2.8, "#e0304a", -0.3, 2.3, 0, 0.05); box(car, 3.2, 0.9, 2.9, "#9fd3f0", -0.3, 2.35, 0, false);
     [[-2, 1.5], [2, 1.5], [-2, -1.5], [2, -1.5]].forEach(([x, z]) => { const w = new THREE.Mesh(new THREE.CylinderGeometry(0.6, 0.6, 0.4, 12), toon("#1b1b1f")); w.rotation.x = Math.PI / 2; w.position.set(x, 0.6, z); car.add(w); });
     return { interior: false, floor, floorMat, spots: { c: [0, -2], l: [-2.4, -2], r: [2.4, -2], door: [0, -6], road: [3, 4], far_l: [-13, -2], far_r: [13, -2], car: [-9, 3.5] } as Record<string, [number, number]>,
-      wide: { p: [0, 8, 22], l: [0, 4, -4] } as SetDef["wide"], crowdRing: [[-10, -2], [-15, -3], [10, -2], [16, -2.5], [-20, -2], [20, -2], [-6, -4], [7, -4], [-24, -3], [24, -3], [-2, -4.5], [3, -4.5], [-12, 8], [12, 8]] };
+      wide: { p: [0, 8, 17], l: [0, 4, -4] } as SetDef["wide"], crowdRing: [[-10, -2], [-15, -3], [10, -2], [16, -2.5], [-20, -2], [20, -2], [-6, -4], [7, -4], [-24, -3], [24, -3], [-2, -4.5], [3, -4.5], [-12, 8], [12, 8]] };
   }
   school(g: THREE.Group) {
     const floorMat = texMat(tileTex("#d8c39a", "#b9a47c", 6, 8, 0)); const floor = room(g, 30, 26, 11, "#e9dcc0", floorMat, "#8a6a4a");
