@@ -1,8 +1,11 @@
 {
- "cycle_i": 3,
+ "cycle_i": 6,
  "used": [
   "sorry-shrink",
   "midnight-school",
-  "gravity-tuesday"
+  "gravity-tuesday",
+  "tallest-person",
+  "color-food",
+  "no-sleep"
  ]
 }
