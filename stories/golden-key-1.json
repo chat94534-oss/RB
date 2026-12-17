@@ -1,0 +1,487 @@
+{
+ "id": "golden-key-1",
+ "format": "rule",
+ "title": "In {TOWN}, Whoever Holds The Golden Key Is King (Part 1) 🔑",
+ "description": "Part 1 of 3. In {TOWN}, whoever holds the golden key is king. Then my best friend found it in a cake.",
+ "tags": [
+  "town rules",
+  "story series",
+  "part 1",
+  "animation",
+  "king"
+ ],
+ "keys": [
+  "golden",
+  "key",
+  "king",
+  "sneezed",
+  "pizza",
+  "no",
+  "banished"
+ ],
+ "lines": [
+  "In {TOWN}, whoever holds the golden key is the king.",
+  "So our king never lets go of it. Not even in the shower.",
+  "He eats soup with it. He sleeps holding it.",
+  "But on Saturday, he sneezed.",
+  "The key flew over the fountain and landed in a cake at the bakery.",
+  "And the baker sold that cake to my best friend Pip.",
+  "Pip took one bite and hit something hard.",
+  "Pip is now the king of {TOWN}.",
+  "His first law: pizza for every meal.",
+  "His second law: recess lasts all day.",
+  "Everybody loved King Pip.",
+  "The baker made him a fresh cake every day, just in case.",
+  "Then came his third law.",
+  "Nobody is allowed to say no to the king.",
+  "So I said, Pip, that's not fair.",
+  "He pointed right at me.",
+  "You're banished."
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "square",
+   "cam": "low",
+   "on": "king",
+   "crowd": {
+    "mood": "watch",
+    "expr": "awe"
+   },
+   "acts": {
+    "king": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "arms_up",
+     "prop": "key"
+    }
+   },
+   "stickers": [
+    {
+     "text": "KEY",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 7,
+   "cam": "close",
+   "on": "king",
+   "acts": {
+    "king": {
+     "expr": "smug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "KING",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "king",
+   "acts": {
+    "king": {
+     "expr": "suspicious",
+     "pose": "hold"
+    }
+   }
+  },
+  {
+   "line": 1,
+   "w": 7,
+   "set": "home",
+   "cam": "medium",
+   "on": "king",
+   "acts": {
+    "king": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "hold"
+    }
+   },
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "king",
+   "acts": {
+    "king": {
+     "at": "table",
+     "pose": "sit",
+     "expr": "neutral"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SOUP",
+     "color": "#ffffff",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "w": 5,
+   "cam": "close",
+   "on": "king",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "king": {
+     "at": "couch",
+     "expr": "sleepy",
+     "pose": "hold"
+    }
+   }
+  },
+  {
+   "line": 3,
+   "set": "square",
+   "cam": "close",
+   "on": "king",
+   "acts": {
+    "king": {
+     "at": "c",
+     "expr": "nervous"
+    }
+   }
+  },
+  {
+   "line": 3,
+   "w": 3,
+   "cam": "close",
+   "on": "king",
+   "fx": [
+    "shake",
+    "flash"
+   ],
+   "acts": {
+    "king": {
+     "expr": "shocked",
+     "pose": "arms_up",
+     "prop": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "ACHOO",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "wide",
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "king": {
+     "expr": "shocked",
+     "pose": "point"
+    }
+   }
+  },
+  {
+   "line": 4,
+   "w": 8,
+   "set": "shop",
+   "cam": "medium",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "at": "counter",
+     "expr": "shocked",
+     "prop": "cake",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PLOP",
+     "color": "#ffd21f",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "two",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "expr": "smile",
+     "talk": true
+    },
+    "pip": {
+     "at": "c",
+     "expr": "grin",
+     "prop": "cake",
+     "pose": "hold"
+    }
+   },
+   "with": "pip"
+  },
+  {
+   "line": 6,
+   "set": "park",
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "bench",
+     "pose": "sit",
+     "expr": "smile",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 6,
+   "w": 6,
+   "cam": "close",
+   "on": "pip",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "pip": {
+     "expr": "shocked",
+     "prop": "key"
+    }
+   },
+   "stickers": [
+    {
+     "text": "CRUNCH",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "set": "square",
+   "cam": "low",
+   "on": "pip",
+   "fx": [
+    "confetti"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "pip": {
+     "at": "c",
+     "pose": "arms_up",
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "KING PIP",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "drone",
+   "crowd": {
+    "mood": "cheer",
+    "prop": "pizza"
+   }
+  },
+  {
+   "line": 8,
+   "w": 3,
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "expr": "proud",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "PIZZA",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "set": "park",
+   "cam": "wide",
+   "crowd": {
+    "mood": "run",
+    "prop": ""
+   },
+   "acts": {
+    "me": {
+     "at": "slide",
+     "pose": "jump",
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ALL DAY",
+     "color": "#7cf08a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "set": "square",
+   "cam": "wide",
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "pip": {
+     "at": "c",
+     "pose": "wave",
+     "expr": "proud"
+    }
+   }
+  },
+  {
+   "line": 11,
+   "set": "shop",
+   "cam": "medium",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "at": "counter",
+     "prop": "cake",
+     "pose": "hold",
+     "expr": "nervous"
+    }
+   },
+   "stickers": [
+    {
+     "text": "JUST IN CASE",
+     "color": "#ffd21f",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "close",
+   "on": "pip",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "pip": {
+     "expr": "smug"
+    }
+   },
+   "set": "square"
+  },
+  {
+   "line": 13,
+   "cam": "low",
+   "on": "pip",
+   "fx": [
+    "redalert"
+   ],
+   "acts": {
+    "pip": {
+     "expr": "smug",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "crowd": {
+    "mood": "frozen",
+    "expr": "nervous"
+   },
+   "stickers": [
+    {
+     "text": "NO NO",
+     "color": "#ff5a4a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "front",
+     "expr": "angry",
+     "talk": true,
+     "pose": "crossed"
+    }
+   }
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "pip",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "pip": {
+     "expr": "angry",
+     "pose": "point"
+    }
+   }
+  },
+  {
+   "line": 16,
+   "cam": "push",
+   "on": "me",
+   "fx": [
+    "shake"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "me": {
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BANISHED",
+     "color": "#ff5a4a",
+     "w": 0
+    },
+    {
+     "text": "PART 2",
+     "color": "#ffd21f",
+     "w": 1
+    }
+   ]
+  }
+ ],
+ "series": "golden-key",
+ "part": 1
+}

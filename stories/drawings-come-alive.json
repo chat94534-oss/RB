@@ -1,0 +1,445 @@
+{
+ "id": "drawings-come-alive",
+ "format": "whatif",
+ "title": "What If Everything You Drew In {TOWN} Came To Life? ✏️",
+ "description": "What if every drawing in {TOWN} came to life? It was great, until the bully found a pencil.",
+ "tags": [
+  "what if",
+  "drawing",
+  "funny story",
+  "animation"
+ ],
+ "keys": [
+  "drew",
+  "real",
+  "bully",
+  "mom",
+  "room"
+ ],
+ "lines": [
+  "What if everything you drew in {TOWN} came to life?",
+  "The teacher drew a clock on the board, and it started ticking.",
+  "My sister drew a cake, and we ate it for lunch.",
+  "The baker was not happy. Nobody bought cake ever again.",
+  "Pip drew himself really tall. Now he can't fit through any door.",
+  "Then the bully found a pencil.",
+  "He drew himself a sword.",
+  "Then he drew a second bully. Then a third.",
+  "By recess, the playground was full of bullies.",
+  "So I grabbed the biggest chalk in the whole school.",
+  "And I drew the one thing every bully is scared of.",
+  "His mom.",
+  "She walked in, crossed her arms, and said four words.",
+  "Go to your room.",
+  "Every single bully went home.",
+  "What would you draw first?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "school",
+   "board": "DRAW ANYTHING",
+   "cam": "wide",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "me": {
+     "at": "desk2",
+     "expr": "grin",
+     "prop": "wand",
+     "pose": "hold"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 7,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "flash"
+   ],
+   "acts": {
+    "me": {
+     "expr": "awe"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ALIVE",
+     "color": "#ffd21f",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "board": "CLOCK",
+   "cam": "medium",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "pose": "point",
+     "expr": "proud",
+     "face": "cam"
+    }
+   }
+  },
+  {
+   "line": 1,
+   "w": 7,
+   "cam": "close",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "prop": "clock",
+     "pose": "hold",
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "TICK",
+     "color": "#ffffff",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "set": "home",
+   "cam": "medium",
+   "on": "sis",
+   "acts": {
+    "sis": {
+     "at": "table",
+     "prop": "wand",
+     "pose": "point",
+     "expr": "grin"
+    }
+   }
+  },
+  {
+   "line": 2,
+   "w": 5,
+   "cam": "two",
+   "on": "sis",
+   "acts": {
+    "sis": {
+     "prop": "cake",
+     "pose": "hold",
+     "expr": "proud"
+    },
+    "me": {
+     "at": [
+      4,
+      -1
+     ],
+     "expr": "love",
+     "prop": ""
+    }
+   },
+   "fx": [
+    "hearts"
+   ],
+   "with": "me"
+  },
+  {
+   "line": 3,
+   "set": "shop",
+   "cam": "medium",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "at": "counter",
+     "expr": "angry",
+     "pose": "crossed"
+    }
+   }
+  },
+  {
+   "line": 3,
+   "w": 5,
+   "cam": "close",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "expr": "cry"
+    }
+   },
+   "stickers": [
+    {
+     "text": "$0",
+     "color": "#ff5a4a",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "street",
+   "cam": "crane",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "c",
+     "scale": 1.8,
+     "grow": true,
+     "expr": "grin",
+     "pose": "wave"
+    }
+   }
+  },
+  {
+   "line": 4,
+   "w": 6,
+   "cam": "medium",
+   "on": "pip",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "pip": {
+     "at": "door",
+     "expr": "dizzy",
+     "pose": "facepalm",
+     "face": "away"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BONK",
+     "color": "#ffffff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "set": "school",
+   "cam": "medium",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "desk5",
+     "expr": "smug",
+     "prop": "wand",
+     "pose": "hold"
+    }
+   },
+   "crowd": {
+    "mood": "watch",
+    "expr": "nervous"
+   }
+  },
+  {
+   "line": 6,
+   "cam": "close",
+   "on": "bully",
+   "fx": [
+    "flash"
+   ],
+   "acts": {
+    "bully": {
+     "prop": "sword",
+     "pose": "arms_up",
+     "expr": "grin"
+    }
+   }
+  },
+  {
+   "line": 7,
+   "set": "park",
+   "cam": "medium",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "c",
+     "prop": "sword",
+     "expr": "smug"
+    }
+   },
+   "crowd": {
+    "mood": "watch",
+    "tint": "#c0392b",
+    "expr": "smug"
+   }
+  },
+  {
+   "line": 7,
+   "w": 5,
+   "cam": "wide",
+   "crowd": {
+    "mood": "walk",
+    "tint": "#c0392b",
+    "expr": "smug"
+   },
+   "stickers": [
+    {
+     "text": "x2",
+     "color": "#ff5a4a",
+     "w": 5
+    },
+    {
+     "text": "x3",
+     "color": "#ff5a4a",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "drone",
+   "crowd": {
+    "mood": "laugh",
+    "tint": "#c0392b",
+    "expr": "grin"
+   },
+   "fx": [
+    "redalert"
+   ]
+  },
+  {
+   "line": 9,
+   "set": "school",
+   "board": "",
+   "cam": "low",
+   "on": "me",
+   "crowd": {
+    "tint": null,
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "board",
+     "prop": "",
+     "pose": "arms_up",
+     "expr": "suspicious"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BIG",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "expr": "smug",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 11,
+   "set": "park",
+   "cam": "low",
+   "on": "mom",
+   "fx": [
+    "flash",
+    "shake"
+   ],
+   "acts": {
+    "mom": {
+     "at": "c",
+     "pose": "crossed",
+     "expr": "angry"
+    }
+   },
+   "crowd": {
+    "mood": "frozen",
+    "tint": "#c0392b",
+    "expr": "shocked"
+   },
+   "stickers": [
+    {
+     "text": "MOM",
+     "color": "#ff5a4a",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "two",
+   "on": "mom",
+   "acts": {
+    "bully": {
+     "at": [
+      0,
+      3
+     ],
+     "prop": "",
+     "expr": "nervous",
+     "pose": "shiver"
+    }
+   },
+   "with": "bully"
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "mom",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "mom": {
+     "expr": "angry",
+     "talk": true,
+     "pose": "point"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ROOM.",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "drone",
+   "crowd": {
+    "mood": "run",
+    "tint": "#c0392b",
+    "expr": "nervous"
+   },
+   "acts": {
+    "bully": {
+     "pose": "run",
+     "expr": "sad",
+     "face": "away"
+    }
+   }
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "l",
+     "prop": "",
+     "expr": "wink",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

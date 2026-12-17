@@ -30,6 +30,20 @@ Script rules (from the Dec 15 analysis of top "In this town" Shorts):
 - Title: "In {TOWN}, [Rule] [one emoji]" in title case. No "#shorts" (it is stripped at upload anyway). Never use "Roblox".
 - Use the recurring cast so the channel reads as a show.
 
+## Series (multi-part stories)
+Series give viewers a reason to subscribe: the same cast, one story told over 2-4 videos.
+- Add `"series": "kebab-name"` and `"part": 1` (2, 3...) to each plan. Ids are `<series>-<part>`
+  (e.g. `golden-key-2`). Title: "In {TOWN}, [Rule] (Part N) [emoji]". Description starts "Part N of M."
+- Every part of a series uses the same `format` (normally `rule`), so the parts land in the same slots.
+- `make_video.py` holds back a part until every lower part of its series has left `topics.json`, so the parts
+  always post in order. Keep them next to each other in the bank so they post a slot or two apart.
+  Adding the next part of a running series to the end of the bank is safe.
+- Part 1 states the rule like any other video. Later parts open with a one-line recap that still states the
+  rule ("In {TOWN}, my best friend found the golden key, became king, and banished me.").
+- Every part except the last ends on a cliffhanger line, with a `"PART N+1"` sticker on the final shot.
+  The last part ends on a twist plus a choice question, like a normal video.
+- Live series (finished): `midnight-sign` (3 parts), `golden-key` (3 parts).
+
 ## Plan fields
 ```json
 { "id": "kebab-id", "format": "rule", "title": "...", "description": "one line", "tags": ["..."],

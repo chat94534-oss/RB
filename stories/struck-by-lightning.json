@@ -1,0 +1,474 @@
+{
+ "id": "struck-by-lightning",
+ "format": "science",
+ "title": "What Happens If Lightning Strikes You? ⚡",
+ "description": "What really happens if lightning strikes you, told with the people of {TOWN}. Most people survive it.",
+ "tags": [
+  "science",
+  "lightning",
+  "what happens if",
+  "facts",
+  "animation"
+ ],
+ "keys": [
+  "lightning",
+  "five",
+  "sun",
+  "shoes",
+  "branches",
+  "nine",
+  "seven",
+  "indoors"
+ ],
+ "lines": [
+  "What happens if lightning strikes you?",
+  "A bolt of lightning is about five times hotter than the surface of the sun.",
+  "And it's over in a fraction of a second.",
+  "It can stop your heart, burn your skin, and even blow you right out of your shoes.",
+  "It can leave a pattern on your skin that looks like tree branches.",
+  "But here's the surprise.",
+  "About nine out of ten people who get struck survive.",
+  "One park ranger was struck seven different times.",
+  "His hair caught fire more than once, and he survived every single one.",
+  "Back in {TOWN}, the mayor heard that and said he wants to go for eight.",
+  "He walked outside holding a metal umbrella.",
+  "Everyone else remembered the real rule.",
+  "When thunder roars, go indoors.",
+  "Would you rather lose your eyebrows or your shoes?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "park",
+   "cam": "wide",
+   "fx": [
+    "night",
+    "rain"
+   ],
+   "crowd": {
+    "mood": "run"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "prop": "umbrella",
+     "pose": "hold"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 3,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night",
+    "rain",
+    "flash",
+    "shake"
+   ],
+   "acts": {
+    "me": {
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ZAP",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "set": "stage",
+   "cam": "medium",
+   "on": "teacher",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "teacher": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "point",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 1,
+   "w": 6,
+   "cam": "close",
+   "on": "teacher",
+   "fx": [
+    "flash"
+   ],
+   "acts": {
+    "teacher": {
+     "expr": "awe"
+    }
+   },
+   "stickers": [
+    {
+     "text": "5x SUN",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "pip",
+   "fx": [
+    "flash"
+   ],
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "0.2 SEC",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "close",
+   "on": "pip",
+   "fx": [
+    "redalert"
+   ],
+   "acts": {
+    "pip": {
+     "expr": "worried"
+    }
+   },
+   "stickers": [
+    {
+     "text": "HEART",
+     "color": "#ff5a4a",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "w": 10,
+   "cam": "medium",
+   "on": "pip",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "pip": {
+     "pose": "jump",
+     "expr": "dizzy",
+     "lift": 1.5,
+     "grow": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "SHOES!",
+     "color": "#ffffff",
+     "w": 15
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "lift": 0,
+     "pose": "idle",
+     "expr": "awe",
+     "tint": "#d98a6a"
+    }
+   },
+   "stickers": [
+    {
+     "text": "TREE",
+     "color": "#ffd21f",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "push",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "point"
+    }
+   }
+  },
+  {
+   "line": 6,
+   "cam": "wide",
+   "crowd": {
+    "mood": "cheer",
+    "expr": "smile"
+   },
+   "acts": {
+    "teacher": {
+     "at": "r",
+     "expr": "smile"
+    }
+   },
+   "stickers": [
+    {
+     "text": "9 / 10",
+     "color": "#7cf08a",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "w": 5,
+   "cam": "wide",
+   "acts": {
+    "pip": {
+     "at": "l",
+     "tint": null,
+     "expr": "grin",
+     "pose": "cheer"
+    },
+    "me": {
+     "at": [
+      -5,
+      0
+     ],
+     "expr": "smile",
+     "prop": ""
+    }
+   },
+   "crowd": {
+    "mood": "hidden"
+   }
+  },
+  {
+   "line": 7,
+   "set": "park",
+   "cam": "low",
+   "on": "cop",
+   "fx": [
+    "rain"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "cop": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "crossed"
+    }
+   },
+   "stickers": [
+    {
+     "text": "x7",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "w": 5,
+   "cam": "medium",
+   "on": "cop",
+   "fx": [
+    "rain",
+    "flash",
+    "shake"
+   ],
+   "acts": {
+    "cop": {
+     "expr": "dizzy",
+     "pose": "arms_up"
+    }
+   }
+  },
+  {
+   "line": 8,
+   "cam": "close",
+   "on": "cop",
+   "fx": [
+    "rain"
+   ],
+   "acts": {
+    "cop": {
+     "expr": "shocked",
+     "tint": "#3a2a20"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FIRE",
+     "color": "#ff5a4a",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "w": 7,
+   "cam": "medium",
+   "on": "cop",
+   "fx": [
+    "rain",
+    "confetti"
+   ],
+   "acts": {
+    "cop": {
+     "tint": null,
+     "expr": "proud",
+     "pose": "cheer"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ALIVE",
+     "color": "#7cf08a",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "set": "square",
+   "cam": "low",
+   "on": "mayor",
+   "crowd": {
+    "mood": "watch",
+    "expr": "shocked"
+   },
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "expr": "smug",
+     "talk": true,
+     "pose": "point"
+    }
+   },
+   "stickers": [
+    {
+     "text": "8?",
+     "color": "#ffd21f",
+     "w": 12
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "medium",
+   "on": "mayor",
+   "fx": [
+    "night",
+    "rain"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "prop": "umbrella",
+     "pose": "hold",
+     "expr": "proud"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "w": 5,
+   "cam": "crane",
+   "on": "mayor",
+   "fx": [
+    "night",
+    "rain",
+    "slowpush"
+   ]
+  },
+  {
+   "line": 11,
+   "set": "home",
+   "cam": "wide",
+   "fx": [
+    "night",
+    "rain"
+   ],
+   "acts": {
+    "me": {
+     "at": "couch",
+     "pose": "sit",
+     "expr": "worried"
+    },
+    "mom": {
+     "at": "l",
+     "expr": "worried"
+    },
+    "pip": {
+     "at": "r",
+     "expr": "worried",
+     "pose": "idle",
+     "lift": 0
+    }
+   }
+  },
+  {
+   "line": 12,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night",
+    "rain"
+   ],
+   "acts": {
+    "me": {
+     "expr": "smug",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "INDOORS",
+     "color": "#7cf08a",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night",
+    "rain",
+    "flash"
+   ],
+   "acts": {
+    "me": {
+     "expr": "wink",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

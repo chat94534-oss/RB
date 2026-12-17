@@ -1,0 +1,469 @@
+{
+ "id": "midnight-sign-3",
+ "format": "rule",
+ "title": "In {TOWN}, The Sign Writes Its Own Rules (Part 3) 🌙",
+ "description": "Part 3 of 3. I became the mayor of {TOWN}. Then I forgot to write the midnight rule.",
+ "tags": [
+  "town rules",
+  "story series",
+  "part 3",
+  "animation",
+  "funny story"
+ ],
+ "keys": [
+  "mayor",
+  "midnight",
+  "homework",
+  "forever",
+  "people"
+ ],
+ "lines": [
+  "In {TOWN}, I'm the mayor now, and I'm eleven.",
+  "The old mayor gave me one warning.",
+  "If you don't write a rule by midnight, the sign writes one for you.",
+  "My first rule: no homework. The whole school cheered.",
+  "My second rule: free ice cream on Fridays. The baker cried.",
+  "On the third night, I fell asleep at eleven fifty-nine.",
+  "So the sign wrote its own rule.",
+  "Everyone must obey the sign forever.",
+  "In the morning, the whole town walked like robots.",
+  "Mom. Dad. Even the cop.",
+  "Only Pip and I could still think. We hadn't read it yet.",
+  "Pip said, if it's paint, it can be painted over.",
+  "So we climbed up with our eyes shut.",
+  "I wrote one new rule over everything.",
+  "The people make the rules.",
+  "The sign went blank. Then one word showed up: fine.",
+  "What rule would you write at midnight?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "square",
+   "cam": "low",
+   "on": "me",
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "arms_up",
+     "prop": "trophy",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "MAYOR",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "AGE 11",
+     "color": "#ffffff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "two",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "l",
+     "expr": "worried",
+     "talk": true,
+     "face": "me"
+    },
+    "me": {
+     "at": "r",
+     "expr": "neutral",
+     "prop": ""
+    }
+   },
+   "with": "me"
+  },
+  {
+   "line": 2,
+   "cam": "close",
+   "on": "mayor",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "mayor": {
+     "expr": "nervous",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "12:00",
+     "color": "#ff5a4a",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "set": "school",
+   "board": "NO HOMEWORK",
+   "cam": "wide",
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "teacher": {
+     "at": "teacher",
+     "expr": "sad"
+    },
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "point"
+    }
+   },
+   "fx": [
+    "confetti"
+   ]
+  },
+  {
+   "line": 3,
+   "w": 3,
+   "cam": "close",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "expr": "shocked",
+     "pose": "facepalm"
+    }
+   }
+  },
+  {
+   "line": 4,
+   "set": "shop",
+   "cam": "medium",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "at": "counter",
+     "expr": "cry",
+     "prop": "icecream",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FREE",
+     "color": "#7cf08a",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "set": "home",
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "at": "couch",
+     "pose": "sit",
+     "expr": "sleepy"
+    }
+   }
+  },
+  {
+   "line": 5,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "expr": "sleepy"
+    }
+   },
+   "stickers": [
+    {
+     "text": "11:59",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "set": "square",
+   "cam": "push",
+   "on": "mayor",
+   "fx": [
+    "night",
+    "flash"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "mayor": {
+     "at": "back",
+     "prop": "sign:???",
+     "pose": "hold",
+     "expr": "shocked"
+    }
+   }
+  },
+  {
+   "line": 7,
+   "cam": "close",
+   "on": "mayor",
+   "fx": [
+    "redalert",
+    "zoom"
+   ],
+   "acts": {
+    "mayor": {
+     "prop": "sign:OBEY"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FOREVER",
+     "color": "#ff5a4a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "drone",
+   "crowd": {
+    "mood": "walk",
+    "expr": "bored",
+    "tint": "#9aa3ad"
+   }
+  },
+  {
+   "line": 8,
+   "w": 4,
+   "cam": "wide",
+   "crowd": {
+    "mood": "frozen",
+    "expr": "bored"
+   }
+  },
+  {
+   "line": 9,
+   "set": "street",
+   "cam": "medium",
+   "on": "mom",
+   "acts": {
+    "mom": {
+     "at": "l",
+     "pose": "walk",
+     "expr": "bored",
+     "tint": "#9aa3ad"
+    }
+   }
+  },
+  {
+   "line": 9,
+   "w": 1,
+   "cam": "medium",
+   "on": "dad",
+   "acts": {
+    "dad": {
+     "at": "r",
+     "pose": "walk",
+     "expr": "bored",
+     "tint": "#9aa3ad"
+    }
+   }
+  },
+  {
+   "line": 9,
+   "w": 3,
+   "cam": "close",
+   "on": "cop",
+   "acts": {
+    "cop": {
+     "at": "c",
+     "expr": "bored",
+     "tint": "#9aa3ad"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "cam": "two",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "worried",
+     "talk": true
+    },
+    "pip": {
+     "at": "r",
+     "expr": "worried"
+    }
+   },
+   "with": "pip"
+  },
+  {
+   "line": 11,
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "expr": "smug",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "PAINT",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "set": "square",
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "back",
+     "lift": 2,
+     "expr": "nervous",
+     "pose": "sneak",
+     "prop": "broom"
+    },
+    "pip": {
+     "at": [
+      1.6,
+      -3.5
+     ],
+     "lift": 1,
+     "expr": "nervous",
+     "prop": "cup",
+     "pose": "hold"
+    }
+   }
+  },
+  {
+   "line": 13,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "pose": "arms_up",
+     "expr": "grin"
+    }
+   }
+  },
+  {
+   "line": 14,
+   "cam": "push",
+   "on": "me",
+   "fx": [
+    "flash"
+   ],
+   "acts": {
+    "me": {
+     "prop": "sign:PEOPLE RULE",
+     "pose": "hold",
+     "expr": "proud"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PEOPLE",
+     "color": "#ffd21f",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "wide",
+   "crowd": {
+    "mood": "watch",
+    "tint": null,
+    "expr": "awe"
+   },
+   "acts": {
+    "me": {
+     "lift": 0,
+     "expr": "awe",
+     "prop": ""
+    },
+    "pip": {
+     "lift": 0,
+     "prop": "",
+     "expr": "awe"
+    }
+   }
+  },
+  {
+   "line": 15,
+   "w": 7,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "prop": "sign:FINE",
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FINE.",
+     "color": "#ffffff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "prop": "",
+     "expr": "wink",
+     "talk": true
+    }
+   }
+  }
+ ],
+ "series": "midnight-sign",
+ "part": 3
+}

@@ -1,0 +1,468 @@
+{
+ "id": "midnight-sign-1",
+ "format": "rule",
+ "title": "In {TOWN}, A New Rule Appears Every Midnight (Part 1) 🪧",
+ "description": "Part 1 of 3. In {TOWN}, a new rule shows up on the sign every midnight. Tonight's rule is about my best friend.",
+ "tags": [
+  "town rules",
+  "story series",
+  "part 1",
+  "animation",
+  "funny story"
+ ],
+ "keys": [
+  "midnight",
+  "rule",
+  "backwards",
+  "dessert",
+  "whisper",
+  "never",
+  "pip"
+ ],
+ "lines": [
+  "In {TOWN}, a brand new rule shows up on the town sign every midnight.",
+  "Whatever it says at sunrise, everybody has to obey.",
+  "Monday's rule: walk backwards. The cop gave himself a ticket.",
+  "Tuesday's rule: dessert first. Grandma hasn't touched a vegetable since.",
+  "Wednesday's rule: whisper only. My sister lost her voice yelling about it.",
+  "Everyone thinks the mayor writes them.",
+  "So last night, Pip and I hid behind the fountain to watch.",
+  "At midnight, the mayor walked out with a ladder and a can of paint.",
+  "But he didn't write anything.",
+  "He just stood there, shaking.",
+  "Then the brush lifted out of the can, all by itself.",
+  "And it painted Thursday's rule.",
+  "Pip must never leave {TOWN}.",
+  "Pip looked at me.",
+  "His family moves away tomorrow."
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "square",
+   "cam": "drone",
+   "fx": [
+    "night"
+   ],
+   "crowd": {
+    "mood": "sleep"
+   }
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "low",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "back",
+     "expr": "suspicious",
+     "prop": "sign:NEW RULE",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "12:00",
+     "color": "#ffd21f",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "wide",
+   "crowd": {
+    "mood": "watch",
+    "expr": "awe"
+   },
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "awe"
+    },
+    "pip": {
+     "at": "r",
+     "expr": "awe"
+    }
+   }
+  },
+  {
+   "line": 1,
+   "w": 6,
+   "cam": "two",
+   "on": "me",
+   "acts": {
+    "me": {
+     "expr": "nervous",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "OBEY",
+     "color": "#ff5a4a",
+     "w": 6
+    }
+   ],
+   "with": "pip"
+  },
+  {
+   "line": 2,
+   "set": "street",
+   "cam": "medium",
+   "on": "cop",
+   "acts": {
+    "cop": {
+     "at": "c",
+     "pose": "walk",
+     "face": "away",
+     "expr": "nervous"
+    }
+   },
+   "crowd": {
+    "mood": "walk"
+   },
+   "stickers": [
+    {
+     "text": "MON",
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "w": 6,
+   "cam": "close",
+   "on": "cop",
+   "acts": {
+    "cop": {
+     "at": "c",
+     "expr": "sad",
+     "face": "cam",
+     "prop": "clipboard",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "TICKET",
+     "color": "#ff5a4a",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "set": "home",
+   "cam": "medium",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "table",
+     "expr": "grin",
+     "prop": "cake",
+     "pose": "hold",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "TUE",
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "w": 5,
+   "cam": "close",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "expr": "smug",
+     "prop": "icecream"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NO VEG",
+     "color": "#7cf08a",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "medium",
+   "on": "sis",
+   "acts": {
+    "sis": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "arms_up",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "WED",
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "w": 7,
+   "cam": "close",
+   "on": "sis",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "sis": {
+     "expr": "shocked",
+     "pose": "facepalm"
+    }
+   },
+   "stickers": [
+    {
+     "text": "...",
+     "color": "#ffffff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "set": "square",
+   "cam": "low",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "crossed",
+     "prop": ""
+    }
+   },
+   "crowd": {
+    "mood": "watch",
+    "expr": "suspicious"
+   }
+  },
+  {
+   "line": 6,
+   "cam": "wide",
+   "fx": [
+    "night"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "fountain",
+     "pose": "sneak",
+     "expr": "suspicious"
+    },
+    "pip": {
+     "at": [
+      1.4,
+      -3.2
+     ],
+     "pose": "sneak",
+     "expr": "nervous"
+    }
+   }
+  },
+  {
+   "line": 6,
+   "w": 7,
+   "cam": "two",
+   "on": "me",
+   "acts": {
+    "me": {
+     "expr": "suspicious",
+     "talk": true,
+     "face": "pip"
+    }
+   },
+   "with": "pip"
+  },
+  {
+   "line": 7,
+   "cam": "medium",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "back",
+     "pose": "walk",
+     "expr": "nervous",
+     "prop": "broom"
+    }
+   }
+  },
+  {
+   "line": 7,
+   "w": 7,
+   "cam": "close",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "expr": "worried",
+     "prop": "cup",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PAINT",
+     "color": "#ffffff",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "ots",
+   "on": "mayor",
+   "acts": {
+    "me": {
+     "at": "fountain",
+     "expr": "suspicious",
+     "face": "mayor"
+    }
+   },
+   "with": "me"
+  },
+  {
+   "line": 9,
+   "cam": "close",
+   "on": "mayor",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "mayor": {
+     "expr": "nervous",
+     "pose": "shiver"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "cam": "low",
+   "on": "mayor",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "mayor": {
+     "expr": "shocked",
+     "pose": "scared",
+     "prop": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "BY ITSELF",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "w": 6,
+   "cam": "two",
+   "on": "me",
+   "acts": {
+    "me": {
+     "expr": "shocked",
+     "pose": "scared"
+    },
+    "pip": {
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "with": "pip"
+  },
+  {
+   "line": 11,
+   "cam": "push",
+   "on": "mayor",
+   "fx": [
+    "flash"
+   ],
+   "acts": {
+    "mayor": {
+     "expr": "awe",
+     "prop": "sign:THURSDAY"
+    }
+   }
+  },
+  {
+   "line": 12,
+   "cam": "close",
+   "on": "mayor",
+   "fx": [
+    "redalert",
+    "zoom"
+   ],
+   "acts": {
+    "mayor": {
+     "prop": "sign:PIP STAYS",
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NEVER",
+     "color": "#ff5a4a",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "pip",
+   "fx": [
+    "freeze"
+   ],
+   "acts": {
+    "pip": {
+     "expr": "worried",
+     "face": "cam"
+    }
+   }
+  },
+  {
+   "line": 14,
+   "cam": "two",
+   "on": "me",
+   "acts": {
+    "me": {
+     "expr": "shocked",
+     "face": "pip"
+    },
+    "pip": {
+     "expr": "sad",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "PART 2",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ],
+   "with": "pip"
+  }
+ ],
+ "series": "midnight-sign",
+ "part": 1
+}

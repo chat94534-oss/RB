@@ -1,0 +1,481 @@
+{
+ "id": "shortest-man",
+ "format": "size",
+ "title": "How Small Was The Shortest Man Ever, Next To You? 📏",
+ "description": "The shortest man ever measured, lined up next to the people of {TOWN}.",
+ "tags": [
+  "size comparison",
+  "shortest person",
+  "height",
+  "facts",
+  "animation"
+ ],
+ "keys": [
+  "four",
+  "six",
+  "three",
+  "one",
+  "nine",
+  "knee",
+  "seventy-two",
+  "five",
+  "eight",
+  "eleven"
+ ],
+ "lines": [
+  "How small was the shortest man ever measured?",
+  "This is me. I'm four foot six.",
+  "My dad is a normal six feet.",
+  "My little sister is three foot two.",
+  "But the shortest man ever measured was Chandra Bahadur Dangi.",
+  "One foot, nine and a half inches.",
+  "Next to my dad, he'd only come up to his knee.",
+  "He could walk under a kitchen table without ducking.",
+  "Even my little sister would look like a giant next to him.",
+  "He was measured in 2012, when he was seventy-two years old.",
+  "He spent almost his whole life in a mountain village in Nepal.",
+  "Now line him up with the tallest man who ever lived.",
+  "Eight feet, eleven inches. Five times taller.",
+  "Back in {TOWN}, my sister says that makes her medium.",
+  "How tall are you next to him?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "stage",
+   "cam": "low",
+   "on": "baker",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "baker": {
+     "at": "c",
+     "scale": 0.33,
+     "expr": "smile",
+     "pose": "wave"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 5,
+   "cam": "medium",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "expr": "proud"
+    }
+   },
+   "stickers": [
+    {
+     "text": "???",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "scale": 0.82,
+     "expr": "grin",
+     "pose": "wave"
+    }
+   },
+   "stickers": [
+    {
+     "text": "4'6\"",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "two",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "far_l"
+    },
+    "dad": {
+     "at": [
+      -7,
+      0
+     ],
+     "scale": 1.1,
+     "expr": "smile",
+     "face": "cam"
+    }
+   },
+   "stickers": [
+    {
+     "text": "6'0\"",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ],
+   "with": "dad"
+  },
+  {
+   "line": 3,
+   "cam": "two",
+   "on": "sis",
+   "acts": {
+    "me": {
+     "at": "far_l"
+    },
+    "dad": {
+     "at": [
+      -7,
+      0
+     ],
+     "face": "cam"
+    },
+    "sis": {
+     "at": [
+      -3.5,
+      0
+     ],
+     "scale": 0.58,
+     "expr": "grin",
+     "pose": "cheer",
+     "face": "cam"
+    }
+   },
+   "stickers": [
+    {
+     "text": "3'2\"",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ],
+   "with": "me"
+  },
+  {
+   "line": 4,
+   "cam": "pull",
+   "on": "baker",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "awe"
+    },
+    "dad": {
+     "at": [
+      -7,
+      0
+     ],
+     "face": "cam",
+     "expr": "awe"
+    },
+    "sis": {
+     "at": [
+      -3.5,
+      0
+     ],
+     "face": "cam",
+     "expr": "awe"
+    },
+    "baker": {
+     "at": [
+      0,
+      0
+     ],
+     "expr": "smile",
+     "face": "cam"
+    }
+   }
+  },
+  {
+   "line": 4,
+   "w": 7,
+   "cam": "medium",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "at": [
+      0,
+      0
+     ],
+     "expr": "smile",
+     "pose": "wave",
+     "face": "cam"
+    }
+   }
+  },
+  {
+   "line": 5,
+   "cam": "low",
+   "on": "baker",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "baker": {
+     "expr": "proud",
+     "face": "cam"
+    }
+   },
+   "stickers": [
+    {
+     "text": "1'9.5\"",
+     "color": "#ffd21f",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "two",
+   "on": "dad",
+   "acts": {
+    "dad": {
+     "at": [
+      -1.4,
+      0
+     ],
+     "face": "baker",
+     "expr": "awe"
+    },
+    "baker": {
+     "at": [
+      0.6,
+      0.3
+     ],
+     "face": "dad",
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "KNEE",
+     "color": "#ffd21f",
+     "w": 9
+    }
+   ],
+   "with": "baker"
+  },
+  {
+   "line": 7,
+   "set": "home",
+   "cam": "medium",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "at": "table",
+     "pose": "walk",
+     "expr": "grin",
+     "face": "cam"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NO DUCK",
+     "color": "#7cf08a",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "set": "stage",
+   "cam": "two",
+   "on": "sis",
+   "acts": {
+    "sis": {
+     "at": [
+      -1.4,
+      0
+     ],
+     "expr": "smug",
+     "pose": "crossed",
+     "face": "baker"
+    },
+    "baker": {
+     "at": [
+      0.6,
+      0.3
+     ],
+     "expr": "awe",
+     "face": "sis"
+    }
+   },
+   "stickers": [
+    {
+     "text": "GIANT",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ],
+   "with": "baker"
+  },
+  {
+   "line": 9,
+   "cam": "medium",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "at": "c",
+     "expr": "smile",
+     "pose": "idle",
+     "face": "cam"
+    }
+   },
+   "stickers": [
+    {
+     "text": "2012",
+     "color": "#ffffff",
+     "w": 3
+    },
+    {
+     "text": "AGE 72",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "set": "park",
+   "cam": "medium",
+   "on": "baker",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "baker": {
+     "at": "c",
+     "pose": "walk",
+     "expr": "smile"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "w": 7,
+   "cam": "low",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "expr": "proud",
+     "pose": "wave",
+     "face": "cam"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NEPAL",
+     "color": "#ffffff",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "set": "stage",
+   "cam": "wide",
+   "acts": {
+    "baker": {
+     "at": [
+      -2,
+      0
+     ],
+     "face": "cam",
+     "expr": "smile",
+     "pose": "idle"
+    },
+    "teacher": {
+     "at": [
+      2.5,
+      0
+     ],
+     "scale": 1.65,
+     "expr": "smile",
+     "face": "cam"
+    }
+   }
+  },
+  {
+   "line": 12,
+   "cam": "crane",
+   "on": "teacher",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "teacher": {
+     "expr": "proud"
+    }
+   },
+   "stickers": [
+    {
+     "text": "8'11\"",
+     "color": "#ffd21f",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "w": 4,
+   "cam": "pull",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "expr": "awe"
+    }
+   },
+   "stickers": [
+    {
+     "text": "x5",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "set": "square",
+   "cam": "medium",
+   "on": "sis",
+   "crowd": {
+    "mood": "laugh"
+   },
+   "acts": {
+    "sis": {
+     "at": "c",
+     "scale": 0.58,
+     "expr": "smug",
+     "pose": "crossed",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "MEDIUM",
+     "color": "#ffd21f",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "scale": 0.82,
+     "expr": "wink",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

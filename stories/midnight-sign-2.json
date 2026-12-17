@@ -1,0 +1,473 @@
+{
+ "id": "midnight-sign-2",
+ "format": "rule",
+ "title": "In {TOWN}, You Can Never Leave Town (Part 2) 🚗",
+ "description": "Part 2 of 3. The midnight sign said my best friend can never leave {TOWN}. So I changed the sign.",
+ "tags": [
+  "town rules",
+  "story series",
+  "part 2",
+  "animation",
+  "funny story"
+ ],
+ "keys": [
+  "never",
+  "leave",
+  "eleven",
+  "my",
+  "mayor",
+  "sign"
+ ],
+ "lines": [
+  "In {TOWN}, the midnight sign just made a rule about my best friend.",
+  "Pip must never leave {TOWN}.",
+  "But his family's car was already packed.",
+  "His dad said a rule is just paint.",
+  "So they drove to the edge of town.",
+  "They drove out the east side and came right back in the west side.",
+  "Eleven times.",
+  "The cop gave them a speeding ticket every lap.",
+  "So Pip's family gave up and unpacked.",
+  "Pip was happy. I was happy.",
+  "But that night, I snuck back to the sign with a brush.",
+  "I painted over Pip's name and wrote my own.",
+  "At sunrise, the whole town gathered to read it.",
+  "It didn't say my name anymore.",
+  "It said: whoever touches the sign is the new mayor.",
+  "And the old mayor handed me his hat."
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "square",
+   "cam": "low",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "back",
+     "prop": "sign:PIP STAYS",
+     "pose": "hold",
+     "expr": "nervous"
+    }
+   },
+   "crowd": {
+    "mood": "watch",
+    "expr": "shocked"
+   }
+  },
+  {
+   "line": 0,
+   "w": 8,
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "worried"
+    }
+   }
+  },
+  {
+   "line": 1,
+   "cam": "push",
+   "on": "mayor",
+   "fx": [
+    "redalert"
+   ],
+   "stickers": [
+    {
+     "text": "NEVER",
+     "color": "#ff5a4a",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "set": "street",
+   "cam": "medium",
+   "on": "dad",
+   "acts": {
+    "dad": {
+     "at": "car",
+     "expr": "neutral",
+     "prop": "backpack",
+     "pose": "hold"
+    },
+    "pip": {
+     "at": [
+      -6.5,
+      3
+     ],
+     "expr": "sad"
+    }
+   },
+   "props": [
+    {
+     "name": "crate",
+     "at": [
+      -11,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "close",
+   "on": "dad",
+   "acts": {
+    "dad": {
+     "expr": "smug",
+     "talk": true,
+     "pose": "shrug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "JUST PAINT",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "drone",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "dad": {
+     "at": "road",
+     "pose": "run",
+     "expr": "proud"
+    },
+    "pip": {
+     "at": [
+      4.5,
+      4
+     ],
+     "pose": "run",
+     "expr": "nervous"
+    }
+   }
+  },
+  {
+   "line": 5,
+   "cam": "wide",
+   "acts": {
+    "dad": {
+     "at": "far_r",
+     "pose": "run"
+    },
+    "pip": {
+     "at": [
+      11,
+      3
+     ],
+     "pose": "run"
+    }
+   },
+   "stickers": [
+    {
+     "text": "EAST",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "w": 9,
+   "cam": "wide",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "dad": {
+     "at": "far_l",
+     "pose": "run",
+     "expr": "shocked"
+    },
+    "pip": {
+     "at": [
+      -11,
+      3
+     ],
+     "pose": "run",
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "WEST?!",
+     "color": "#ff5a4a",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "medium",
+   "on": "dad",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "dad": {
+     "at": "c",
+     "expr": "dizzy",
+     "pose": "walk"
+    }
+   },
+   "stickers": [
+    {
+     "text": "x11",
+     "color": "#ffd21f"
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "two",
+   "on": "cop",
+   "acts": {
+    "cop": {
+     "at": "l",
+     "expr": "smug",
+     "prop": "clipboard",
+     "pose": "hold",
+     "talk": true
+    },
+    "dad": {
+     "at": "r",
+     "expr": "sad"
+    }
+   },
+   "stickers": [
+    {
+     "text": "TICKET",
+     "color": "#ff5a4a",
+     "w": 4
+    }
+   ],
+   "with": "dad"
+  },
+  {
+   "line": 8,
+   "set": "home",
+   "cam": "medium",
+   "on": "dad",
+   "acts": {
+    "dad": {
+     "at": "c",
+     "pose": "facepalm",
+     "expr": "sad",
+     "prop": ""
+    }
+   }
+  },
+  {
+   "line": 9,
+   "set": "park",
+   "cam": "two",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "grin",
+     "pose": "cheer"
+    },
+    "pip": {
+     "at": "r",
+     "expr": "grin",
+     "pose": "jump"
+    }
+   },
+   "fx": [
+    "confetti"
+   ],
+   "with": "pip"
+  },
+  {
+   "line": 10,
+   "set": "square",
+   "cam": "wide",
+   "fx": [
+    "night"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "back",
+     "pose": "sneak",
+     "expr": "suspicious",
+     "prop": "broom"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "w": 7,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "expr": "smug",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 11,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "pose": "arms_up",
+     "expr": "grin",
+     "prop": "sign:ME"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ME",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "drone",
+   "crowd": {
+    "mood": "watch",
+    "expr": "suspicious"
+   }
+  },
+  {
+   "line": 12,
+   "w": 5,
+   "cam": "ots",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "back",
+     "expr": "suspicious"
+    },
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "prop": ""
+    }
+   },
+   "with": "me"
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "expr": "worried"
+    }
+   },
+   "stickers": [
+    {
+     "text": "???",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "push",
+   "on": "mayor",
+   "fx": [
+    "flash"
+   ],
+   "acts": {
+    "mayor": {
+     "prop": "sign:NEW MAYOR",
+     "pose": "hold",
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "MAYOR",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "w": 7,
+   "cam": "wide",
+   "crowd": {
+    "mood": "shocked",
+    "expr": "shocked"
+   },
+   "acts": {
+    "me": {
+     "expr": "shocked",
+     "pose": "scared"
+    },
+    "mayor": {
+     "expr": "shocked"
+    }
+   }
+  },
+  {
+   "line": 15,
+   "cam": "two",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "l",
+     "expr": "smile",
+     "pose": "bow",
+     "prop": "",
+     "face": "me"
+    },
+    "me": {
+     "at": "r",
+     "expr": "awe",
+     "prop": "trophy"
+    }
+   },
+   "with": "me"
+  },
+  {
+   "line": 15,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PART 3",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  }
+ ],
+ "series": "midnight-sign",
+ "part": 2
+}

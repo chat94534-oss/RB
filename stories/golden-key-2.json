@@ -1,0 +1,416 @@
+{
+ "id": "golden-key-2",
+ "format": "rule",
+ "title": "In {TOWN}, The King Can Banish You (Part 2) 🔑",
+ "description": "Part 2 of 3. King Pip banished me from {TOWN}. Then the old king told me the key's secret.",
+ "tags": [
+  "town rules",
+  "story series",
+  "part 2",
+  "animation",
+  "king"
+ ],
+ "keys": [
+  "banished",
+  "key",
+  "week",
+  "likes",
+  "grandma"
+ ],
+ "lines": [
+  "In {TOWN}, my best friend found the golden key, became king, and banished me.",
+  "Banished means you live outside the town sign.",
+  "So I camped by the road with a lamp and a backpack.",
+  "Turns out being banished is really boring.",
+  "Then the old king walked up. Pip banished him too.",
+  "He told me the secret of the key.",
+  "Every Saturday, it picks a new king.",
+  "It picks whoever the town likes the most.",
+  "So I snuck back in to be really, really nice.",
+  "I fixed the baker's oven.",
+  "I carried Grandma's groceries.",
+  "I even let the bully win at ball.",
+  "On Saturday, the key started to glow.",
+  "It floated out of Pip's hand, over the crowd,",
+  "right toward me,",
+  "and straight past me,",
+  "into Grandma's hand.",
+  "Grandma smiled and said, finally."
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "square",
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "c",
+     "prop": "key",
+     "pose": "point",
+     "expr": "angry"
+    }
+   },
+   "crowd": {
+    "mood": "watch"
+   }
+  },
+  {
+   "line": 0,
+   "w": 9,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "front",
+     "expr": "sad"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BANISHED",
+     "color": "#ff5a4a",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "set": "street",
+   "cam": "wide",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "far_r",
+     "pose": "walk",
+     "face": "away",
+     "expr": "sad",
+     "prop": "backpack"
+    }
+   }
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "at": "road",
+     "pose": "sit",
+     "expr": "sad",
+     "prop": "lamp"
+    }
+   }
+  },
+  {
+   "line": 3,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "expr": "bored"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BORING",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "medium",
+   "on": "king",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "king": {
+     "at": [
+      0,
+      3
+     ],
+     "expr": "sad",
+     "pose": "walk",
+     "face": "me"
+    }
+   }
+  },
+  {
+   "line": 4,
+   "w": 6,
+   "cam": "close",
+   "on": "king",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "king": {
+     "expr": "angry",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "HIM TOO",
+     "color": "#ffffff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "close",
+   "on": "king",
+   "fx": [
+    "night",
+    "slowpush"
+   ],
+   "acts": {
+    "king": {
+     "expr": "suspicious",
+     "talk": true,
+     "pose": "point"
+    }
+   }
+  },
+  {
+   "line": 6,
+   "cam": "two",
+   "on": "me",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "expr": "awe"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SATURDAY",
+     "color": "#ffd21f",
+     "w": 1
+    }
+   ],
+   "with": "king"
+  },
+  {
+   "line": 7,
+   "cam": "close",
+   "on": "king",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "king": {
+     "expr": "smile",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "LIKED",
+     "color": "#7cf08a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "set": "square",
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "back",
+     "pose": "sneak",
+     "expr": "grin",
+     "prop": ""
+    }
+   }
+  },
+  {
+   "line": 9,
+   "set": "shop",
+   "cam": "two",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "pose": "hold",
+     "prop": "shovel",
+     "expr": "proud"
+    },
+    "baker": {
+     "at": "r",
+     "expr": "love"
+    }
+   },
+   "fx": [
+    "hearts"
+   ],
+   "with": "baker"
+  },
+  {
+   "line": 10,
+   "set": "street",
+   "cam": "two",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "pose": "hold",
+     "prop": "gift",
+     "expr": "grin"
+    },
+    "grandma": {
+     "at": "r",
+     "expr": "smile"
+    }
+   },
+   "with": "grandma"
+  },
+  {
+   "line": 11,
+   "set": "park",
+   "cam": "medium",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "l",
+     "prop": "ball",
+     "pose": "cheer",
+     "expr": "grin",
+     "face": "cam"
+    },
+    "me": {
+     "at": "r",
+     "pose": "fall",
+     "expr": "dizzy",
+     "prop": ""
+    }
+   }
+  },
+  {
+   "line": 12,
+   "set": "square",
+   "cam": "push",
+   "on": "pip",
+   "fx": [
+    "flash"
+   ],
+   "crowd": {
+    "mood": "watch",
+    "expr": "awe"
+   },
+   "acts": {
+    "pip": {
+     "at": "c",
+     "prop": "key",
+     "pose": "hold",
+     "expr": "shocked"
+    }
+   }
+  },
+  {
+   "line": 13,
+   "cam": "low",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "prop": "",
+     "pose": "arms_up",
+     "expr": "shocked"
+    }
+   }
+  },
+  {
+   "line": 13,
+   "w": 6,
+   "cam": "drone",
+   "crowd": {
+    "mood": "shocked"
+   }
+  },
+  {
+   "line": 14,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "at": "front",
+     "expr": "grin",
+     "pose": "arms_up"
+    }
+   }
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "expr": "shocked"
+    }
+   }
+  },
+  {
+   "line": 16,
+   "cam": "medium",
+   "on": "grandma",
+   "fx": [
+    "confetti"
+   ],
+   "acts": {
+    "grandma": {
+     "at": "l",
+     "prop": "key",
+     "pose": "hold",
+     "expr": "awe"
+    }
+   }
+  },
+  {
+   "line": 17,
+   "cam": "close",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "expr": "smug",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "FINALLY",
+     "color": "#ffd21f",
+     "w": 3
+    },
+    {
+     "text": "PART 3",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  }
+ ],
+ "series": "golden-key",
+ "part": 2
+}

@@ -1,0 +1,486 @@
+{
+ "id": "fly-one-day",
+ "format": "whatif",
+ "title": "What If Everyone In {TOWN} Could Fly For One Day? 🕊️",
+ "description": "What if everyone in {TOWN} could fly, but only for one day? The bully did not read the fine print.",
+ "tags": [
+  "what if",
+  "flying",
+  "funny story",
+  "animation"
+ ],
+ "keys": [
+  "fly",
+  "one",
+  "day",
+  "clouds",
+  "sunset",
+  "three"
+ ],
+ "lines": [
+  "What if everyone in {TOWN} could fly, but only for one day?",
+  "At sunrise, the whole town floated off the ground.",
+  "Dad flew to work and beat traffic by an hour.",
+  "Grandma flew straight to the front of the bakery line.",
+  "The cop tried to give out tickets, but he couldn't catch anybody.",
+  "By lunch, the sky was full.",
+  "The teacher held class on the roof.",
+  "Then the mayor made a rule: no flying above the clouds.",
+  "So of course the bully flew above the clouds.",
+  "Then the sun started to set.",
+  "And everyone remembered: one day only.",
+  "The whole town dropped back down at the same time.",
+  "Except the bully. He was still up there.",
+  "He came down three days later, holding a balloon.",
+  "Where would you fly first?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "square",
+   "cam": "wide",
+   "crowd": {
+    "mood": "watch",
+    "expr": "awe"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "lift": 0.6,
+     "pose": "float"
+    }
+   },
+   "stickers": [
+    {
+     "text": "1 DAY",
+     "color": "#ffd21f",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "lift": 2.5,
+     "grow": true,
+     "pose": "float",
+     "expr": "grin"
+    }
+   }
+  },
+  {
+   "line": 1,
+   "cam": "drone",
+   "crowd": {
+    "mood": "cheer",
+    "expr": "awe"
+   },
+   "acts": {
+    "mom": {
+     "at": "l",
+     "lift": 3,
+     "pose": "float",
+     "expr": "shocked"
+    },
+    "pip": {
+     "at": "r",
+     "lift": 4,
+     "pose": "float",
+     "expr": "grin"
+    }
+   }
+  },
+  {
+   "line": 1,
+   "w": 5,
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "lift": 6,
+     "grow": true,
+     "pose": "arms_up"
+    }
+   }
+  },
+  {
+   "line": 2,
+   "set": "street",
+   "cam": "medium",
+   "on": "dad",
+   "acts": {
+    "dad": {
+     "at": "c",
+     "lift": 3,
+     "pose": "float",
+     "expr": "smug",
+     "prop": "backpack"
+    }
+   },
+   "crowd": {
+    "mood": "walk"
+   }
+  },
+  {
+   "line": 2,
+   "w": 5,
+   "cam": "medium",
+   "on": "dad",
+   "acts": {
+    "dad": {
+     "lift": 5,
+     "grow": true,
+     "pose": "arms_up",
+     "expr": "proud"
+    }
+   },
+   "stickers": [
+    {
+     "text": "-1 HOUR",
+     "color": "#7cf08a",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "set": "square",
+   "cam": "medium",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "bakery",
+     "lift": 2,
+     "pose": "float",
+     "expr": "smug"
+    }
+   },
+   "crowd": {
+    "mood": "shocked"
+   }
+  },
+  {
+   "line": 3,
+   "w": 6,
+   "cam": "two",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": [
+      -13,
+      -11
+     ],
+     "lift": 0,
+     "pose": "wave",
+     "expr": "grin"
+    },
+    "baker": {
+     "at": [
+      -11,
+      -11
+     ],
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FIRST",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ],
+   "with": "baker"
+  },
+  {
+   "line": 4,
+   "set": "street",
+   "cam": "medium",
+   "on": "cop",
+   "acts": {
+    "cop": {
+     "at": "c",
+     "pose": "jump",
+     "expr": "angry",
+     "prop": "clipboard"
+    }
+   }
+  },
+  {
+   "line": 4,
+   "w": 8,
+   "cam": "low",
+   "on": "cop",
+   "acts": {
+    "cop": {
+     "expr": "sad",
+     "pose": "shrug"
+    }
+   },
+   "crowd": {
+    "mood": "laugh"
+   }
+  },
+  {
+   "line": 5,
+   "set": "park",
+   "cam": "drone",
+   "acts": {
+    "me": {
+     "at": "l",
+     "lift": 7,
+     "pose": "float"
+    },
+    "pip": {
+     "at": "r",
+     "lift": 8,
+     "pose": "float"
+    },
+    "sis": {
+     "at": "c",
+     "lift": 6,
+     "pose": "float",
+     "expr": "grin"
+    }
+   },
+   "crowd": {
+    "mood": "cheer"
+   },
+   "stickers": [
+    {
+     "text": "FULL",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "set": "school",
+   "board": "CLASS ON ROOF",
+   "cam": "medium",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "proud",
+     "pose": "point",
+     "lift": 1
+    }
+   }
+  },
+  {
+   "line": 6,
+   "w": 4,
+   "set": "square",
+   "cam": "low",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "hall",
+     "lift": 6,
+     "pose": "float",
+     "expr": "smile",
+     "prop": "book"
+    }
+   }
+  },
+  {
+   "line": 7,
+   "cam": "medium",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "prop": "megaphone",
+     "pose": "hold",
+     "expr": "suspicious",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "NO",
+     "color": "#ff5a4a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "medium",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "back",
+     "lift": 7,
+     "pose": "arms_up",
+     "expr": "smug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ABOVE",
+     "color": "#ff5a4a",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "wide",
+   "fx": [
+    "night"
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "me": {
+     "at": "l",
+     "lift": 5,
+     "pose": "float",
+     "expr": "worried"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night",
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "1 DAY",
+     "color": "#ff5a4a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "wide",
+   "fx": [
+    "night",
+    "shake"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "me": {
+     "lift": 0,
+     "grow": true,
+     "pose": "fall",
+     "expr": "dizzy"
+    },
+    "pip": {
+     "at": "r",
+     "lift": 0,
+     "grow": true,
+     "pose": "fall"
+    },
+    "mom": {
+     "at": [
+      0,
+      2
+     ],
+     "lift": 0,
+     "grow": true,
+     "pose": "fall"
+    }
+   }
+  },
+  {
+   "line": 12,
+   "cam": "drone",
+   "fx": [
+    "night"
+   ],
+   "crowd": {
+    "mood": "watch",
+    "expr": "suspicious"
+   }
+  },
+  {
+   "line": 12,
+   "w": 4,
+   "cam": "medium",
+   "on": "bully",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "bully": {
+     "at": "back",
+     "lift": 9,
+     "pose": "float",
+     "expr": "nervous"
+    }
+   }
+  },
+  {
+   "line": 13,
+   "cam": "low",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "c",
+     "lift": 3,
+     "pose": "float",
+     "expr": "sad",
+     "prop": "balloon"
+    }
+   },
+   "stickers": [
+    {
+     "text": "3 DAYS",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "w": 6,
+   "cam": "medium",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "lift": 0,
+     "grow": true,
+     "pose": "idle",
+     "expr": "dizzy"
+    }
+   },
+   "crowd": {
+    "mood": "laugh"
+   }
+  },
+  {
+   "line": 14,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "wink",
+     "talk": true,
+     "pose": "idle"
+    }
+   }
+  }
+ ]
+}

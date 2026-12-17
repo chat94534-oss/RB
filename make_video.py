@@ -79,12 +79,19 @@ def save_json(path, data):
     os.replace(tmp, path)
 
 
+def series_ready(t, topics):
+    """A series part may post only once every earlier part of the same series has left the bank."""
+    s = t.get("series")
+    return not s or not any(o.get("series") == s and o.get("part", 0) < t.get("part", 0) for o in topics)
+
+
 def pick_topic(topics, state):
     want = CYCLE[state.get("cycle_i", 0) % len(CYCLE)]
-    for t in topics:
+    ready = [t for t in topics if series_ready(t, topics)]
+    for t in ready:
         if t.get("format", "rule") == want:
             return t
-    return topics[0] if topics else None
+    return ready[0] if ready else None
 
 
 # No end card: the video stops shortly after the last word so the Short loops straight back into the
