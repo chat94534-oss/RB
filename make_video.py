@@ -87,11 +87,20 @@ def pick_topic(topics, state):
     return topics[0] if topics else None
 
 
-OUTRO_DELAY, OUTRO = 0.6, 1.9  # end card (like + subscribe); keep in sync with town/src/Town.tsx
+# No end card: the video stops shortly after the last word so the Short loops straight back into the
+# opening line. Keep TAIL in sync with town/src/Town.tsx.
+TAIL = 0.45
+TARGET_SECONDS = (32, 38)
+
+
+def clean_title(title):
+    """Titles go up without #shorts (YouTube files vertical videos under Shorts on its own)."""
+    t = re.sub(r"\s*#shorts\b", "", title, flags=re.I)
+    return re.sub(r"\s{2,}", " ", t).strip()
 
 
 def render(plan, words, mix_rel, out_path):
-    total = int((words[-1]["e"] + OUTRO_DELAY + OUTRO) * FPS) + 1
+    total = int((words[-1]["e"] + TAIL) * FPS) + 1
     props_path = os.path.join(TOWN, "public", "run", "props.json")
     save_json(props_path, {"plan": plan, "words": words, "total": total, "audio": mix_rel})
     cmd = ["npx", "remotion", "render", "src/index.ts", "Town", out_path, f"--props={props_path}",
@@ -118,10 +127,13 @@ def build(plan, words=None):
         voice = os.path.join(run_dir, "voice.wav")
         n = int((words[-1]["e"] + 0.2) * audio.SR)
         audio._write_wav(voice, __import__("numpy").zeros(n, dtype="float32"))
-    seconds = words[-1]["e"] + OUTRO_DELAY + OUTRO + 0.05
+    seconds = words[-1]["e"] + TAIL + 0.05
     log(f"  {len(words)} words, {seconds:.1f}s")
-    if seconds > 50:
-        log("  WARNING: longer than 50s; the format works best at 30-40s")
+    lo, hi = TARGET_SECONDS
+    if seconds < lo or seconds > hi:
+        log(f"  NOTE: {seconds:.1f}s is outside the {lo}-{hi}s target (see STORY_GUIDE.md)")
+    if seconds > 45:
+        log("  WARNING: longer than the 45s hard cap")
     seed = sum(map(ord, plan["id"]))
     audio.mix(plan, words, voice, seconds, os.path.join(run_dir, "mix.wav"), seed)
     out = os.path.join(OUT_DIR, f"{plan['id']}.mp4")
@@ -134,7 +146,7 @@ def upload(video, plan, publish_at=None, privacy="public"):
     desc = plan.get("description") or plan["lines"][0]
     desc = desc.strip() + fill("\n\nWelcome to {TOWN}, where every town rule is a little bit wrong.\n#shorts #{town} #inthistown")
     tags = list(dict.fromkeys(fill((plan.get("tags") or []) + DEFAULT_TAGS)))
-    cmd = [sys.executable, "youtube_upload.py", video, "--title", plan["title"], "--description", desc,
+    cmd = [sys.executable, "youtube_upload.py", video, "--title", clean_title(plan["title"]), "--description", desc,
            "--tags", ",".join(tags), "--category", "1", "--privacy", privacy]
     if publish_at:
         cmd += ["--publish-at", publish_at]

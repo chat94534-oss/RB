@@ -243,11 +243,10 @@ def mix(plan, words, voice_path, seconds, out_path, seed):
         for k in s.get("stickers", []):
             at = max(a, wf(s["line"], k["w"])) if "w" in k else a + 3
             put("pop", at, 0.8)
-    # end card: pop in, click LIKE, click SUBSCRIBE (+ bell ding); timings match town/src/Town.tsx Outro
-    oa = round((words[-1]["e"] + 0.6) * FPS)
-    put("pop", oa, 0.9); put("pop", oa + 16, 0.8); put("pop", oa + 33, 0.8); put("ding", oa + 34, 0.8)
     out = v * 1.0 + m * duck + fx * 0.55
     out = out / max(1e-6, np.abs(out).max()) * 0.95
+    k = min(len(out), int(0.08 * SR))  # tiny fade so the loop point doesn't click
+    out[-k:] *= np.linspace(1, 0, k, dtype=np.float32)
     raw = out_path + ".raw.wav"
     _write_wav(raw, out)
     _run(["ffmpeg", "-y", "-v", "error", "-i", raw, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", str(SR), "-ac", "2", out_path])

@@ -37,7 +37,15 @@ jobs:
           cache: npm
           cache-dependency-path: town/package-lock.json
       - name: install ffmpeg + fonts
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+        run: |
+          # A third-party mirror on the runner (e.g. packages.microsoft.com) sometimes returns 403.
+          # We only need Ubuntu packages, so ignore update errors and retry the install.
+          for i in 1 2 3; do
+            sudo apt-get update -qq || echo "apt-get update had errors (attempt $i); continuing"
+            sudo apt-get install -y -qq ffmpeg fonts-dejavu-core && break
+            sleep 20
+          done
+          command -v ffmpeg
       - name: install deps
         run: |
           pip install -q -r requirements.txt

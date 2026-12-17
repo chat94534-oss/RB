@@ -55,40 +55,8 @@ const Caption: React.FC<{ words: Word[]; keys: string[] }> = ({ words, keys }) =
 };
 
 
-// End card: like + subscribe, with a cursor that clicks both. Starts 0.6 s after the last word.
-export const OUTRO_DELAY = 0.6;
-export const outroStart = (words: Word[]) => Math.round((words[words.length - 1].e + OUTRO_DELAY) * FPS);
-const Outro: React.FC<{ f: number; at: number }> = ({ f, at }) => {
-  const t = f - at; if (t < 0) return null;
-  const pop = (d: number) => (d < 0 ? 0 : d < 3 ? [0.6, 1.1, 1.04][d] : 1);
-  const liked = t >= 16, subbed = t >= 33;
-  // cursor path: from bottom right to LIKE (click at 16), then to SUBSCRIBE (click at 33)
-  const lerp2 = (a: number[], b: number[], k: number) => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k];
-  const ease = (k: number) => (k <= 0 ? 0 : k >= 1 ? 1 : k * k * (3 - 2 * k));
-  const P0 = [900, 1500], P1 = [330, 1010], P2 = [700, 1010];
-  const cur = t < 16 ? lerp2(P0, P1, ease((t - 4) / 10)) : lerp2(P1, P2, ease((t - 19) / 11));
-  const press = (t >= 14 && t < 18) || (t >= 31 && t < 35) ? 0.85 : 1;
-  const btn = (txt: string, bg: string, fg: string, x: number, w: number, on: boolean, d: number) => (
-    <div style={{ position: "absolute", left: x, top: 950, width: w, height: 120, borderRadius: 60, background: bg, border: "8px solid #000",
-      boxShadow: "0 10px 0 #000", display: "flex", alignItems: "center", justifyContent: "center", transform: `scale(${pop(t - d) * (on && t < (txt === "LIKED" ? 20 : 37) ? 1.08 : 1)})` }}>
-      <span style={{ fontFamily: FONT, fontSize: 62, color: fg, letterSpacing: 1 }}>{txt}</span>
-    </div>);
-  return (
-    <AbsoluteFill>
-      <AbsoluteFill style={{ background: "rgba(0,0,0,0.5)", opacity: Math.min(1, t / 6) }} />
-      <div style={{ position: "absolute", top: 760, width: "100%", textAlign: "center", transform: `scale(${pop(t)})` }}>
-        <span style={{ fontFamily: FONT, fontSize: 96, color: "#ffd21f", WebkitTextStroke: "12px #000", paintOrder: "stroke fill", textShadow: "6px 8px 0 #000" }}>MORE TOMORROW!</span>
-      </div>
-      {btn(liked ? "LIKED" : "LIKE", liked ? "#3d8fd6" : "#ffffff", liked ? "#ffffff" : "#1b1b1f", 150, 330, liked, 2)}
-      {btn(subbed ? "SUBSCRIBED" : "SUBSCRIBE", subbed ? "#8a8f99" : "#e0304a", "#ffffff", 510, 440, subbed, 4)}
-      {t >= 4 && (
-        <svg width="90" height="120" viewBox="0 0 24 32" style={{ position: "absolute", left: cur[0], top: cur[1], transform: `scale(${press})`, transformOrigin: "0 0" }}>
-          <path d="M2 2 L2 26 L8 20 L12 30 L16 28 L12 18 L20 18 Z" fill="#ffffff" stroke="#000" strokeWidth="2" strokeLinejoin="round" />
-        </svg>)}
-    </AbsoluteFill>
-  );
-};
-
+// No end card: the composition ends TAIL seconds after the last word (make_video.py), so the Short
+// loops straight back into the opening line.
 export const Town: React.FC<Props> = (props) => {
   const [ready, setReady] = useState(false);
   const [handle] = useState(() => delayRender("font"));
@@ -116,8 +84,7 @@ export const Town: React.FC<Props> = (props) => {
       {alert > 0 && <AbsoluteFill style={{ background: "radial-gradient(ellipse at center, rgba(255,0,0,0) 45%, rgba(255,0,0,1) 100%)", opacity: alert }} />}
       {flash > 0 && <AbsoluteFill style={{ background: "#ffffff", opacity: flash }} />}
       {ready && stickers.map((k, i) => <StickerView key={i} k={k} f={f} />)}
-      {ready && f < outroStart(props.words) && <Caption words={props.words} keys={(props.plan.keys ?? []).map((k) => k.toLowerCase())} />}
-      {ready && <Outro f={f} at={outroStart(props.words)} />}
+      {ready && <Caption words={props.words} keys={(props.plan.keys ?? []).map((k) => k.toLowerCase())} />}
       {props.audio && <Audio src={staticFile(props.audio)} />}
     </AbsoluteFill>
   );

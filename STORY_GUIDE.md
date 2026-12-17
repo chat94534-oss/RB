@@ -17,13 +17,17 @@ The town's name is never written in this repo: write `{TOWN}` and it is filled i
 | `size` | "How big is [thing] next to [the cast]?" | 4-6 comparisons on the `stage` set (scale up), the last one huge, a question |
 
 Script rules (from the Dec 15 analysis of top "In this town" Shorts):
-- 30-40 s: about 120-150 words over 12-18 lines. Hard cap 45 s.
+- 32-38 s: about 130-155 words over 14-20 lines (the voice runs ~245 wpm with pauses). Hard cap 45 s.
+  `make_video.py` logs a note when a render lands outside 32-38 s.
 - The first words state the rule or the question. No intro.
 - Prefer rules with a number, an age or a time ("at 13", "every Tuesday", "3 times").
 - Each line gets its own shot, and long lines get two or three (a cut every 1-1.5 s).
-- The last line ends on a twist or a question with a clear choice. Never end on a plain description.
+- There is no end card: the video stops about half a second after the last word and loops straight back
+  to the first line. So the last line should loop: it ends on a twist or a choice question that leads back
+  into the opener (e.g. last line "...so would YOU move to {TOWN}?" before "In {TOWN}, ..." starts again,
+  or the twist sets the rule off again). Never end on a plain description, and never say "like and subscribe".
 - Avoid saturated rules: huss/partying, dancing on your name, "pick one power at 13", name-said-3-times.
-- Title: "In {TOWN}, [Rule] [one emoji] #shorts" in title case. Never use "Roblox".
+- Title: "In {TOWN}, [Rule] [one emoji]" in title case. No "#shorts" (it is stripped at upload anyway). Never use "Roblox".
 - Use the recurring cast so the channel reads as a show.
 
 ## Plan fields
