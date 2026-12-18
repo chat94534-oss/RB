@@ -11,8 +11,8 @@ type V = [number, number, number];
 const v3 = (a: V) => new THREE.Vector3(a[0], a[1], a[2]);
 const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
 
-type CharState = { scale: number; neck: number; stack: number; stackColor: string; tint: string | null; prop: string; lift: number };
-const DEF_STATE: CharState = { scale: 1, neck: 0, stack: 0, stackColor: "#a07c5b", tint: null, prop: "", lift: 0 };
+type CharState = { scale: number; neck: number; stack: number; stackColor: string; tint: string | null; prop: string; lift: number; aura: string };
+const DEF_STATE: CharState = { scale: 1, neck: 0, stack: 0, stackColor: "#a07c5b", tint: null, prop: "", lift: 0, aura: "" };
 
 export type ResolvedShot = Shot & { a: number; b: number; set: string; idx: number;
   state: Record<string, CharState>; prev: Record<string, CharState>; crowdState: CrowdAct; };
@@ -44,6 +44,7 @@ export const resolveShots = (plan: Plan, words: Word[], total: number): Resolved
       if (act.tint !== undefined) cur.tint = act.tint;
       if (act.prop !== undefined) cur.prop = act.prop;
       if (act.lift !== undefined) cur.lift = act.lift;
+      if (act.aura !== undefined) cur.aura = act.aura;
       st[id] = cur;
     }
     if (s.crowd) crowd = { ...crowd, ...s.crowd };
@@ -82,6 +83,7 @@ export class Director {
     }
   }
   private cur = 0;
+  focus = 10; aperture = 0.3;
   lastState(id: string) { return this.shots[this.cur]?.state[id]; }
   shotAt(f: number) { let i = 0; while (i + 1 < this.shots.length && this.shots[i + 1].a <= f) i++; return i; }
 
@@ -116,10 +118,11 @@ export class Director {
       case "medium": if (!A) { p = O.clone().add(v3(set.wide.p)); l = O.clone().add(v3(set.wide.l)); break; }
         { const d = frontDir(A); p = toward(A.p, d, 6 + A.h * 0.55).add(new THREE.Vector3(0.6, A.h * 0.72, 0)); l = A.p.clone().add(new THREE.Vector3(0, A.h * 0.62, 0)); } break;
       case "close": if (!A) { p = O.clone().add(v3(set.wide.p)); l = O.clone().add(v3(set.wide.l)); break; }
-        { const d = frontDir(A); p = toward(A.head, d, 5.6 * A.sc).add(new THREE.Vector3(0.3 * A.sc, 0.2 * A.sc, 0)); l = A.head.clone().add(new THREE.Vector3(0, -0.55 * A.sc, 0)); fov = 46; creep = 0.0028; } break;
+        { const d = frontDir(A); p = toward(A.head, d, 6.6 * A.sc).add(new THREE.Vector3(0.3 * A.sc, 0.1 * A.sc, 0)); l = A.head.clone().add(new THREE.Vector3(0, -0.9 * A.sc, 0)); fov = 46; creep = 0.0028; } break;
       case "two": { const a = A?.p ?? O, b = B?.p ?? O.clone().add(new THREE.Vector3(4, 0, 0));
         const m = a.clone().add(b).multiplyScalar(0.5); const hh = Math.max(A?.h ?? 5, B?.h ?? 5); const dist = a.distanceTo(b);
-        p = m.clone().add(new THREE.Vector3(0, hh * 0.7, Math.max(9, (dist / 2 + 2.2) / 0.26, hh * 1.5))); l = m.clone().add(new THREE.Vector3(0, hh * 0.55, 0)); } break;
+        // tight dialogue framing: both faces near the frame edges, waist up, eye-level lens
+        fov = 42; p = m.clone().add(new THREE.Vector3(0, hh * 0.8, Math.max(8, (dist / 2 + 1.5) / 0.216, hh * 1.25))); l = m.clone().add(new THREE.Vector3(0, hh * 0.68, 0)); } break;
       case "ots": if (!A || !B) { p = O.clone().add(v3(set.wide.p)); l = O.clone().add(v3(set.wide.l)); break; }
         { const d = A.p.clone().sub(B.p).setY(0).normalize(); const side = new THREE.Vector3(d.z, 0, -d.x);
           p = B.head.clone().add(d.clone().multiplyScalar(-2.6)).add(side.multiplyScalar(1.3)).add(new THREE.Vector3(0, 0.7, 0)); l = A.head.clone(); fov = 46; } break;
@@ -153,7 +156,15 @@ export class Director {
     if (s.fx?.includes("shake")) { const d = f - s.a; if (d >= 0 && d < 9) kick = (d % 2 ? -1 : 1) * (1 - d / 9) * 0.3; }
     for (const fl of this.flashes) { const d = f - fl; if (d >= 0 && d < 7) kick += (d % 2 ? -1 : 1) * (1 - d / 7) * 0.2; }
     l.x += kick; l.y += kick * 0.6;
-    return { p, l, fov, roll: kick * 0.05 };
+    // depth of field: focus on the subject's face, blur scaled by how tight the shot is
+    const tgt = A ? A.head : l;
+    const focus = p.distanceTo(tgt);
+    const ap: Record<string, number> = { close: 0.85, medium: 0.6, two: 0.5, ots: 0.75, low: 0.5, pov: 0.6, push: 0.55, pull: 0.55, crane: 0.45, top: 0.3, wide: 0.22, drone: 0.1 };
+    const aperture = ap[type] ?? 0.3;
+    // gentle handheld drift so holds never look frozen
+    const hx = Math.sin(f * 0.043 + s.idx) * 0.05 + Math.sin(f * 0.11) * 0.02, hy = Math.cos(f * 0.037 + s.idx * 2) * 0.04;
+    l.x += hx; l.y += hy;
+    return { p, l, fov, roll: kick * 0.05 + Math.sin(f * 0.029) * 0.004, focus, aperture };
   }
 
   update(f: number, cam: THREE.PerspectiveCamera) {
@@ -166,10 +177,10 @@ export class Director {
     // sets: show only the active one (cheap), lights follow it
     for (const x of Object.values(w.sets)) x.root.visible = x === set;
     w.sun.position.set(set.ox + 28, 60, 42); w.sun.target.position.set(set.ox, 0, -4); w.sun.target.updateMatrixWorld();
-    w.setNight(!!s.fx?.includes("night"));
+    w.light(set, !!s.fx?.includes("night"));
     set.floor.material = s.fx?.includes("lava") ? w.lavaMat : set.floorMat;
     if (s.fx?.includes("lava")) w.lavaMat.emissiveIntensity = 0.5 + 0.25 * Math.sin(f * 0.3);
-    if (s.board && set.board) w.setBoard(s.board);
+    if (s.board && set.board) w.setBoard(set, s.board);
     // cast
     const ids = present(s);
     const onIds = new Set(ids);
@@ -192,6 +203,7 @@ export class Director {
       const since = act.grow && stN.stack > stP.stack ? Math.floor((t % 6)) : 99;
       c.setStack(nStack, stN.stackColor, since, fr);
       c.setTint(stN.tint); c.setProp(stN.prop);
+      c.setAura(stN.aura, fr);
       // facing
       const face = act.face ?? (id === s.on && s.with ? s.with : id === s.with && s.on ? s.on : "cam");
       if (face === "cam") c.root.rotation.y = 0.15 * (x > 0 ? -1 : 1);
@@ -199,6 +211,8 @@ export class Director {
       else if (w.cast[face] && onIds.has(face)) {
         const [ox, oz] = spotXZ(set, s.acts?.[face]?.at, face === s.on ? "c" : face === s.with ? (s.on ? "r" : "c") : "l");
         c.root.rotation.y = Math.atan2(ox - x, oz - z);
+        // dialogue shots: turn 3/4 so both faces still read on camera
+        if ((s.cam ?? "") === "two") c.root.rotation.y *= 0.55;
       } else c.root.rotation.y = 0;
       const pose: Pose = act.pose ?? "idle";
       if (!frozen) c.pose(pose, t, f, id.length);
@@ -244,11 +258,20 @@ export class Director {
       c.root.position.set(set.ox + x, 0, z);
       const cp = c.root.position;
       if (castPos.some((q) => q.distanceTo(cp) < 3.2) || Math.hypot(ca.p.x - cp.x, ca.p.z - cp.z) < 4.5) { c.root.visible = false; return; }
+      // never let an extra stand between the lens and the people the shot is about
+      if (ids.length) {
+        const fwd = new THREE.Vector3(ca.l.x - ca.p.x, 0, ca.l.z - ca.p.z).normalize();
+        const rel = new THREE.Vector3(cp.x - ca.p.x, 0, cp.z - ca.p.z);
+        const along = rel.dot(fwd), side = Math.abs(rel.x * fwd.z - rel.z * fwd.x);
+        const subjD = Math.min(...castPos.map((q) => new THREE.Vector3(q.x - ca.p.x, 0, q.z - ca.p.z).dot(fwd)));
+        if (along > 0 && along < subjD - 1.5 && side < along * 0.42 + 2.2) { c.root.visible = false; return; }
+      }
       if (!frozen && mood !== "frozen") c.pose(pose, f - s.a, f, seed);
       c.setFace(e, false, !frozen && mood !== "frozen" && ((f + Math.floor(seed * 37)) % 67) < 3);
     });
     void r;
     // camera
+    this.focus = ca.focus; this.aperture = ca.aperture;
     cam.position.copy(ca.p); cam.fov = ca.fov; cam.up.set(0, 1, 0); cam.lookAt(ca.l); cam.rotateZ(ca.roll); cam.updateProjectionMatrix();
     w.sky.position.copy(cam.position);
     w.root.updateMatrixWorld(true);

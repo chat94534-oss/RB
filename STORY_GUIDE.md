@@ -63,8 +63,12 @@ Series give viewers a reason to subscribe: the same cast, one story told over 2-
   - `park`: c l r bench slide pond far_l far_r back
   - `shop`: c counter aisle l r door
   - `stage` (plain orange studio, for size comparisons): c l r back far_l far_r
+  - `prom` (party hall: balloons, string lights, a banner; warm sunset light): c l r stage back door far_l far_r front.
+    `board` sets the banner text.
+  - `academy` (hero academy: neon quest board, rank crests, dark blue with cyan/purple neon): c l r board back door
+    far_l far_r front. `board` sets the neon board: `"TITLE|line 2|line 3|line 4"`.
   - `at` can also be `[x, z]` in set coordinates (characters are about 5.4 units tall).
-- Cast ids: `me` (the narrator, yellow shirt), `pip` (best friend, blue cap), `mom`, `dad`, `sis`, `grandma`,
+- Cast ids: `me` (the narrator, yellow shirt, messy hair), `pip` (best friend, blue cap), `mom`, `dad`, `sis`, `grandma`,
   `mayor` (top hat), `teacher`, `baker`, `bully`, `cop`, `king`.
   A character appears in a shot only if it is `on`, `with` or listed in `acts`.
 - `cam`: wide, drone, medium, close, two (on + with), ots (over with's shoulder onto on), low (hero/tall),
@@ -72,14 +76,19 @@ Series give viewers a reason to subscribe: the same cast, one story told over 2-
 - `acts` per character: `at`, `expr`, `pose`, `talk`, `face` ("cam", "away" or a cast id).
   These persist into later shots until changed: `scale` (1 = normal, 0.25 tiny, 3 giant), `neck` (extra neck
   length), `stack` (number of blocks on the head) + `stackColor`, `tint` (whole-body colour, null to clear),
-  `prop`. Add `"grow": true` to animate a change over the shot.
+  `prop`, `aura` (power flames around the body: red purple blue gold green white pink; `""` clears it).
+  Add `"grow": true` to animate a change over the shot.
 - `expr`: neutral smile smug grin suspicious proud shocked awe nervous bored wink worried angry sad cry sleepy love dizzy
-- `pose`: idle wave arms_up cheer point shrug facepalm think run walk sit fall dance hug hold crossed scared shiver jump bow sneak float spin
+- `pose`: idle wave arms_up cheer point shrug facepalm think run walk sit fall dance hug hold crossed scared shiver jump bow sneak float spin power (charging stance) fist (punch forward)
 - `prop` (held): phone book cake candy ball umbrella money trophy flower gift icecream pizza cup sword wand balloon broom
-  megaphone clipboard burger donut key clock heart backpack lamp shovel fish, or `sign:TEXT`
+  megaphone clipboard burger donut key clock heart backpack lamp shovel fish, or `sign:TEXT`.
+  Set props (`props`): the same names plus `rubble` (a cracked floor), tub, tree, whale, crate.
 - `crowd.mood`: walk idle watch cheer shocked laugh scared run frozen dance sleep hidden. Crowd extras can also get
   `stack` / `scale` / `neck` as [min, max] ranges, `tint`, `prop` and `expr` (for "everyone in town has...").
 - `stickers`: short pop-up text (8 characters or fewer reads best), timed to word `w`.
-- `fx`: shake flash zoom lava night rain snow confetti redalert slowpush freeze hearts
+- `fx`: shake flash zoom lava night rain snow confetti redalert slowpush freeze hearts, embers (rising sparks, for
+  power scenes), sparkle (twinkles). Soft dust motes float in every other shot.
+- Look (Dec 2026): rounded blocks, soft warm lighting, depth of field on the shot's subject, anime-style faces with
+  blush, white sentence-case captions. `two` is a tight dialogue framing with both characters turned 3/4 to camera.
 
 Check a plan locally without TTS: `python make_video.py --no-upload --plan p.json --words w.json`.
