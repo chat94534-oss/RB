@@ -27,7 +27,7 @@ export const geo = (w: number, h: number, d: number, seg = 1) => {
   const k = `${w}|${h}|${d}|${seg}`;
   if (!boxGeo.has(k)) {
     const r = Math.min(0.14, Math.min(w, h, d) * 0.12);
-    boxGeo.set(k, r < 0.015 ? new THREE.BoxGeometry(w, h, d) : new RoundedBoxGeometry(w, h, d, seg, r));
+    boxGeo.set(k, r < 0.015 || Math.max(w, h, d) > 6 ? new THREE.BoxGeometry(w, h, d) : new RoundedBoxGeometry(w, h, d, seg, r));
   }
   return boxGeo.get(k)!;
 };

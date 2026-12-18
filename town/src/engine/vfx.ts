@@ -10,16 +10,16 @@ uniform float time; uniform vec3 col; uniform vec3 core; uniform float seed; uni
 float h(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7)) + seed) * 43758.5453); }
 float n(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f);
   return mix(mix(h(i), h(i + vec2(1, 0)), f.x), mix(h(i + vec2(0, 1)), h(i + vec2(1, 1)), f.x), f.y); }
-float fbm(vec2 p){ float a = 0.5, s = 0.0; for (int i = 0; i < 4; i++){ s += a * n(p); p *= 2.03; a *= 0.5; } return s; }
+float fbm(vec2 p){ float a = 0.5, s = 0.0; for (int i = 0; i < 3; i++){ s += a * n(p); p *= 2.03; a *= 0.5; } return s; }
 void main(){
   vec2 p = vec2(vUv.x * 8.0, vUv.y * 3.0 - time * 2.4);
-  float fl = fbm(p + vec2(fbm(p * 0.7 + time * 0.3) * 1.6, 0.0));
+  float fl = fbm(p + vec2(sin(p.y * 1.7 + time * 3.0) * 0.6, 0.0)) * 1.15;
   float tongue = fl - vUv.y * 0.95 + 0.25;              // flames thin out towards the top
-  float a = smoothstep(0.08, 0.45, tongue);
+  float a = smoothstep(0.12, 0.42, tongue);
   float rim = pow(1.0 - abs(dot(vN, vV)), 1.4);          // brighter at the silhouette, see-through in front
   a *= mix(0.35, 1.0, rim) * smoothstep(0.0, 0.08, vUv.y) * strength;
   vec3 c = mix(col, core, smoothstep(0.35, 0.8, tongue));
-  gl_FragColor = vec4(c * a * 0.95, a);
+  gl_FragColor = vec4(c * a * 1.25, a);
 }`;
 
 const ringTex = (() => {
@@ -44,7 +44,7 @@ export const makeAura = (color: string): Aura => {
   const shells: THREE.ShaderMaterial[] = [];
   [[2.3, 8.5, 0.0, 1.0], [1.75, 7.0, 3.7, 0.8]].forEach(([r, h, seed, st]) => {
     const m = new THREE.ShaderMaterial({
-      vertexShader: flameVert, fragmentShader: flameFrag, transparent: true, depthWrite: false, side: THREE.DoubleSide,
+      vertexShader: flameVert, fragmentShader: flameFrag, transparent: true, depthWrite: false, side: seed === 0 ? THREE.DoubleSide : THREE.FrontSide,
       blending: THREE.AdditiveBlending,
       uniforms: { time: { value: 0 }, col: { value: new THREE.Color(c1) }, core: { value: new THREE.Color(c2) }, seed: { value: seed }, strength: { value: st } },
     });
