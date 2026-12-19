@@ -29,6 +29,11 @@ Script rules (from the Dec 15 analysis of top "In this town" Shorts):
 - Avoid saturated rules: huss/partying, dancing on your name, "pick one power at 13", name-said-3-times.
 - Title: "In {TOWN}, [Rule] [one emoji]" in title case. No "#shorts" (it is stripped at upload anyway). Never use "Roblox".
 - Use the recurring cast so the channel reads as a show.
+- Superpower / power-rank rules do well (user's call, Dec 2026): use the `academy` set with its neon `board`, `aura`
+  colours on the cast, `power`/`fist` poses and `embers`/`sparkle` fx. Give each video one big aura reveal
+  (flash + zoom on the change) and make the narrator the underdog. Example: `aura-rank` in topics.json.
+- Mix sets: prom/party rules go in `prom` (use `confetti`), school rules in `school`, town-wide rules outdoors.
+- Dialogue reads best as `two` shots (tight, both faces 3/4 to camera); close-ups land the reactions.
 
 ## Series (multi-part stories)
 Series give viewers a reason to subscribe: the same cast, one story told over 2-4 videos.

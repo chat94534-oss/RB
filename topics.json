@@ -7663,5 +7663,574 @@
   ],
   "series": "golden-key",
   "part": 3
+ },
+ {
+  "id": "aura-rank",
+  "format": "rule",
+  "title": "In {TOWN}, Your Aura Shows How Strong You Are 🔥",
+  "description": "In {TOWN}, red auras are the strongest. Mine was see-through... until the rank trial.",
+  "tags": [
+   "superpower",
+   "aura",
+   "power rank",
+   "funny story",
+   "animation",
+   "town rules"
+  ],
+  "keys": [
+   "red",
+   "purple",
+   "gold",
+   "aura",
+   "hundred"
+  ],
+  "lines": [
+   "In {TOWN}, your aura shows how strong you are.",
+   "Red is the strongest. Purple is second.",
+   "The bully has the biggest red aura in school.",
+   "Pip's is purple, and he never stops bragging about it.",
+   "Mine? Mine is basically see-through.",
+   "Today was the rank trial at the academy.",
+   "The bully went first and cracked the floor in half.",
+   "Pip went second and lit up the whole board.",
+   "Then it was my turn, and nothing happened.",
+   "Everyone laughed. Even the teacher.",
+   "But then the bully's flames hit Pip by accident.",
+   "And something in me snapped.",
+   "My aura didn't turn red or purple.",
+   "It turned gold. A color nobody has seen in a hundred years.",
+   "Now the bully calls me sir.",
+   "What color would your aura be?"
+  ],
+  "shots": [
+   {
+    "line": 0,
+    "set": "academy",
+    "cam": "low",
+    "on": "bully",
+    "fx": [
+     "embers"
+    ],
+    "board": "AURA RANKS|RED = S RANK|PURPLE = A RANK|CLEAR = ???",
+    "crowd": {
+     "mood": "hidden"
+    },
+    "acts": {
+     "bully": {
+      "at": "c",
+      "aura": "red",
+      "pose": "power",
+      "expr": "angry"
+     }
+    }
+   },
+   {
+    "line": 0,
+    "w": 5,
+    "cam": "wide",
+    "crowd": {
+     "mood": "watch"
+    },
+    "acts": {
+     "bully": {
+      "at": "back",
+      "pose": "power",
+      "expr": "smug"
+     },
+     "pip": {
+      "at": "far_l",
+      "aura": "purple",
+      "pose": "crossed",
+      "expr": "smug"
+     },
+     "me": {
+      "at": "far_r",
+      "aura": "white",
+      "expr": "nervous"
+     }
+    }
+   },
+   {
+    "line": 1,
+    "cam": "close",
+    "on": "bully",
+    "fx": [
+     "embers",
+     "zoom"
+    ],
+    "crowd": {
+     "mood": "hidden"
+    },
+    "acts": {
+     "bully": {
+      "at": "c",
+      "pose": "fist",
+      "expr": "angry"
+     }
+    },
+    "stickers": [
+     {
+      "text": "S RANK",
+      "color": "#ff4a3a",
+      "w": 1
+     }
+    ]
+   },
+   {
+    "line": 1,
+    "w": 4,
+    "cam": "medium",
+    "on": "pip",
+    "acts": {
+     "pip": {
+      "at": "c",
+      "pose": "power",
+      "expr": "proud"
+     }
+    },
+    "stickers": [
+     {
+      "text": "A RANK",
+      "color": "#c070ff",
+      "w": 5
+     }
+    ]
+   },
+   {
+    "line": 2,
+    "set": "school",
+    "cam": "two",
+    "on": "bully",
+    "with": "me",
+    "fx": [
+     "embers"
+    ],
+    "crowd": {
+     "mood": "scared"
+    },
+    "acts": {
+     "bully": {
+      "at": [
+       -2.4,
+       -7
+      ],
+      "pose": "crossed",
+      "expr": "smug"
+     },
+     "me": {
+      "at": [
+       2.4,
+       -7
+      ],
+      "expr": "worried"
+     }
+    }
+   },
+   {
+    "line": 3,
+    "cam": "close",
+    "on": "pip",
+    "acts": {
+     "pip": {
+      "at": "desk2",
+      "pose": "point",
+      "expr": "smug",
+      "talk": true
+     }
+    }
+   },
+   {
+    "line": 3,
+    "w": 6,
+    "cam": "two",
+    "on": "pip",
+    "with": "me",
+    "acts": {
+     "pip": {
+      "at": [
+       -2.4,
+       -7
+      ],
+      "pose": "shrug",
+      "expr": "wink",
+      "talk": true
+     },
+     "me": {
+      "at": [
+       2.4,
+       -7
+      ],
+      "pose": "facepalm",
+      "expr": "bored"
+     }
+    }
+   },
+   {
+    "line": 4,
+    "cam": "close",
+    "on": "me",
+    "fx": [
+     "slowpush"
+    ],
+    "crowd": {
+     "mood": "hidden"
+    },
+    "acts": {
+     "me": {
+      "at": "c",
+      "pose": "shrug",
+      "expr": "sad"
+     }
+    },
+    "stickers": [
+     {
+      "text": "???",
+      "color": "#ffffff",
+      "w": 2
+     }
+    ]
+   },
+   {
+    "line": 5,
+    "set": "academy",
+    "cam": "wide",
+    "board": "RANK TRIAL|STEP INTO THE RING|SHOW YOUR AURA",
+    "crowd": {
+     "mood": "watch"
+    },
+    "acts": {
+     "teacher": {
+      "at": "board",
+      "prop": "clipboard",
+      "pose": "hold",
+      "expr": "proud"
+     }
+    }
+   },
+   {
+    "line": 6,
+    "cam": "low",
+    "on": "bully",
+    "fx": [
+     "shake",
+     "flash",
+     "embers"
+    ],
+    "crowd": {
+     "mood": "shocked"
+    },
+    "acts": {
+     "bully": {
+      "at": "c",
+      "pose": "fist",
+      "expr": "angry"
+     }
+    },
+    "props": [
+     {
+      "name": "rubble",
+      "at": [
+       -2.5,
+       1.5
+      ],
+      "scale": 0.8
+     }
+    ],
+    "stickers": [
+     {
+      "text": "CRACK",
+      "color": "#ff5a4a",
+      "w": 5
+     }
+    ]
+   },
+   {
+    "line": 7,
+    "cam": "medium",
+    "on": "pip",
+    "fx": [
+     "sparkle"
+    ],
+    "board": "NEW RECORD|PIP: A RANK|98 POWER",
+    "crowd": {
+     "mood": "cheer"
+    },
+    "acts": {
+     "bully": {
+      "at": "far_l",
+      "pose": "crossed",
+      "expr": "suspicious"
+     },
+     "pip": {
+      "at": "c",
+      "pose": "arms_up",
+      "expr": "grin"
+     }
+    }
+   },
+   {
+    "line": 8,
+    "cam": "push",
+    "on": "me",
+    "crowd": {
+     "mood": "frozen"
+    },
+    "acts": {
+     "pip": {
+      "at": "far_l"
+     },
+     "me": {
+      "at": "c",
+      "pose": "power",
+      "expr": "nervous"
+     }
+    },
+    "board": "TRIAL 3|POWER: 0"
+   },
+   {
+    "line": 8,
+    "w": 6,
+    "cam": "close",
+    "on": "me",
+    "fx": [
+     "freeze"
+    ],
+    "acts": {
+     "me": {
+      "at": "c",
+      "pose": "power",
+      "expr": "bored"
+     }
+    },
+    "stickers": [
+     {
+      "text": "0",
+      "color": "#ffffff",
+      "w": 7
+     }
+    ]
+   },
+   {
+    "line": 9,
+    "cam": "wide",
+    "crowd": {
+     "mood": "laugh"
+    },
+    "acts": {
+     "me": {
+      "at": "c",
+      "pose": "idle",
+      "expr": "sad"
+     },
+     "teacher": {
+      "at": "board",
+      "pose": "facepalm",
+      "expr": "grin"
+     }
+    }
+   },
+   {
+    "line": 9,
+    "w": 2,
+    "cam": "close",
+    "on": "teacher",
+    "crowd": {
+     "mood": "hidden"
+    },
+    "acts": {
+     "teacher": {
+      "at": "board",
+      "pose": "cheer",
+      "expr": "grin"
+     }
+    },
+    "stickers": [
+     {
+      "text": "HAHA",
+      "color": "#ffd21f",
+      "w": 3
+     }
+    ]
+   },
+   {
+    "line": 10,
+    "cam": "two",
+    "on": "bully",
+    "with": "pip",
+    "fx": [
+     "shake",
+     "embers",
+     "flash"
+    ],
+    "crowd": {
+     "mood": "scared"
+    },
+    "acts": {
+     "bully": {
+      "at": "l",
+      "pose": "fist",
+      "expr": "shocked"
+     },
+     "pip": {
+      "at": "r",
+      "pose": "fall",
+      "expr": "dizzy"
+     }
+    }
+   },
+   {
+    "line": 11,
+    "cam": "close",
+    "on": "me",
+    "fx": [
+     "slowpush"
+    ],
+    "crowd": {
+     "mood": "hidden"
+    },
+    "acts": {
+     "me": {
+      "at": "c",
+      "pose": "power",
+      "expr": "angry"
+     }
+    }
+   },
+   {
+    "line": 12,
+    "cam": "low",
+    "on": "me",
+    "fx": [
+     "shake",
+     "sparkle"
+    ],
+    "crowd": {
+     "mood": "shocked"
+    },
+    "acts": {
+     "me": {
+      "at": "c",
+      "aura": "",
+      "pose": "power",
+      "expr": "angry"
+     }
+    }
+   },
+   {
+    "line": 13,
+    "cam": "crane",
+    "on": "me",
+    "fx": [
+     "flash",
+     "sparkle",
+     "zoom"
+    ],
+    "board": "NEW RANK|GOLD|???",
+    "crowd": {
+     "mood": "shocked"
+    },
+    "acts": {
+     "me": {
+      "at": "c",
+      "aura": "gold",
+      "pose": "arms_up",
+      "expr": "shocked"
+     }
+    },
+    "stickers": [
+     {
+      "text": "GOLD",
+      "color": "#ffd21f",
+      "w": 2
+     }
+    ]
+   },
+   {
+    "line": 13,
+    "w": 5,
+    "cam": "wide",
+    "fx": [
+     "sparkle"
+    ],
+    "crowd": {
+     "mood": "shocked"
+    },
+    "acts": {
+     "me": {
+      "at": "c",
+      "pose": "power",
+      "expr": "proud"
+     },
+     "bully": {
+      "at": "far_l",
+      "aura": "",
+      "pose": "scared",
+      "expr": "shocked"
+     },
+     "pip": {
+      "at": "far_r",
+      "pose": "cheer",
+      "expr": "awe"
+     }
+    }
+   },
+   {
+    "line": 14,
+    "set": "school",
+    "cam": "two",
+    "on": "bully",
+    "with": "me",
+    "crowd": {
+     "mood": "watch"
+    },
+    "acts": {
+     "bully": {
+      "at": [
+       -2.4,
+       -7
+      ],
+      "pose": "bow",
+      "expr": "nervous",
+      "talk": true
+     },
+     "me": {
+      "at": [
+       2.4,
+       -7
+      ],
+      "aura": "gold",
+      "pose": "crossed",
+      "expr": "smug"
+     }
+    },
+    "stickers": [
+     {
+      "text": "SIR",
+      "color": "#ffd21f",
+      "w": 4
+     }
+    ]
+   },
+   {
+    "line": 15,
+    "set": "academy",
+    "cam": "close",
+    "on": "me",
+    "fx": [
+     "sparkle"
+    ],
+    "crowd": {
+     "mood": "hidden"
+    },
+    "acts": {
+     "me": {
+      "at": "c",
+      "pose": "power",
+      "expr": "wink",
+      "talk": true
+     }
+    }
+   }
+  ]
  }
 ]
