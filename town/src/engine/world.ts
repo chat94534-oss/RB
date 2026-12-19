@@ -29,7 +29,38 @@ const tileTex = (a: string, b: string, n = 8, rep = 30, round = 12) => {
   t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(rep, rep);
   return t;
 };
-const texMat = (t: THREE.Texture) => new THREE.MeshToonMaterial({ map: t, gradientMap: (toon("#fff") as THREE.MeshToonMaterial).gradientMap });
+const texMat = (t: THREE.Texture) => new THREE.MeshStandardMaterial({ map: t, roughness: 0.65 });
+/** wooden plank floor (classroom, prom hall) */
+const plankTex = (a: string, b: string, rep = 6) => {
+  const t = canvasTex(512, 512, (g) => {
+    g.fillStyle = b; g.fillRect(0, 0, 512, 512);
+    const r = rng(3);
+    for (let row = 0; row < 8; row++) {
+      let x = -r() * 200;
+      while (x < 512) {
+        const w = 140 + r() * 160, c = new THREE.Color(a); c.offsetHSL(0, 0, (r() - 0.5) * 0.08);
+        g.fillStyle = "#" + c.getHexString(); g.fillRect(x + 2, row * 64 + 2, w - 4, 60);
+        g.fillStyle = "rgba(0,0,0,0.05)"; for (let k = 0; k < 3; k++) g.fillRect(x + 10, row * 64 + 14 + k * 14, w - 30, 2);
+        x += w;
+      }
+    }
+  });
+  t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(rep, rep);
+  return t;
+};
+const glowTextTex = (lines: string[], col: string, w = 1024, h = 640) => canvasTex(w, h, (g) => {
+  g.fillStyle = "#0d2a6a"; g.fillRect(0, 0, w, h);
+  const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, "rgba(80,160,255,0.35)"); gr.addColorStop(1, "rgba(20,40,120,0.1)");
+  g.fillStyle = gr; g.fillRect(0, 0, w, h);
+  g.strokeStyle = col; g.lineWidth = 16; g.shadowColor = col; g.shadowBlur = 30; g.strokeRect(14, 14, w - 28, h - 28);
+  g.textAlign = "center"; g.textBaseline = "middle";
+  lines.slice(0, 4).forEach((l, i) => {
+    const size = i === 0 ? 110 : 72; g.font = `900 ${size}px "Lilita One", "DejaVu Sans", sans-serif`;
+    g.fillStyle = i === 0 ? "#ffffff" : "#e8f4ff"; g.shadowColor = col; g.shadowBlur = 24;
+    let txt = l.toUpperCase(); while (g.measureText(txt).width > w - 90 && txt.length > 4) txt = txt.slice(0, -1);
+    g.fillText(txt, w / 2, i === 0 ? 120 : 250 + (i - 1) * 120);
+  });
+});
 
 type B = { x: number; z: number; w: number; h: number; d: number; wall: string; roof: string; face: number };
 const building = (root: THREE.Object3D, b: B, signText?: [string, string, string]) => {
@@ -140,50 +171,72 @@ export const boardTex = (text: string) => {
   return t;
 };
 
+const ceilingTiles = (g: THREE.Object3D, h: number, col = "#e9edf2") => {
+  // grid of drop-ceiling tiles plus a few vents/light panels just under the ceiling
+  for (let x = -14; x <= 14; x += 3.5) { const b = box(g, 0.12, 0.12, 40, "#c9ced6", x, h - 0.06, 6, false); b.castShadow = false; }
+  for (let z = -13; z <= 27; z += 3.5) { const b = box(g, 30, 0.12, 0.12, "#c9ced6", 0, h - 0.06, z, false); b.castShadow = false; }
+  for (const [x, z] of [[-7, -6], [7, -6], [-7, 6], [7, 6]]) { const b = box(g, 3, 0.2, 1.8, "#9aa2ad", x, h - 0.15, z, false); b.castShadow = false; }
+  void col;
+};
+const bannerTex = (text: string) => canvasTex(1024, 224, (g) => {
+  g.fillStyle = "#1a1420"; g.fillRect(0, 0, 1024, 224);
+  g.strokeStyle = "#d9a64a"; g.lineWidth = 10; g.strokeRect(10, 10, 1004, 204);
+  g.fillStyle = "#f2d48a"; g.textAlign = "center"; g.textBaseline = "middle";
+  g.font = '900 120px "Lilita One", "DejaVu Sans", sans-serif';
+  let t = text.toUpperCase(); while (g.measureText(t).width > 960 && t.length > 4) t = t.slice(0, -1);
+  g.fillText(t, 512, 118);
+});
+
 export type SetDef = {
   name: string; root: THREE.Group; ox: number; interior: boolean;
   spots: Record<string, [number, number]>;
   wide: { p: [number, number, number]; l: [number, number, number] };
   floor: THREE.Mesh; floorMat: THREE.Material;
-  board?: THREE.Mesh; crowdRing: [number, number][];
+  board?: THREE.Mesh; boardKind?: "chalk" | "neon" | "banner"; crowdRing: [number, number][];
+  // per-set lighting / grade (Dec 2026 cinematic look)
+  light?: { sun: string; sunI: number; sky: string; ground: string; hemiI: number; rim: string; rimI: number };
+  fog?: string; grade?: [number, number, number];
 };
+const DAY_LIGHT = { sun: "#ffe4bf", sunI: 3.1, sky: "#d6e6ff", ground: "#a8907a", hemiI: 1.35, rim: "#ffd6a8", rimI: 1.4 };
 
 export const CAST_LOOKS: Record<string, Look> = {
-  me: { skin: "#e8b48f", shirt: "#f2c230", pants: "#2f3a56", hair: "#3b2a20", hairStyle: "spiky", shoes: "#e9eef2" },
-  pip: { skin: "#f0c7a2", shirt: "#3fae5a", pants: "#4a3f35", hair: "#d9752b", hairStyle: "short", headwear: "cap", headColor: "#3d8fd6" },
-  mom: { skin: "#d9a07c", shirt: "#e0506a", pants: "#3d4352", hair: "#4a2a1a", hairStyle: "long" },
-  dad: { skin: "#d9a07c", shirt: "#5a7fb0", pants: "#4a3f35", hair: "#2a1a10", hairStyle: "short", beard: "#2a1a10" },
-  grandma: { skin: "#f1c6a6", shirt: "#9a86a8", pants: "#6b5f78", hair: "#d8d8d8", hairStyle: "bun", glasses: true },
-  mayor: { skin: "#d9a07c", shirt: "#6a3d8f", pants: "#2b2433", hair: "#9a9a9a", sash: "#e2b33c", headwear: "tophat", headColor: "#e2b33c" },
-  teacher: { skin: "#8d5a3b", shirt: "#e9eef2", pants: "#2f3a56", hair: "#151515", hairStyle: "bald", tie: "#c0392b", glasses: true },
-  baker: { skin: "#e9c09a", shirt: "#f4f1ea", pants: "#6b6f78", hair: "#6b5442", apron: "#ffffff", headwear: "chef" },
-  sis: { skin: "#e8b48f", shirt: "#7a5cff", pants: "#2f3a56", hair: "#3b2a20", hairStyle: "pony", headwear: "bow", headColor: "#ff5fa2" },
-  bully: { skin: "#f1c6a6", shirt: "#c0392b", pants: "#1b1b1f", hair: "#c9a35a", hairStyle: "short", headwear: "beanie", headColor: "#1b1b1f" },
-  cop: { skin: "#b57a52", shirt: "#2c4a7a", pants: "#1b2440", hair: "#151515", headwear: "cap", headColor: "#1b2440" },
-  king: { skin: "#f1c6a6", shirt: "#8a1f2c", pants: "#2b2433", hair: "#e8e8e8", hairStyle: "short", beard: "#e8e8e8", headwear: "crown" },
+  me: { skin: "#f0c09a", shirt: "#f2c230", pants: "#2f3a56", hair: "#3b2a20", hairStyle: "messy", shoes: "#e9eef2", socks: "#ffffff", belt: "#2a2a30", iris: "#8a5a22" },
+  pip: { skin: "#f6d2b0", shirt: "#3fae5a", pants: "#4a3f35", hair: "#d9752b", hairStyle: "swoop", headwear: "cap", headColor: "#3d8fd6", collar: "#ffffff", iris: "#2f7a4a", shoes: "#c0392b" },
+  mom: { skin: "#e2aa86", shirt: "#ffffff", jacket: "#e0506a", pants: "#3d4352", hair: "#4a2a1a", hairStyle: "long", iris: "#6a3a22" },
+  dad: { skin: "#d9a07c", shirt: "#5a7fb0", pants: "#4a3f35", hair: "#2a1a10", hairStyle: "short", beard: "#2a1a10", belt: "#3a2a1a", collar: "#4a6f9c", blush: false },
+  grandma: { skin: "#f6d0b4", shirt: "#f4ecf4", jacket: "#9a86a8", pants: "#6b5f78", hair: "#e0e0e0", hairStyle: "bun", glasses: true, iris: "#4a6a8a" },
+  mayor: { skin: "#d9a07c", shirt: "#ffffff", jacket: "#5a2f7f", pants: "#2b2433", hair: "#9a9a9a", sash: "#e2b33c", headwear: "tophat", headColor: "#e2b33c", tie: "#e2b33c", blush: false },
+  teacher: { skin: "#9a6342", shirt: "#e9eef2", jacket: "#7a5a3c", pants: "#2f3a56", hair: "#151515", hairStyle: "bald", tie: "#c0392b", glasses: true, blush: false },
+  baker: { skin: "#f0c8a2", shirt: "#f4f1ea", pants: "#6b6f78", hair: "#6b5442", apron: "#ffffff", headwear: "chef" },
+  sis: { skin: "#f6d2b0", shirt: "#ffffff", jacket: "#2a2340", lapel: "#7a5cff", pants: "#2a2340", skirt: "#2a2340", socks: "#ffffff", hair: "#1e1e5a", hairStyle: "long", headwear: "bow", headColor: "#ff5fa2", iris: "#e0a020" },
+  bully: { skin: "#f1c6a6", shirt: "#c0392b", jacket: "#1b1b1f", pants: "#1b1b1f", hair: "#c9a35a", hairStyle: "spiky", belt: "#3a3a3a", iris: "#4a7a2a", blush: false },
+  cop: { skin: "#b57a52", shirt: "#2c4a7a", pants: "#1b2440", hair: "#151515", headwear: "cap", headColor: "#1b2440", belt: "#111111", collar: "#2c4a7a", blush: false },
+  king: { skin: "#f1c6a6", shirt: "#f2c230", jacket: "#8a1f2c", lapel: "#f4ecdc", pants: "#2b2433", hair: "#e8e8e8", hairStyle: "short", beard: "#e8e8e8", headwear: "crown", blush: false },
 };
 
 export class World {
   root = new THREE.Group();
-  sun: THREE.DirectionalLight; hemi: THREE.HemisphereLight;
+  sun: THREE.DirectionalLight; hemi: THREE.HemisphereLight; rim: THREE.DirectionalLight;
   sky: THREE.Mesh;
   sets: Record<string, SetDef> = {};
   cast: Record<string, Char> = {};
   crowd: Char[] = [];
-  lavaMat = new THREE.MeshToonMaterial({ color: "#ff5a1f", emissive: new THREE.Color("#ff3a00"), emissiveIntensity: 0.6 });
+  lavaMat = new THREE.MeshStandardMaterial({ color: "#ff5a1f", emissive: new THREE.Color("#ff3a00"), emissiveIntensity: 1.2, roughness: 0.5 });
   setProps: THREE.Group[] = [];
   constructor() {
     const R = this.root;
     this.sky = new THREE.Mesh(new THREE.SphereGeometry(900, 32, 16), skyMat); this.sky.renderOrder = -10; R.add(this.sky);
     this.hemi = new THREE.HemisphereLight("#dfeeff", "#b49f80", 1.15); R.add(this.hemi);
+    this.rim = new THREE.DirectionalLight("#ffd6a8", 1.4); R.add(this.rim); R.add(this.rim.target);
     this.sun = new THREE.DirectionalLight("#fff3dc", 2.4);
-    this.sun.castShadow = true; this.sun.shadow.mapSize.set(2048, 2048);
+    this.sun.castShadow = true; this.sun.shadow.mapSize.set(2048, 2048); this.sun.shadow.radius = 4;
     const sc = this.sun.shadow.camera; sc.left = -45; sc.right = 45; sc.top = 50; sc.bottom = -40; sc.near = 1; sc.far = 220;
     this.sun.shadow.bias = -0.0008; this.sun.shadow.normalBias = 0.04;
     R.add(this.sun); R.add(this.sun.target);
     const builders: [string, (g: THREE.Group) => any][] = [
       ["square", (g) => this.square(g)], ["street", (g) => this.street(g)], ["school", (g) => this.school(g)],
       ["home", (g) => this.home(g)], ["park", (g) => this.park(g)], ["shop", (g) => this.shop(g)], ["stage", (g) => this.stage(g)],
+      ["prom", (g) => this.prom(g)], ["academy", (g) => this.academy(g)],
     ];
     builders.forEach(([name, fn], i) => {
       const g = new THREE.Group(); const ox = i * 420; g.position.x = ox; R.add(g);
@@ -250,19 +303,87 @@ export class World {
       wide: { p: [0, 8, 17], l: [0, 4, -4] } as SetDef["wide"], crowdRing: [[-10, -2], [-15, -3], [10, -2], [16, -2.5], [-20, -2], [20, -2], [-6, -4], [7, -4], [-24, -3], [24, -3], [-2, -4.5], [3, -4.5], [-12, 8], [12, 8]] };
   }
   school(g: THREE.Group) {
-    const floorMat = texMat(tileTex("#d8c39a", "#b9a47c", 6, 8, 0)); const floor = room(g, 30, 26, 11, "#e9dcc0", floorMat, "#8a6a4a");
+    // bright classroom: pale blue walls, plank floor, tiled ceiling with vents, blue-legged desks, a star-chart wall
+    const floorMat = texMat(plankTex("#c8935a", "#8a5a33", 5)); const floor = room(g, 30, 26, 11, "#a9c8e8", floorMat, "#ffffff");
+    box(g, 29.4, 2.2, 0.3, "#7fb0d8", 0, 1.1, -12.7, false); // wainscot
+    ceilingTiles(g, 15);
     const bm = new THREE.MeshBasicMaterial({ map: boardTex("RULE #1: NO RUNNING") });
-    const board = new THREE.Mesh(new THREE.PlaneGeometry(13, 6.5), bm); board.position.set(0, 6.2, -12.6); g.add(board);
-    box(g, 13.6, 7.1, 0.3, "#a8743f", 0, 6.2, -12.85, false);
+    const board = new THREE.Mesh(new THREE.PlaneGeometry(12, 6), bm); board.position.set(-2, 6.6, -12.6); g.add(board);
+    box(g, 12.6, 6.6, 0.3, "#d9dde2", -2, 6.6, -12.85, false); box(g, 12.6, 0.3, 0.8, "#c0c6cc", -2, 3.4, -12.5, false);
+    // star students wall
+    sign(g, "STAR STUDENTS", "#2f6fd6", "#ffd21f", 7.4, 1.2, 9.6, 9.3, -12.6, 0, 70);
+    const cards = ["#ff5a5a", "#ffd21f", "#ff8fc0", "#7cf08a", "#7ac8ff", "#ffb24a"];
+    for (let r = 0; r < 2; r++) for (let c = 0; c < 3; c++) box(g, 2, 1.7, 0.12, cards[(r * 3 + c) % 6], 7.4 + c * 2.25, 7.6 - r * 2, -12.55, false);
+    sign(g, "ABC", "#e0304a", "#ffffff", 4.2, 1.4, -14.6, 9.5, 2, Math.PI / 2, 110);
     for (let r = 0; r < 2; r++) for (let c = 0; c < 3; c++) {
-      const x = (c - 1) * 6.5, z = 0 + r * 6;
-      box(g, 3.2, 0.3, 2.2, "#c9945a", x, 2.0, z - 1.2, 0.04); box(g, 0.3, 2.0, 0.3, "#6b4a2b", x - 1.3, 1.0, z - 1.2, false); box(g, 0.3, 2.0, 0.3, "#6b4a2b", x + 1.3, 1.0, z - 1.2, false);
+      const x = (c - 1) * 6.5, z = r * 6 - 1.2;
+      box(g, 3.4, 0.3, 2.3, "#e8c690", x, 2.1, z);
+      box(g, 3.2, 0.5, 2.1, "#2f5fc0", x, 1.75, z);
+      for (const dx of [-1.4, 1.4]) for (const dz of [-0.9, 0.9]) box(g, 0.16, 1.7, 0.16, "#2f5fc0", x + dx, 0.85, z + dz, false);
     }
-    box(g, 6, 2.6, 2.5, "#8a5a33", -8, 1.3, -8, 0.05); // teacher desk
-    box(g, 1.6, 2.5, 0.3, "#9fd3f0", 14.6, 6, -4, false); box(g, 0.3, 4, 5, "#9fd3f0", 14.6, 6, -2, false);
+    box(g, 6, 2.6, 2.5, "#8a5a33", -8, 1.3, -8); box(g, 6.2, 0.25, 2.7, "#b07a48", -8, 2.7, -8);
+    // windows with a brick reveal on the right wall
+    for (const z of [-6, 2]) { box(g, 0.3, 5, 5.4, "#ffffff", 14.6, 6.5, z, false); box(g, 0.3, 4.4, 4.8, toon("#cfe8ff", 0.5), 14.5, 6.5, z, false); box(g, 0.32, 0.2, 4.8, "#ffffff", 14.45, 6.5, z, false); }
     [[-14.6, 5, "#f2c230"], [-14.6, -3, "#3d8fd6"]].forEach(([x, z, c]) => box(g, 0.3, 2.4, 3.2, c as string, x as number, 6, z as number, false));
-    return { interior: true, floor, floorMat, board, spots: { c: [0, -4], board: [0, -9.5], teacher: [-8, -5.5], desk1: [-6.5, 0], desk2: [0, 0], desk3: [6.5, 0], desk4: [-6.5, 6], desk5: [0, 6], desk6: [6.5, 6], l: [-2.4, -4], r: [2.4, -4], door: [11, -4] } as Record<string, [number, number]>,
-      wide: { p: [0, 9.5, 14], l: [0, 4, -8] } as SetDef["wide"], crowdRing: [[-6.5, 1], [0, 1], [6.5, 1], [-6.5, 7], [0, 7], [6.5, 7], [-11, 3], [11, 3], [-11, 8], [11, 8], [-3.2, 4], [3.2, 4], [-9.5, -1], [9.5, -1]] };
+    return { interior: true, floor, floorMat, board, boardKind: "chalk" as const, spots: { c: [0, -4], board: [-2, -9.5], teacher: [-8, -5.5], desk1: [-6.5, 0], desk2: [0, 0], desk3: [6.5, 0], desk4: [-6.5, 6], desk5: [0, 6], desk6: [6.5, 6], l: [-2.4, -4], r: [2.4, -4], door: [11, -4] } as Record<string, [number, number]>,
+      wide: { p: [0, 9.5, 14], l: [0, 4, -8] } as SetDef["wide"], crowdRing: [[-6.5, 1], [0, 1], [6.5, 1], [-6.5, 7], [0, 7], [6.5, 7], [-11, 3], [11, 3], [-11, 8], [11, 8], [-3.2, 4], [3.2, 4], [-9.5, -1], [9.5, -1]],
+      light: { sun: "#fff1dc", sunI: 2.6, sky: "#e8f0ff", ground: "#b89a78", hemiI: 1.7, rim: "#ffffff", rimI: 0.8 }, fog: "#cfe0f2", grade: [1.02, 1.0, 0.98] as [number, number, number] };
+  }
+  prom(g: THREE.Group) {
+    // party hall: warm sunset light, balloon clusters, string lights, a banner, confetti-friendly
+    const floorMat = texMat(plankTex("#b0643a", "#6e3a22", 5)); const floor = room(g, 30, 26, 11, "#6a3226", floorMat, "#3a1a12");
+    ceilingTiles(g, 15, "#3a1e18");
+    // back wall: purple panelled doors with gold frames
+    for (let i = 0; i < 3; i++) { const x = (i - 1) * 6.4; box(g, 5.4, 9, 0.3, "#d9a64a", x, 5, -12.6, false); box(g, 4.8, 8.4, 0.35, "#5a2350", x, 5, -12.55, false); box(g, 4.8, 0.2, 0.4, "#d9a64a", x, 6.2, -12.5, false); box(g, 0.2, 8.4, 0.4, "#d9a64a", x, 5, -12.5, false); }
+    const bm = new THREE.MeshBasicMaterial({ map: bannerTex("PROM NIGHT") });
+    const board = new THREE.Mesh(new THREE.PlaneGeometry(11, 2.4), bm); board.position.set(0, 8.4, -11.6); g.add(board);
+    // stage riser
+    box(g, 24, 0.6, 5, "#7a3a22", 0, 0.3, -10);
+    // balloon clusters
+    const cols = ["#c8323c", "#e05a5a", "#f08a7a", "#b0283a", "#f2b0a0"];
+    const balloons = (cx: number, cz: number, n: number, seed: number) => {
+      const r = rng(seed);
+      for (let i = 0; i < n; i++) {
+        const b = new THREE.Mesh(new THREE.SphereGeometry(1.1 + r() * 0.7, 18, 14), new THREE.MeshStandardMaterial({ color: cols[i % 5], roughness: 0.32 }));
+        b.position.set(cx + (r() - 0.5) * 4, 1.2 + r() * 10, cz + (r() - 0.5) * 2.5); b.scale.y = 1.12; b.castShadow = true; g.add(b);
+      }
+    };
+    balloons(-8.5, -11, 16, 5); balloons(8.5, -11, 16, 9); balloons(-13, -2, 10, 13); balloons(13, 0, 10, 17);
+    // string lights: two sagging strands of glowing bulbs
+    const bulb = toon("#ffd98a", 0.9), wire = toon("#1b1b1f");
+    for (const [y0, z] of [[11.6, -9], [10.8, -3], [12, 4]] as [number, number][]) {
+      for (let i = 0; i <= 26; i++) {
+        const u = i / 26, x = -14 + u * 28, y = y0 - Math.sin(u * Math.PI) * 1.6;
+        const m = new THREE.Mesh(new THREE.SphereGeometry(0.11, 8, 6), bulb); m.position.set(x, y - 0.18, z); g.add(m);
+        if (i < 26) { const w = box(g, 1.08, 0.04, 0.04, wire, x + 0.54, y - Math.cos(u * Math.PI) * 0.1, z, false); w.castShadow = false; }
+      }
+    }
+    return { interior: true, floor, floorMat, board, boardKind: "banner" as const,
+      spots: { c: [0, -3], l: [-2.6, -3], r: [2.6, -3], stage: [0, -9.5], back: [0, -7], door: [11, 0], far_l: [-8, -2], far_r: [8, -2], front: [0, 3] } as Record<string, [number, number]>,
+      wide: { p: [0, 7.5, 13], l: [0, 4.5, -8] } as SetDef["wide"], crowdRing: [[-7, -5], [7, -5], [-10, -1], [10, -1], [-5, 1], [5, 1], [-9, 4], [9, 4], [-3, 5], [3, 5], [-12, -6], [12, -6], [-6, 7], [6, 7]],
+      light: { sun: "#ffb070", sunI: 2.4, sky: "#ffcf9a", ground: "#6a2a1a", hemiI: 1.25, rim: "#ff9a5a", rimI: 2.2 }, fog: "#e89a6a", grade: [1.1, 0.98, 0.86] as [number, number, number] };
+  }
+  academy(g: THREE.Group) {
+    // hero academy hall: slate-blue walls, a glowing neon quest board, cyan floor strips, rank crests
+    const floorMat = texMat(tileTex("#3a4660", "#252d40", 6, 8, 4)); const floor = room(g, 30, 26, 11, "#4a5a78", floorMat, "#38c8ff");
+    ceilingTiles(g, 15, "#2a3350");
+    const bm = new THREE.MeshBasicMaterial({ map: glowTextTex(["FINAL QUEST", "WIN THE RANK TRIALS", "REWARD: S-RANK POWER"], "#38c8ff") });
+    const board = new THREE.Mesh(new THREE.PlaneGeometry(13, 8.1), bm); board.position.set(0, 7.4, -12.55); g.add(board);
+    const neon = toon("#38c8ff", 2.6), neonP = toon("#c040ff", 2.6), neonY = toon("#ffd21f", 2.4);
+    for (const [w, h, x, y] of [[13.6, 0.18, 0, 11.5], [13.6, 0.18, 0, 3.3], [0.18, 8.4, -6.8, 7.4], [0.18, 8.4, 6.8, 7.4]] as number[][]) box(g, w, h, 0.2, neon, x, y, -12.45, false);
+    for (const x of [-12, -10, 10, 12]) box(g, 0.25, 12, 0.25, neonP, x, 7, -12.4, false);
+    for (const x of [-8, 8]) box(g, 0.3, 0.05, 30, neon, x, 0.03, 1, false);
+    // rank crests on the side walls
+    for (const [x, z, t] of [[-14.6, -4, "S"], [-14.6, 4, "A"], [14.6, -4, "B"], [14.6, 4, "C"]] as [number, number, string][]) {
+      sign(g, t, "#1a2035", "#ffd21f", 2.6, 2.6, x, 7, z, x < 0 ? Math.PI / 2 : -Math.PI / 2, 150);
+      box(g, 0.2, 3, 3, neonY, x + (x < 0 ? -0.15 : 0.15), 7, z, false);
+    }
+    // training pillars
+    for (const [x, z] of [[-10, -7], [10, -7]]) { box(g, 2, 4, 2, "#5a6a8a", x, 2, z); box(g, 2.1, 0.2, 2.1, neon, x, 4.05, z, false); }
+    return { interior: true, floor, floorMat, board, boardKind: "neon" as const,
+      spots: { c: [0, -3], l: [-2.6, -3], r: [2.6, -3], board: [0, -8.5], back: [0, -7], door: [11, 0], far_l: [-7, -2], far_r: [7, -2], front: [0, 3] } as Record<string, [number, number]>,
+      wide: { p: [0, 8, 13], l: [0, 5, -8] } as SetDef["wide"], crowdRing: [[-7, -5], [7, -5], [-10, -1], [10, -1], [-5, 1], [5, 1], [-9, 4], [9, 4], [-3, 5], [3, 5], [-12, -6], [12, -6], [-6, 7], [6, 7]],
+      light: { sun: "#9fc0ff", sunI: 1.6, sky: "#6a8adf", ground: "#2a2440", hemiI: 1.1, rim: "#c040ff", rimI: 2.6 }, fog: "#3a4a78", grade: [0.98, 1.0, 1.08] as [number, number, number] };
   }
   home(g: THREE.Group) {
     const floorMat = texMat(tileTex("#c79a6a", "#a97e52", 4, 6, 0)); const floor = room(g, 30, 26, 11, "#f2e3c9", floorMat, "#ffffff");
@@ -321,14 +442,28 @@ export class World {
     return { interior: false, floor, floorMat, spots: { c: [0, 0], l: [-2.4, 0], r: [2.4, 0], back: [0, -5], far_l: [-12, -2], far_r: [12, -2] } as Record<string, [number, number]>,
       wide: { p: [0, 7, 24], l: [0, 4, -2] } as SetDef["wide"], crowdRing: this.ring(0, 0, 11, 14, 200, 340) };
   }
-  setBoard(text: string) { const b = this.sets.school.board!; (b.material as THREE.MeshBasicMaterial).map = boardTex(text); }
+  setBoard(set: SetDef, text: string) {
+    const b = set.board; if (!b) return;
+    const m = b.material as THREE.MeshBasicMaterial;
+    const k = set.name + "|" + text; if (m.userData.k === k) return; m.userData.k = k;
+    m.map = set.boardKind === "neon" ? glowTextTex(text.split("|"), "#38c8ff") : set.boardKind === "banner" ? bannerTex(text) : boardTex(text);
+    m.needsUpdate = true;
+  }
   /** a prop standing in a set (spawned per plan) */
   placeProp(setName: string, name: string, x: number, z: number, scale = 1) {
     const s = this.sets[setName]; const p = makeProp(name); p.scale.setScalar(scale * 2.2); p.position.set(x, 0, z); s.root.add(p); this.setProps.push(p); return p;
   }
-  setNight(on: boolean) {
-    skyMat.uniforms.top.value.set(on ? NIGHT_TOP : SKY_TOP); skyMat.uniforms.hor.value.set(on ? NIGHT_HOR : SKY_HOR);
-    this.hemi.intensity = on ? 0.55 : 1.15; this.sun.intensity = on ? 0.6 : 2.4; this.sun.color.set(on ? "#9fb4ff" : "#fff3dc");
+  /** lights for the active set (night overrides) */
+  light(set: SetDef, night: boolean) {
+    const L = set.light ?? DAY_LIGHT;
+    const sky = night ? NIGHT_TOP : set.light ? set.light.sky : SKY_TOP, hor = night ? NIGHT_HOR : set.fog ?? SKY_HOR;
+    skyMat.uniforms.top.value.set(sky); skyMat.uniforms.hor.value.set(hor);
+    this.hemi.color.set(night ? "#7f94d8" : L.sky); this.hemi.groundColor.set(night ? "#2a2440" : L.ground);
+    this.hemi.intensity = night ? 0.7 : L.hemiI;
+    this.sun.intensity = night ? 0.9 : L.sunI; this.sun.color.set(night ? "#9fb4ff" : L.sun);
+    this.rim.intensity = night ? 1.6 : L.rimI; this.rim.color.set(night ? "#6f8cff" : L.rim);
+    this.rim.position.set(set.ox - 20, 30, -50); this.rim.target.position.set(set.ox, 2, 0); this.rim.target.updateMatrixWorld();
   }
+  setNight(on: boolean) { void on; }
 }
 export { INK };

@@ -1,0 +1,59 @@
+name: test-render
+# Builds one test video without uploading. Runs on pushes to work branches so renderer changes can be
+# checked before they reach main. Nothing is posted.
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["town/**", "make_video.py", "audio.py", "stories/**", ".github/workflows/test-render.yml"]
+  workflow_dispatch:
+    inputs:
+      plan:
+        description: "story file to render"
+        default: "stories/aura-rank.json"
+
+concurrency:
+  group: test-render-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: town/package-lock.json
+      - name: install ffmpeg + fonts
+        run: |
+          for i in 1 2 3; do
+            sudo apt-get update -qq || echo "apt-get update had errors (attempt $i); continuing"
+            sudo apt-get install -y -qq ffmpeg fonts-dejavu-core && break
+            sleep 20
+          done
+          command -v ffmpeg
+      - name: install deps
+        run: |
+          pip install -q -r requirements.txt
+          cd town && npm ci --no-audit --no-fund
+      - name: build one video (no upload)
+        env:
+          TOWN_NAME: ${{ secrets.TOWN_NAME }}
+          X264_PRESET: veryfast
+          PYTHONIOENCODING: utf-8
+          REDACT_LOGS: "1"
+        run: python make_video.py --no-upload --plan "${{ github.event.inputs.plan || 'stories/aura-rank.json' }}"
+      - name: attach to a draft release (visible to repo collaborators only)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="test-render-${{ github.run_id }}"
+          gh release create "$TAG" out/*.mp4 --draft --title "$TAG" --notes "Test render, not published." --target "${{ github.sha }}"

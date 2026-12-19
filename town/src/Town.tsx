@@ -2,7 +2,8 @@ import React, { useEffect, useMemo, useState } from "react";
 import * as THREE from "three";
 import { AbsoluteFill, Audio, continueRender, delayRender, staticFile, useCurrentFrame } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
-import { useThree } from "@react-three/fiber";
+import { useThree, useFrame } from "@react-three/fiber";
+import { Post } from "./engine/post";
 import { World, SKY_HOR } from "./engine/world";
 import { Director, resolveShots, wordFrame } from "./engine/director";
 import { FPS, Props, Word } from "./engine/plan";
@@ -20,15 +21,23 @@ const loadFont = () => {
 const Scene: React.FC<{ props: Props }> = ({ props }) => {
   const f = useCurrentFrame();
   const { camera, scene, gl } = useThree();
-  const dir = useMemo(() => {
-    gl.toneMapping = THREE.NeutralToneMapping;
+  const [dir, post] = useMemo(() => {
+    gl.toneMapping = THREE.NoToneMapping; // the post pass tone-maps (ACES) and grades
     gl.shadowMap.type = THREE.PCFSoftShadowMap;
     scene.fog = new THREE.Fog(SKY_HOR, 80, 330);
-    return new Director(new World(), props.plan, props.words, props.total);
+    const sz = gl.getDrawingBufferSize(new THREE.Vector2());
+    return [new Director(new World(), props.plan, props.words, props.total), new Post(sz.x, sz.y)] as const;
   }, [gl, scene, props]);
-  const night = dir.shots[dir.shotAt(f)].fx?.includes("night");
-  (scene.fog as THREE.Fog).color.set(night ? "#2a3460" : SKY_HOR);
+  const sh = dir.shots[dir.shotAt(f)];
+  const night = sh.fx?.includes("night");
+  const fog = dir.w.sets[sh.set]?.fog;
+  (scene.fog as THREE.Fog).color.set(night ? "#2a3460" : fog ?? SKY_HOR);
   dir.update(f, camera as THREE.PerspectiveCamera);
+  // take over rendering (priority 1): scene -> depth-aware post pass -> screen
+  useFrame(({ gl: r, scene: sc, camera: cm }) => {
+    post.render(r, sc, cm as THREE.PerspectiveCamera, { focus: dir.focus, aperture: dir.aperture, maxBlur: 16,
+      tint: night ? [0.92, 0.97, 1.08] : dir.w.sets[sh.set]?.grade ?? [1.05, 1.0, 0.94], vig: night ? 0.45 : 0.32 });
+  }, 1);
   return <primitive object={dir.w.root} dispose={null} />;
 };
 
@@ -47,9 +56,9 @@ const Caption: React.FC<{ words: Word[]; keys: string[] }> = ({ words, keys }) =
   const age = f - Math.round(w.s * FPS);
   const pop = [0.8, 0.95, 1.08, 1.04, 1][Math.min(4, Math.max(0, age))];
   return (
-    <div style={{ position: "absolute", top: "60%", width: "100%", textAlign: "center", transform: `scale(${pop})` }}>
-      <span style={{ fontFamily: FONT, fontSize: 120, color: key ? "#ffd21f" : "#ffffff", letterSpacing: 2,
-        WebkitTextStroke: "14px #000", paintOrder: "stroke fill", textShadow: "6px 8px 0 #000", textTransform: "uppercase" }}>{txt}</span>
+    <div style={{ position: "absolute", top: "61%", width: "100%", textAlign: "center", transform: `scale(${pop * (key ? 1.12 : 1)})` }}>
+      <span style={{ fontFamily: FONT, fontSize: 112, color: "#ffffff", letterSpacing: 1,
+        WebkitTextStroke: "16px #111018", paintOrder: "stroke fill", textShadow: "0 8px 18px rgba(0,0,0,0.55), 0 3px 0 #111018" }}>{txt}</span>
     </div>
   );
 };
@@ -81,6 +90,7 @@ export const Town: React.FC<Props> = (props) => {
         </ThreeCanvas>
       )}
       {(confetti || rain || snow || hearts) && <Particles f={f} kind={confetti ? "confetti" : rain ? "rain" : snow ? "snow" : "hearts"} />}
+      {!rain && !snow && <Motes f={f} kind={s.fx?.includes("embers") ? "embers" : s.fx?.includes("sparkle") ? "sparkle" : "dust"} />}
       {alert > 0 && <AbsoluteFill style={{ background: "radial-gradient(ellipse at center, rgba(255,0,0,0) 45%, rgba(255,0,0,1) 100%)", opacity: alert }} />}
       {flash > 0 && <AbsoluteFill style={{ background: "#ffffff", opacity: flash }} />}
       {ready && stickers.map((k, i) => <StickerView key={i} k={k} f={f} />)}
@@ -102,7 +112,7 @@ const Particles: React.FC<{ f: number; kind: string }> = ({ f, kind }) => {
     if (kind === "rain") items.push(<div key={i} style={{ ...style, width: 4, height: 60, background: "rgba(180,210,255,0.7)" }} />);
     else if (kind === "snow") items.push(<div key={i} style={{ ...style, width: 16, height: 16, borderRadius: 8, background: "#fff" }} />);
     else if (kind === "hearts") items.push(<div key={i} style={{ ...style, fontSize: 60, color: "#e0304a" }}>♥</div>);
-    else items.push(<div key={i} style={{ ...style, width: 22, height: 14, background: cols[i % 6], transform: `rotate(${f * 9 + i * 40}deg)` }} />);
+    else { const sz = 14 + (i % 4) * 5; items.push(<div key={i} style={{ ...style, left: (style.left as number) + Math.sin(f * 0.07 + i) * 30, width: sz * 1.5, height: sz, borderRadius: 3, background: cols[i % 6], opacity: 0.92, filter: i % 3 === 0 ? "blur(3px)" : undefined, transform: `rotate(${f * 7 + i * 40}deg) scaleY(${Math.cos(f * 0.21 + i)})` }} />); }
   }
   return <AbsoluteFill style={{ pointerEvents: "none" }}>{items}</AbsoluteFill>;
 };
@@ -119,4 +129,22 @@ const StickerView: React.FC<{ k: { text: string; color?: string; at: number; dur
         WebkitTextStroke: "18px #000", paintOrder: "stroke fill", textShadow: "10px 12px 0 #000" }}>{k.text}</span>
     </div>
   );
+};
+
+/** soft floating motes in front of the lens: dust in daylight, embers for power scenes, sparkles for magic */
+const Motes: React.FC<{ f: number; kind: "dust" | "embers" | "sparkle" }> = ({ f, kind }) => {
+  const n = kind === "dust" ? 18 : 34, items = [];
+  for (let i = 0; i < n; i++) {
+    const r1 = Math.abs((Math.sin(i * 91.7) * 4375.85) % 1), r2 = Math.abs((Math.sin(i * 17.3) * 9631.1) % 1), r3 = Math.abs((Math.sin(i * 5.1) * 311.7) % 1);
+    const up = kind === "embers" ? 3.5 + r3 * 3 : kind === "sparkle" ? 1.2 : 0.35;
+    const x = r1 * 1080 + Math.sin(f * 0.02 + i) * 40, y = ((r2 * 2100 - f * up) % 2100 + 2100) % 2100 - 90;
+    const size = kind === "dust" ? 6 + r3 * 16 : kind === "embers" ? 5 + r3 * 9 : 6 + r3 * 10;
+    const col = kind === "embers" ? (i % 3 ? "255,120,40" : "255,60,40") : kind === "sparkle" ? "255,240,180" : "255,236,200";
+    const tw = kind === "sparkle" ? 0.5 + 0.5 * Math.sin(f * 0.3 + i * 2) : 1;
+    const op = (kind === "dust" ? 0.28 : 0.85) * tw;
+    items.push(<div key={i} style={{ position: "absolute", left: x, top: y, width: size, height: size, borderRadius: size,
+      background: `radial-gradient(circle, rgba(${col},${op}) 0%, rgba(${col},${op * 0.5}) 40%, rgba(${col},0) 72%)`,
+      filter: kind === "dust" && r3 > 0.6 ? "blur(4px)" : undefined }} />);
+  }
+  return <AbsoluteFill style={{ pointerEvents: "none" }}>{items}</AbsoluteFill>;
 };
