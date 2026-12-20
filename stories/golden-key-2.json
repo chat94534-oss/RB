@@ -2,7 +2,7 @@
  "id": "golden-key-2",
  "format": "rule",
  "title": "In {TOWN}, The King Can Banish You (Part 2) 🔑",
- "description": "Part 2 of 3. King Pip banished me from {TOWN}. Then the old king told me the key's secret.",
+ "description": "Part 2 of 3. King Pip banished me from {TOWN}. Then the key picked a new king, and her first law shocked everyone.",
  "tags": [
   "town rules",
   "story series",
@@ -35,7 +35,8 @@
   "right toward me,",
   "and straight past me,",
   "into Grandma's hand.",
-  "Grandma smiled and said, finally."
+  "Grandma smiled and said, finally. Fifty years I've waited.",
+  "Then she read out her first law, and the whole town gasped."
  ],
  "shots": [
   {
@@ -402,11 +403,58 @@
      "text": "FINALLY",
      "color": "#ffd21f",
      "w": 3
+    }
+   ]
+  },
+  {
+   "line": 18,
+   "cam": "low",
+   "on": "grandma",
+   "fx": [
+    "redalert",
+    "zoom"
+   ],
+   "crowd": {
+    "mood": "shocked",
+    "expr": "shocked"
+   },
+   "acts": {
+    "grandma": {
+     "expr": "smug",
+     "pose": "point",
+     "talk": true,
+     "prop": "sign:LAW #1"
+    }
+   }
+  },
+  {
+   "line": 18,
+   "w": 8,
+   "cam": "wide",
+   "fx": [
+    "shake"
+   ],
+   "crowd": {
+    "mood": "frozen",
+    "expr": "shocked"
+   },
+   "acts": {
+    "me": {
+     "at": "front",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "GASP",
+     "color": "#ffffff",
+     "w": 10
     },
     {
      "text": "PART 3",
      "color": "#ffd21f",
-     "w": 4
+     "w": 11
     }
    ]
   }

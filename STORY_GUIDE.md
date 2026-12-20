@@ -45,9 +45,21 @@ Series give viewers a reason to subscribe: the same cast, one story told over 2-
   Adding the next part of a running series to the end of the bank is safe.
 - Part 1 states the rule like any other video. Later parts open with a one-line recap that still states the
   rule ("In {TOWN}, my best friend found the golden key, became king, and banished me.").
-- Every part except the last ends on a cliffhanger line, with a `"PART N+1"` sticker on the final shot.
-  The last part ends on a twist plus a choice question, like a normal video.
-- Live series (finished): `midnight-sign` (3 parts), `golden-key` (3 parts).
+- CLIFFHANGERS (user's rule, Dec 20): every part except the last MUST end on a cliffhanger. This overrides the
+  loop rule above for those parts. The final line leaves the story mid-crisis with the outcome unknown:
+  a threat about to land ("Then she read out her first law, and the whole town gasped."), a reveal cut off
+  before it is explained ("It didn't say my name anymore."), or a danger with no way out yet ("And nobody who
+  gets banished from {TOWN} has ever come back."). Ask yourself: does the viewer need the next part to find out
+  what happens? If not, rewrite the ending.
+  - Never end a non-final part on a resolution, a happy beat, a plain fact, a joke punchline or a
+    "would you...?" question. Those belong to the last part.
+  - Hold the reveal: the last line names that something is coming, not what it is. Part N+1 opens with a
+    one-line recap and then pays it off within its first three lines.
+  - The final shot is a reaction (`close`/`medium` on a shocked or worried face, `redalert`/`zoom`/`shake`)
+    with a `"PART N+1"` sticker timed to one of the last two words (`medium` or wider so it stays in frame).
+  - Description: "Part N of M." plus a teaser of the cliffhanger, never its answer.
+- The last part ends on a twist plus a choice question, like a normal video.
+- Series written so far: `midnight-sign` (3 parts, posted Dec 18-19), `golden-key` (3 parts).
 
 ## Plan fields
 ```json
