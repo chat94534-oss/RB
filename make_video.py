@@ -36,8 +36,11 @@ LOGS_DIR = os.path.join(HERE, "logs")
 OUT_DIR = os.path.join(HERE, "out")
 HISTORY_CSV = os.path.join(LOGS_DIR, "history.csv")
 TZ = ZoneInfo("America/New_York")
-PUBLISH_SLOTS = [(11, 30), (15, 30), (19, 30)]  # ET, inside the 10:30a-9:30p window
-# format rotation: mostly rule stories, with the other formats mixed in
+PUBLISH_SLOTS = [(11, 0), (13, 30), (16, 0), (18, 30), (21, 0)]  # ET, inside the 10:30a-9:30p window
+WINDOW = ((10, 30), (21, 30))  # never publish outside this (ET)
+# Two of the five daily slots are superpower / fantasy stories (format "powers"); the rest follow CYCLE.
+POWER_SLOTS = {1, 3}  # 1:30 PM and 6:30 PM ET
+# format rotation for the other slots: mostly rule stories, with the other formats mixed in
 CYCLE = ["rule", "whatif", "rule", "size", "rule", "science"]
 FPS = 30
 REDACT = os.environ.get("REDACT_LOGS", "") == "1"
@@ -85,13 +88,19 @@ def series_ready(t, topics):
     return not s or not any(o.get("series") == s and o.get("part", 0) < t.get("part", 0) for o in topics)
 
 
-def pick_topic(topics, state):
-    want = CYCLE[state.get("cycle_i", 0) % len(CYCLE)]
+def pick_topic(topics, state, powers=False):
+    """Powers slots take the next "powers" plan; other slots follow CYCLE. Either falls back to whatever is left,
+    preferring the other kind of slot's plans last."""
     ready = [t for t in topics if series_ready(t, topics)]
-    for t in ready:
+    is_pw = [t for t in ready if t.get("format") == "powers"]
+    not_pw = [t for t in ready if t.get("format") != "powers"]
+    if powers:
+        return (is_pw or not_pw or [None])[0]
+    want = CYCLE[state.get("cycle_i", 0) % len(CYCLE)]
+    for t in not_pw:
         if t.get("format", "rule") == want:
             return t
-    return ready[0] if ready else None
+    return (not_pw or is_pw or [None])[0]
 
 
 # No end card: the video stops shortly after the last word so the Short loops straight back into the
@@ -178,19 +187,30 @@ def slots_filled_today():
         return sum(1 for r in csv.reader(f) if len(r) >= 3 and r[0] == today and r[2] in ("public", "scheduled"))
 
 
+def _at(hm):
+    today = dt.datetime.now(TZ).date()
+    return dt.datetime(today.year, today.month, today.day, hm[0], hm[1], tzinfo=TZ)
+
+
+def in_window():
+    """True while a video posted right now (after a ~25 min render) still lands inside the window."""
+    now = dt.datetime.now(TZ)
+    return _at(WINDOW[0]) <= now <= _at(WINDOW[1]) - dt.timedelta(minutes=30)
+
+
 def slot_publish_time(idx):
     h, m = PUBLISH_SLOTS[idx]
     today = dt.datetime.now(TZ).date()
     when = dt.datetime(today.year, today.month, today.day, h, m, tzinfo=TZ)
-    if when <= dt.datetime.now(TZ) + dt.timedelta(minutes=2):
+    if when <= dt.datetime.now(TZ) + dt.timedelta(minutes=30):  # leave time for the render
         return None
     return when.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
-def produce_one(args, publish_at):
+def produce_one(args, publish_at, powers=False):
     topics = load_json(TOPICS_FILE, [])
     state = load_json(STATE_FILE, {"cycle_i": 0, "used": []})
-    topic = next((t for t in topics if t["id"] == args.id), None) if args.id else pick_topic(topics, state)
+    topic = next((t for t in topics if t["id"] == args.id), None) if args.id else pick_topic(topics, state, powers)
     if not topic:
         os.makedirs(LOGS_DIR, exist_ok=True)
         open(os.path.join(LOGS_DIR, "BANK_EMPTY.txt"), "w").write(dt.datetime.now().isoformat())
@@ -211,7 +231,7 @@ def produce_one(args, publish_at):
     log("Uploaded.")
     topics = [t for t in load_json(TOPICS_FILE, []) if t["id"] != topic["id"]]
     save_json(TOPICS_FILE, topics)
-    if topic.get("format", "rule") == CYCLE[state.get("cycle_i", 0) % len(CYCLE)]:
+    if not powers and topic.get("format", "rule") == CYCLE[state.get("cycle_i", 0) % len(CYCLE)]:
         state["cycle_i"] = state.get("cycle_i", 0) + 1
     state.setdefault("used", []).append(topic["id"])
     save_json(STATE_FILE, state)
@@ -236,6 +256,8 @@ def main():
         log(f"Built {build(plan, words)}")
         return
     if not args.fill_day:
+        if not args.no_upload and not in_window():
+            raise SystemExit("Refusing to post now: outside the 10:30 AM - 9:30 PM ET posting window.")
         for _ in range(max(1, args.count)):
             produce_one(args, None)
         return
@@ -244,8 +266,12 @@ def main():
         log("All slots for today are already filled.")
         return
     for idx in range(done, len(PUBLISH_SLOTS)):
+        publish_at = slot_publish_time(idx)
+        if publish_at is None and not in_window():
+            log(f"slot {idx + 1} has passed and it is outside the posting window; skipping it.")
+            continue
         try:
-            produce_one(args, slot_publish_time(idx))
+            produce_one(args, publish_at, powers=idx in POWER_SLOTS)
         except SystemExit:
             raise
         except Exception as e:  # noqa: BLE001
