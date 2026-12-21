@@ -1,0 +1,589 @@
+{
+ "id": "pwb-potion-dragon",
+ "format": "powers",
+ "title": "In {TOWN}, You Have To Drink Whatever Potion You Brew 🐉",
+ "description": "In {TOWN}, in potion class you drink what you brew. I sneezed into mine and turned into a dragon.",
+ "tags": [
+  "magic school",
+  "dragon",
+  "potion",
+  "powers",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "potion",
+  "drink",
+  "sneeze",
+  "dragon",
+  "A plus"
+ ],
+ "lines": [
+  "In {TOWN}, in potion class, whatever you brew, you have to drink.",
+  "Pip made a strength potion and lifted the teacher's desk.",
+  "The bully made an invisibility potion. Now we just hear him breathing.",
+  "My sister made a flying potion and floated to the ceiling.",
+  "Then it was my turn.",
+  "I followed the recipe perfectly. Almost.",
+  "I sneezed into the pot.",
+  "The potion turned green and started bubbling.",
+  "The teacher said, drink it. Rules are rules.",
+  "One sip, and my skin turned green.",
+  "Then I grew. And grew.",
+  "I was a dragon. A real one.",
+  "I sneezed again by accident, and fire blasted the ceiling.",
+  "The teacher gave me an A plus from under his desk.",
+  "The only problem? The potion lasts until I sneeze a third time.",
+  "And it's not allergy season anymore.",
+  "So what potion would you brew?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "academy",
+   "cam": "wide",
+   "fx": [
+    "sparkle"
+   ],
+   "board": "POTION CLASS|BREW IT|DRINK IT",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "smug",
+     "pose": "point",
+     "prop": "wand"
+    }
+   },
+   "props": [
+    {
+     "name": "tub",
+     "at": [
+      -5,
+      -4.5
+     ]
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 8,
+   "cam": "close",
+   "on": "teacher",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "grin",
+     "pose": "point"
+    }
+   },
+   "stickers": [
+    {
+     "text": "DRINK",
+     "color": "#4ade80",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "low",
+   "on": "pip",
+   "fx": [
+    "shake",
+    "embers"
+   ],
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "proud",
+     "pose": "arms_up",
+     "aura": "red"
+    }
+   },
+   "stickers": [
+    {
+     "text": "STRONG",
+     "color": "#ff4a3a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "bully",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "bully": {
+     "at": "r",
+     "expr": "smug",
+     "pose": "crossed",
+     "tint": "ghost"
+    }
+   }
+  },
+  {
+   "line": 2,
+   "w": 7,
+   "cam": "close",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "r",
+     "expr": "grin",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "HUFF",
+     "color": "#ffffff",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "crane",
+   "on": "sis",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "sis": {
+     "at": "far_r",
+     "expr": "grin",
+     "pose": "float",
+     "lift": 6,
+     "aura": "white"
+    }
+   }
+  },
+  {
+   "line": 4,
+   "cam": "push",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 5,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "hold",
+     "prop": "book"
+    }
+   }
+  },
+  {
+   "line": 5,
+   "w": 5,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "freeze"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "suspicious",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ALMOST",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "shake",
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "dizzy",
+     "pose": "fall",
+     "prop": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "ACHOO",
+     "color": "#ffffff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "sparkle",
+    "embers"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "worried",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BLOOP",
+     "color": "#4ade80",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "two",
+   "on": "teacher",
+   "with": "me",
+   "acts": {
+    "teacher": {
+     "at": "l",
+     "expr": "smug",
+     "pose": "point",
+     "talk": true,
+     "prop": "wand"
+    },
+    "me": {
+     "at": "r",
+     "expr": "worried",
+     "pose": "hold",
+     "prop": "cup"
+    }
+   }
+  },
+  {
+   "line": 8,
+   "w": 4,
+   "cam": "close",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "l",
+     "expr": "suspicious",
+     "pose": "crossed"
+    }
+   },
+   "stickers": [
+    {
+     "text": "RULES",
+     "color": "#ff4a3a",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "at": "r",
+     "expr": "nervous",
+     "pose": "hold"
+    }
+   }
+  },
+  {
+   "line": 9,
+   "w": 4,
+   "cam": "push",
+   "on": "me",
+   "fx": [
+    "flash",
+    "sparkle"
+   ],
+   "acts": {
+    "me": {
+     "at": "r",
+     "expr": "shocked",
+     "pose": "scared",
+     "prop": "",
+     "tint": "#3fbf5a"
+    }
+   },
+   "stickers": [
+    {
+     "text": "GREEN",
+     "color": "#4ade80",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "low",
+   "on": "me",
+   "fx": [
+    "shake",
+    "embers"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "power",
+     "scale": 1.6,
+     "grow": true
+    }
+   }
+  },
+  {
+   "line": 10,
+   "w": 3,
+   "cam": "crane",
+   "on": "me",
+   "fx": [
+    "shake",
+    "zoom",
+    "embers"
+   ],
+   "crowd": {
+    "mood": "scared"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "power",
+     "scale": 2.4,
+     "aura": "red",
+     "grow": true
+    }
+   }
+  },
+  {
+   "line": 11,
+   "cam": "wide",
+   "fx": [
+    "flash",
+    "embers",
+    "shake"
+   ],
+   "board": "DRAGON|REAL ONE|!!!",
+   "crowd": {
+    "mood": "scared"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "arms_up"
+    }
+   }
+  },
+  {
+   "line": 11,
+   "w": 4,
+   "cam": "low",
+   "on": "me",
+   "fx": [
+    "embers"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "fist"
+    }
+   },
+   "stickers": [
+    {
+     "text": "DRAGON",
+     "color": "#4ade80",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "drone",
+   "fx": [
+    "flash",
+    "shake",
+    "embers",
+    "redalert"
+   ],
+   "crowd": {
+    "mood": "run"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "fist"
+    }
+   }
+  },
+  {
+   "line": 12,
+   "w": 6,
+   "cam": "low",
+   "on": "me",
+   "fx": [
+    "embers",
+    "shake"
+   ],
+   "stickers": [
+    {
+     "text": "FWOOSH",
+     "color": "#ff4a3a",
+     "w": 7
+    }
+   ],
+   "props": [
+    {
+     "name": "rubble",
+     "at": "back",
+     "scale": 0.8
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "teacher",
+   "fx": [
+    "embers"
+   ],
+   "acts": {
+    "teacher": {
+     "at": "far_l",
+     "expr": "nervous",
+     "pose": "sit",
+     "prop": "clipboard"
+    }
+   }
+  },
+  {
+   "line": 13,
+   "w": 5,
+   "cam": "medium",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "far_l",
+     "expr": "grin",
+     "pose": "point"
+    }
+   },
+   "stickers": [
+    {
+     "text": "A+",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "worried",
+     "pose": "think",
+     "aura": ""
+    }
+   }
+  },
+  {
+   "line": 14,
+   "w": 7,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "shrug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "x3",
+     "color": "#ff4a3a",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sad",
+     "pose": "facepalm"
+    }
+   }
+  },
+  {
+   "line": 16,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "embers"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

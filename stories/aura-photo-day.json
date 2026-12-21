@@ -1,0 +1,471 @@
+{
+ "id": "aura-photo-day",
+ "format": "powers",
+ "title": "In {TOWN}, Your Aura Only Shows Up In Photos 📸",
+ "description": "In {TOWN}, auras only show up in photos. Mine has been blank for six years of picture days.",
+ "tags": [
+  "superpower",
+  "aura",
+  "hero academy",
+  "funny story",
+  "animation",
+  "town rules",
+  "picture day"
+ ],
+ "keys": [
+  "photos",
+  "blank",
+  "flash",
+  "gold",
+  "finally"
+ ],
+ "lines": [
+  "In {TOWN}, your aura only shows up in photos.",
+  "So picture day at the academy is a really big deal.",
+  "The bully's photo is so red, it set off the smoke alarm.",
+  "Pip's is purple. He made it his phone background.",
+  "Mine has been blank for six years. Just me, smiling at nothing.",
+  "This year, the camera guy shrugged and said, maybe next year.",
+  "Then the bully pushed me out of the line.",
+  "Pip stepped in to stop him.",
+  "The bully's aura flared, and Pip went flying.",
+  "I stood between them, shaking.",
+  "Somebody's camera went off.",
+  "Flash.",
+  "Everyone crowded around the screen.",
+  "Behind me was a gold aura three stories tall.",
+  "The bully looked at the photo and backed away slowly.",
+  "It's on the front page of the town paper now.",
+  "The caption says, finally.",
+  "What color would your photo show?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "academy",
+   "cam": "wide",
+   "fx": [
+    "sparkle"
+   ],
+   "board": "PICTURE DAY|SMILE!",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "smile",
+     "pose": "idle"
+    },
+    "teacher": {
+     "at": "front",
+     "expr": "neutral",
+     "pose": "hold",
+     "prop": "phone"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PHOTOS",
+     "color": "#ffffff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "low",
+   "fx": [
+    "sparkle"
+   ],
+   "board": "PICTURE DAY|9 AM|AURAS ON",
+   "crowd": {
+    "mood": "cheer"
+   }
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "bully",
+   "fx": [
+    "embers",
+    "flash",
+    "redalert"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "power",
+     "aura": "red"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BEEP",
+     "color": "#ff4a3a",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "close",
+   "on": "pip",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "love",
+     "pose": "hold",
+     "prop": "phone",
+     "aura": "purple"
+    }
+   }
+  },
+  {
+   "line": 4,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "flash"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BLANK",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "w": 7,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sad",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 5,
+   "cam": "two",
+   "on": "teacher",
+   "with": "me",
+   "acts": {
+    "teacher": {
+     "at": "l",
+     "expr": "bored",
+     "pose": "shrug",
+     "prop": "phone",
+     "talk": true
+    },
+    "me": {
+     "at": "r",
+     "expr": "sad",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 6,
+   "cam": "wide",
+   "fx": [
+    "shake"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "bully": {
+     "at": "l",
+     "expr": "angry",
+     "pose": "fist"
+    },
+    "me": {
+     "at": "r",
+     "expr": "dizzy",
+     "pose": "fall"
+    }
+   }
+  },
+  {
+   "line": 7,
+   "cam": "two",
+   "on": "pip",
+   "with": "bully",
+   "acts": {
+    "pip": {
+     "at": "r",
+     "expr": "angry",
+     "pose": "point",
+     "talk": true
+    },
+    "bully": {
+     "at": "l",
+     "expr": "angry",
+     "pose": "crossed"
+    }
+   }
+  },
+  {
+   "line": 8,
+   "cam": "low",
+   "on": "bully",
+   "fx": [
+    "embers",
+    "flash",
+    "shake"
+   ],
+   "crowd": {
+    "mood": "scared"
+   },
+   "acts": {
+    "bully": {
+     "at": "l",
+     "expr": "angry",
+     "pose": "power"
+    }
+   }
+  },
+  {
+   "line": 8,
+   "w": 6,
+   "cam": "medium",
+   "on": "pip",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "pip": {
+     "at": "far_r",
+     "expr": "dizzy",
+     "pose": "fall",
+     "aura": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "OOF",
+     "color": "#ff4a3a",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "power"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "cam": "medium",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "front",
+     "expr": "shocked",
+     "pose": "hold",
+     "prop": "phone"
+    }
+   },
+   "stickers": [
+    {
+     "text": "CLICK",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "flash",
+    "zoom",
+    "freeze"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "power"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FLASH",
+     "color": "#ffffff",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "wide",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "teacher": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "hold",
+     "prop": "phone"
+    }
+   }
+  },
+  {
+   "line": 13,
+   "cam": "crane",
+   "on": "me",
+   "fx": [
+    "flash",
+    "zoom",
+    "sparkle",
+    "embers"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "arms_up",
+     "aura": "gold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "GOLD",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "two",
+   "on": "bully",
+   "with": "me",
+   "acts": {
+    "bully": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "walk",
+     "face": "me"
+    },
+    "me": {
+     "at": "r",
+     "expr": "proud",
+     "pose": "crossed"
+    }
+   }
+  },
+  {
+   "line": 15,
+   "set": "square",
+   "cam": "medium",
+   "on": "mayor",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "mayor": {
+     "at": "front",
+     "expr": "proud",
+     "pose": "hold",
+     "prop": "sign:NEWS"
+    }
+   }
+  },
+  {
+   "line": 16,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "hold",
+     "prop": "sign:FINALLY",
+     "aura": ""
+    }
+   }
+  },
+  {
+   "line": 17,
+   "set": "academy",
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "prop": "",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

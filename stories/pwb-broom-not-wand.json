@@ -1,0 +1,594 @@
+{
+ "id": "pwb-broom-not-wand",
+ "format": "powers",
+ "title": "In {TOWN}, Your Wand Picks You On The First Day 🧹",
+ "description": "In {TOWN}, every kid at magic school gets picked by a wand. Every wand ran from me. Except a broom.",
+ "tags": [
+  "magic school",
+  "wand",
+  "powers",
+  "funny story",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "wand",
+  "broom",
+  "lightning",
+  "sky race",
+  "grandma"
+ ],
+ "lines": [
+  "In {TOWN}, at magic school, your wand picks you on the first day.",
+  "The bully's wand shot lightning the second he touched it.",
+  "Pip's wand lit up green and wrote his name across the sky.",
+  "My sister got a wand that only works when she's angry. Scary.",
+  "Then I reached into the wand box.",
+  "Every single wand jumped away from my hand.",
+  "The only thing left in the box... was a broom.",
+  "Broom kid. That's what they called me all year.",
+  "Then came the sky race, and wands can't fly.",
+  "The bully blasted himself up with lightning.",
+  "Pip floated for three seconds and dropped into the pond.",
+  "I sat on my broom and whispered, please.",
+  "It shot me straight through the clouds.",
+  "The teacher went pale. The last broom rider in {TOWN} was my grandma.",
+  "And now she wants her broom back.",
+  "Would you rather get a wand or a broom?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "academy",
+   "cam": "wide",
+   "fx": [
+    "sparkle"
+   ],
+   "board": "MAGIC SCHOOL|DAY 1|THE WAND PICKS YOU",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "proud",
+     "pose": "hold",
+     "prop": "wand"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 7,
+   "cam": "close",
+   "on": "teacher",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "wink",
+     "pose": "point",
+     "prop": "wand"
+    }
+   },
+   "stickers": [
+    {
+     "text": "DAY 1",
+     "color": "#ffd21f",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "low",
+   "on": "bully",
+   "fx": [
+    "flash",
+    "shake",
+    "embers"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "power",
+     "prop": "wand",
+     "aura": "blue"
+    }
+   }
+  },
+  {
+   "line": 1,
+   "w": 7,
+   "cam": "close",
+   "on": "bully",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "fist"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ZAP",
+     "color": "#4ab8ff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "pip",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "arms_up",
+     "prop": "wand",
+     "aura": "green"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PIP",
+     "color": "#4ade80",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "medium",
+   "on": "sis",
+   "fx": [
+    "embers"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "sis": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "power",
+     "prop": "wand",
+     "aura": "red"
+    }
+   }
+  },
+  {
+   "line": 3,
+   "w": 10,
+   "cam": "close",
+   "on": "sis",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "sis": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "crossed"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SCARY",
+     "color": "#ff4a3a",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "push",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "point"
+    }
+   }
+  },
+  {
+   "line": 5,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "shake"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NOPE",
+     "color": "#ff4a3a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "freeze"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "bored",
+     "pose": "hold",
+     "prop": "broom"
+    }
+   }
+  },
+  {
+   "line": 6,
+   "w": 7,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sad",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BROOM",
+     "color": "#ffd21f",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "set": "school",
+   "cam": "two",
+   "on": "bully",
+   "with": "me",
+   "crowd": {
+    "mood": "laugh"
+   },
+   "acts": {
+    "bully": {
+     "at": [
+      -2.4,
+      -7
+     ],
+     "expr": "grin",
+     "pose": "point",
+     "talk": true,
+     "prop": "",
+     "aura": ""
+    },
+    "me": {
+     "at": [
+      2.4,
+      -7
+     ],
+     "expr": "sad",
+     "pose": "hold"
+    }
+   }
+  },
+  {
+   "line": 7,
+   "w": 4,
+   "cam": "wide",
+   "crowd": {
+    "mood": "laugh"
+   },
+   "acts": {
+    "me": {
+     "at": "desk2",
+     "expr": "cry",
+     "pose": "sit"
+    }
+   }
+  },
+  {
+   "line": 8,
+   "set": "park",
+   "cam": "wide",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "worried",
+     "pose": "hold"
+    },
+    "bully": {
+     "at": "l",
+     "expr": "smug",
+     "pose": "crossed",
+     "prop": "wand"
+    },
+    "pip": {
+     "at": "r",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 8,
+   "w": 6,
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "r",
+     "expr": "worried",
+     "pose": "shrug",
+     "prop": "wand"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NO FLY",
+     "color": "#ff4a3a",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "low",
+   "on": "bully",
+   "fx": [
+    "flash",
+    "shake"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "arms_up",
+     "lift": 6,
+     "aura": "blue"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "cam": "medium",
+   "on": "pip",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "pip": {
+     "at": "pond",
+     "expr": "awe",
+     "pose": "float",
+     "lift": 2
+    }
+   }
+  },
+  {
+   "line": 10,
+   "w": 6,
+   "cam": "medium",
+   "on": "pip",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "pip": {
+     "at": "pond",
+     "expr": "dizzy",
+     "pose": "fall",
+     "lift": 0
+    }
+   },
+   "stickers": [
+    {
+     "text": "SPLASH",
+     "color": "#4ab8ff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "sit",
+     "prop": "broom"
+    }
+   }
+  },
+  {
+   "line": 12,
+   "cam": "crane",
+   "on": "me",
+   "fx": [
+    "flash",
+    "zoom",
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "float",
+     "lift": 8,
+     "aura": "gold",
+     "grow": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "WHOOSH",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "w": 4,
+   "cam": "drone",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "arms_up",
+     "lift": 12
+    }
+   }
+  },
+  {
+   "line": 13,
+   "set": "academy",
+   "cam": "close",
+   "on": "teacher",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "shocked",
+     "pose": "scared",
+     "prop": ""
+    }
+   }
+  },
+  {
+   "line": 13,
+   "w": 5,
+   "cam": "medium",
+   "on": "grandma",
+   "fx": [
+    "sparkle",
+    "zoom"
+   ],
+   "board": "LAST BROOM RIDER|GRANDMA|1961",
+   "acts": {
+    "grandma": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "crossed",
+     "aura": "gold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "GRANDMA",
+     "color": "#ffd21f",
+     "w": 12
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "set": "home",
+   "cam": "two",
+   "on": "grandma",
+   "with": "me",
+   "acts": {
+    "grandma": {
+     "at": "l",
+     "expr": "suspicious",
+     "pose": "point",
+     "talk": true,
+     "aura": ""
+    },
+    "me": {
+     "at": "r",
+     "expr": "nervous",
+     "pose": "hold",
+     "prop": "broom",
+     "aura": "",
+     "lift": 0
+    }
+   }
+  },
+  {
+   "line": 15,
+   "set": "academy",
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "hold",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,473 @@
+{
+ "id": "mxb-first-awake-rule",
+ "format": "rule",
+ "title": "In {TOWN}, The First Person Awake Makes The Day's Rule ⏰",
+ "description": "In {TOWN}, whoever wakes up first makes the rule for the day. So everyone stopped sleeping.",
+ "tags": [
+  "town rules",
+  "alarm",
+  "funny story",
+  "animation",
+  "grandma"
+ ],
+ "keys": [
+  "first",
+  "rule",
+  "four",
+  "three",
+  "two",
+  "one",
+  "princess",
+  "midnight",
+  "grandma",
+  "forever"
+ ],
+ "lines": [
+  "In {TOWN}, whoever wakes up first gets to make the rule for that day.",
+  "Grandma wakes up at four. So every day, the rule is, early bedtime.",
+  "I was so done with that.",
+  "So I set my alarm for three.",
+  "My rule: no homework, ice cream for breakfast.",
+  "Best day of my life.",
+  "But the next morning, my sister was up at two.",
+  "Her rule: everyone has to call her princess.",
+  "Then the bully got up at one.",
+  "His rule: nobody's allowed in the park but him.",
+  "So that night, nobody slept at all.",
+  "The whole town just stood in the square, staring at the clock.",
+  "At midnight, everyone yelled their rule at once.",
+  "And the clock picked the only person who was fast asleep.",
+  "Grandma.",
+  "Early bedtime. Forever.",
+  "So what time would you wake up?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "square",
+   "cam": "wide",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "prop": "clock",
+     "pose": "hold",
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FIRST",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "expr": "smug",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "RULE",
+     "color": "#ffd21f",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "set": "home",
+   "cam": "medium",
+   "on": "grandma",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "grandma": {
+     "at": "kitchen",
+     "expr": "proud",
+     "pose": "arms_up"
+    }
+   },
+   "stickers": [
+    {
+     "text": "4AM",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "w": 5,
+   "cam": "close",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "kitchen",
+     "expr": "smug",
+     "talk": true,
+     "pose": "point"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BEDTIME",
+     "color": "#ff5a4a",
+     "w": 12
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "bored",
+     "pose": "crossed",
+     "prop": ""
+    }
+   }
+  },
+  {
+   "line": 3,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "at": "couch",
+     "prop": "clock",
+     "pose": "sneak",
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "3AM",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "square",
+   "cam": "low",
+   "on": "me",
+   "fx": [
+    "confetti"
+   ],
+   "crowd": {
+    "mood": "cheer",
+    "prop": "icecream"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "prop": "icecream",
+     "pose": "arms_up",
+     "expr": "grin",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "NO HW",
+     "color": "#7cf08a",
+     "w": 3
+    },
+    {
+     "text": "ICE CREAM",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "drone",
+   "crowd": {
+    "mood": "dance",
+    "prop": "icecream"
+   }
+  },
+  {
+   "line": 6,
+   "set": "home",
+   "cam": "close",
+   "on": "sis",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "sis": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "crossed"
+    }
+   },
+   "stickers": [
+    {
+     "text": "2AM",
+     "color": "#ffffff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "set": "square",
+   "cam": "low",
+   "on": "sis",
+   "crowd": {
+    "mood": "watch",
+    "expr": "bored",
+    "prop": ""
+   },
+   "acts": {
+    "sis": {
+     "at": "c",
+     "pose": "arms_up",
+     "expr": "proud",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "PRINCESS",
+     "color": "#ff8fc0",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "set": "street",
+   "cam": "close",
+   "on": "bully",
+   "fx": [
+    "night"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "fist"
+    }
+   },
+   "stickers": [
+    {
+     "text": "1AM",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "set": "park",
+   "cam": "wide",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "bully": {
+     "at": "c",
+     "pose": "crossed",
+     "expr": "smug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "MINE",
+     "color": "#ff5a4a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "set": "square",
+   "cam": "wide",
+   "fx": [
+    "night"
+   ],
+   "crowd": {
+    "mood": "frozen",
+    "expr": "sleepy"
+   },
+   "stickers": [
+    {
+     "text": "NO SLEEP",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "drone",
+   "fx": [
+    "night",
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "watch",
+    "expr": "sleepy"
+   }
+  },
+  {
+   "line": 11,
+   "w": 7,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sleepy",
+     "prop": "clock",
+     "pose": "hold"
+    }
+   }
+  },
+  {
+   "line": 12,
+   "cam": "wide",
+   "fx": [
+    "night",
+    "shake"
+   ],
+   "crowd": {
+    "mood": "cheer",
+    "expr": "angry"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "arms_up",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "12AM",
+     "color": "#ffffff",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night",
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   }
+  },
+  {
+   "line": 13,
+   "w": 6,
+   "set": "home",
+   "cam": "push",
+   "on": "grandma",
+   "fx": [
+    "night",
+    "slowpush"
+   ],
+   "acts": {
+    "grandma": {
+     "at": "couch",
+     "pose": "sit",
+     "expr": "sleepy"
+    }
+   }
+  },
+  {
+   "line": 14,
+   "cam": "close",
+   "on": "grandma",
+   "fx": [
+    "night",
+    "flash"
+   ],
+   "acts": {
+    "grandma": {
+     "at": "couch",
+     "pose": "sit",
+     "expr": "sleepy"
+    }
+   },
+   "stickers": [
+    {
+     "text": "GRANDMA",
+     "color": "#ffd21f",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "set": "square",
+   "cam": "drone",
+   "fx": [
+    "night"
+   ],
+   "crowd": {
+    "mood": "sleep"
+   },
+   "stickers": [
+    {
+     "text": "FOREVER",
+     "color": "#ff5a4a",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "wink",
+     "talk": true,
+     "prop": "",
+     "pose": "idle"
+    }
+   }
+  }
+ ]
+}

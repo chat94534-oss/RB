@@ -1,0 +1,501 @@
+{
+ "id": "live-hero-board",
+ "format": "powers",
+ "title": "In {TOWN}, A Giant Board Ranks Every Hero Live 📊",
+ "description": "In {TOWN}, a live board ranks every hero in town. I'm dead last... out of nine thousand nine hundred ninety-nine.",
+ "tags": [
+  "superpower",
+  "aura",
+  "hero academy",
+  "funny story",
+  "animation",
+  "town rules",
+  "rankings"
+ ],
+ "keys": [
+  "ranks",
+  "nine thousand",
+  "last",
+  "purple",
+  "mine"
+ ],
+ "lines": [
+  "In {TOWN}, a giant board at the academy ranks every hero in town, live.",
+  "Help a neighbor, you go up. Trip in public, you go down.",
+  "The bully has been number one for three years.",
+  "Pip is number twelve. He checks it every five minutes.",
+  "I'm number nine thousand nine hundred ninety-nine.",
+  "Out of nine thousand nine hundred ninety-nine.",
+  "I helped Grandma find her glasses. The board didn't even blink.",
+  "Then the bully tried to show off in front of the whole school.",
+  "He threw a punch so hard, the board started falling.",
+  "Right toward a little kid in the front row.",
+  "Everyone ran. I didn't.",
+  "I caught the board with both arms.",
+  "My aura exploded bright purple.",
+  "The board landed back on the wall, flickered,",
+  "and every name went blank, except one.",
+  "Mine.",
+  "What rank would you be?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "academy",
+   "cam": "low",
+   "fx": [
+    "sparkle"
+   ],
+   "board": "LIVE RANKS|1. BULLY|12. PIP|9999. ME",
+   "crowd": {
+    "mood": "watch"
+   }
+  },
+  {
+   "line": 0,
+   "w": 9,
+   "cam": "wide",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "LIVE",
+     "color": "#ff4a3a",
+     "w": 13
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "pip",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "wave"
+    }
+   },
+   "stickers": [
+    {
+     "text": "+1",
+     "color": "#5fe08a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "w": 6,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "dizzy",
+     "pose": "fall"
+    }
+   },
+   "stickers": [
+    {
+     "text": "-1",
+     "color": "#ff4a3a",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "low",
+   "on": "bully",
+   "fx": [
+    "embers"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "power",
+     "aura": "red"
+    }
+   },
+   "stickers": [
+    {
+     "text": "#1",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "hold",
+     "prop": "phone"
+    }
+   },
+   "stickers": [
+    {
+     "text": "#12",
+     "color": "#5fd0ff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sad",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 5,
+   "cam": "wide",
+   "board": "LIVE RANKS|9999. ME|OF 9999",
+   "crowd": {
+    "mood": "laugh"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sad",
+     "pose": "shrug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "LAST",
+     "color": "#ff4a3a",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "set": "home",
+   "cam": "two",
+   "on": "me",
+   "with": "grandma",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "smile",
+     "pose": "hold",
+     "prop": "book"
+    },
+    "grandma": {
+     "at": "r",
+     "expr": "love",
+     "pose": "hug"
+    }
+   }
+  },
+  {
+   "line": 6,
+   "w": 6,
+   "set": "academy",
+   "cam": "medium",
+   "board": "LIVE RANKS|9999. ME",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "bored",
+     "pose": "idle",
+     "prop": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "+0",
+     "color": "#ffffff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "low",
+   "on": "bully",
+   "fx": [
+    "embers"
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "power"
+    }
+   }
+  },
+  {
+   "line": 8,
+   "cam": "medium",
+   "on": "bully",
+   "fx": [
+    "flash",
+    "shake"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "fist"
+    }
+   },
+   "stickers": [
+    {
+     "text": "POW",
+     "color": "#ff4a3a",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "w": 7,
+   "cam": "wide",
+   "fx": [
+    "shake",
+    "redalert"
+   ],
+   "crowd": {
+    "mood": "scared"
+   },
+   "acts": {
+    "bully": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   }
+  },
+  {
+   "line": 9,
+   "cam": "top",
+   "on": "sis",
+   "fx": [
+    "redalert"
+   ],
+   "acts": {
+    "sis": {
+     "at": "front",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "cam": "wide",
+   "fx": [
+    "redalert"
+   ],
+   "crowd": {
+    "mood": "run"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "w": 2,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "zoom"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "power"
+    }
+   }
+  },
+  {
+   "line": 11,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "arms_up"
+    },
+    "sis": {
+     "at": "front",
+     "expr": "worried",
+     "pose": "scared"
+    }
+   }
+  },
+  {
+   "line": 12,
+   "cam": "crane",
+   "on": "me",
+   "fx": [
+    "flash",
+    "zoom",
+    "sparkle",
+    "embers"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "arms_up",
+     "aura": "purple"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PURPLE",
+     "color": "#c070ff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "low",
+   "fx": [
+    "flash"
+   ],
+   "board": "LIVE RANKS|...|...|...",
+   "crowd": {
+    "mood": "frozen"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 14,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 15,
+   "cam": "low",
+   "fx": [
+    "sparkle",
+    "flash",
+    "confetti"
+   ],
+   "board": "LIVE RANKS|1. ME",
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "arms_up"
+    },
+    "bully": {
+     "at": "far_l",
+     "expr": "shocked",
+     "pose": "idle",
+     "aura": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "#1",
+     "color": "#ffd21f",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

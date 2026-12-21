@@ -1,0 +1,475 @@
+{
+ "id": "mxa-crush-pink",
+ "format": "rule",
+ "title": "In {TOWN}, You Turn Pink When Your Crush Walks By 💗",
+ "description": "In {TOWN}, your crush turns you pink. I never had one, until the school dance.",
+ "tags": [
+  "crush",
+  "school dance",
+  "funny story",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "crush",
+  "pink",
+  "dance",
+  "pizza",
+  "pepperoni"
+ ],
+ "lines": [
+  "In {TOWN}, when your crush walks by, your whole body turns pink.",
+  "You can't hide it. Everyone can see.",
+  "Pip turns pink every time my sister walks into the room.",
+  "He says it's a sunburn. In December.",
+  "My dad still turns pink when my mom laughs.",
+  "That one's kind of cute.",
+  "But I've never turned pink. Not once.",
+  "Everyone says I've got a heart of stone.",
+  "Then came the school dance.",
+  "The lights went down. The music came on.",
+  "The doors opened, and someone walked in.",
+  "I felt my face get hot.",
+  "My arms turned pink. My shoes turned pink.",
+  "The whole room turned around to see who it was.",
+  "It was the baker. Carrying a giant pizza.",
+  "Turns out my crush is pepperoni.",
+  "Who would make YOU turn pink?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "square",
+   "cam": "wide",
+   "crowd": {
+    "mood": "walk"
+   },
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "neutral"
+    },
+    "sis": {
+     "at": "far_r",
+     "pose": "walk",
+     "expr": "smile"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "close",
+   "on": "pip",
+   "fx": [
+    "hearts"
+   ],
+   "acts": {
+    "pip": {
+     "at": "c",
+     "tint": "#ff8fc0",
+     "grow": true,
+     "expr": "love"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PINK",
+     "color": "#ff8fc0",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "wide",
+   "crowd": {
+    "mood": "laugh"
+   },
+   "acts": {
+    "pip": {
+     "at": "c",
+     "pose": "facepalm",
+     "expr": "nervous"
+    }
+   }
+  },
+  {
+   "line": 2,
+   "set": "home",
+   "cam": "two",
+   "on": "pip",
+   "with": "sis",
+   "fx": [
+    "hearts"
+   ],
+   "acts": {
+    "pip": {
+     "at": "l",
+     "pose": "wave",
+     "expr": "love"
+    },
+    "sis": {
+     "at": "r",
+     "pose": "hold",
+     "prop": "phone",
+     "expr": "bored"
+    }
+   }
+  },
+  {
+   "line": 3,
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "l",
+     "pose": "shrug",
+     "expr": "nervous",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "SUNBURN",
+     "color": "#ff8fc0",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "w": 4,
+   "cam": "wide",
+   "fx": [
+    "snow"
+   ],
+   "acts": {
+    "pip": {
+     "at": "l",
+     "pose": "shrug"
+    },
+    "sis": {
+     "at": "r"
+    }
+   },
+   "stickers": [
+    {
+     "text": "DEC",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "two",
+   "on": "dad",
+   "with": "mom",
+   "fx": [
+    "hearts"
+   ],
+   "acts": {
+    "pip": {
+     "tint": null
+    },
+    "dad": {
+     "at": "l",
+     "tint": "#ff8fc0",
+     "grow": true,
+     "expr": "love"
+    },
+    "mom": {
+     "at": "r",
+     "pose": "cheer",
+     "expr": "grin"
+    }
+   }
+  },
+  {
+   "line": 5,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "shrug",
+     "expr": "smile",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "AWW",
+     "color": "#ff8fc0",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "set": "school",
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "dad": {
+     "tint": null
+    },
+    "me": {
+     "at": "c",
+     "pose": "crossed",
+     "expr": "smug",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "0",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "wide",
+   "crowd": {
+    "mood": "laugh"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "crossed",
+     "expr": "bored"
+    },
+    "pip": {
+     "at": "l",
+     "pose": "point",
+     "expr": "grin",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "STONE",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "set": "prom",
+   "cam": "wide",
+   "board": "SCHOOL DANCE",
+   "crowd": {
+    "mood": "dance"
+   },
+   "fx": [
+    "confetti"
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "drone",
+   "fx": [
+    "night"
+   ],
+   "crowd": {
+    "mood": "dance"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "idle",
+     "expr": "bored"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "frozen"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "face": "away",
+     "pose": "idle",
+     "expr": "neutral"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "w": 4,
+   "cam": "wide",
+   "fx": [
+    "flash"
+   ],
+   "crowd": {
+    "mood": "frozen"
+   },
+   "acts": {
+    "me": {
+     "at": "front",
+     "face": "away"
+    }
+   },
+   "stickers": [
+    {
+     "text": "???",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "face": "cam",
+     "expr": "nervous"
+    }
+   }
+  },
+  {
+   "line": 12,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "hearts",
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "tint": "#ff8fc0",
+     "grow": true,
+     "expr": "love",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PINK",
+     "color": "#ff8fc0",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "wide",
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "love"
+    }
+   }
+  },
+  {
+   "line": 14,
+   "cam": "low",
+   "on": "baker",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "baker": {
+     "at": "door",
+     "pose": "hold",
+     "prop": "pizza",
+     "expr": "smile"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BAKER",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "w": 5,
+   "cam": "close",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "at": "door",
+     "pose": "hold",
+     "prop": "pizza",
+     "expr": "wink"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PIZZA",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "two",
+   "on": "me",
+   "with": "baker",
+   "fx": [
+    "hearts"
+   ],
+   "acts": {
+    "me": {
+     "at": "l",
+     "pose": "hug",
+     "expr": "love"
+    },
+    "baker": {
+     "at": "r",
+     "pose": "hold",
+     "prop": "pizza",
+     "expr": "nervous"
+    }
+   },
+   "stickers": [
+    {
+     "text": "LOVE",
+     "color": "#ff8fc0",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "hearts"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "point",
+     "expr": "wink",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

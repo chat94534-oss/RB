@@ -1,0 +1,493 @@
+{
+ "id": "mxa-lunch-look",
+ "format": "rule",
+ "title": "In {TOWN}, You Look Like Whatever You Eat For Lunch 🍌",
+ "description": "In {TOWN}, your lunch decides your color until dinner. My mom packed me nothing.",
+ "tags": [
+  "lunch",
+  "food",
+  "funny story",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "lunch",
+  "yellow",
+  "blue",
+  "green",
+  "red",
+  "invisible",
+  "nothing"
+ ],
+ "lines": [
+  "In {TOWN}, whatever you eat for lunch, you look like it until dinner.",
+  "Eat a banana? You're yellow until six.",
+  "Eat a blueberry muffin? Blue, with spots.",
+  "So everyone at school packs very carefully.",
+  "Pip eats broccoli every day. He's been green since kindergarten.",
+  "My sister only eats pink donuts.",
+  "But my mom packs my lunch, and she never tells me what's in it.",
+  "Monday, it was a tomato. I was red all day.",
+  "Tuesday, a hot dog. Don't ask.",
+  "Wednesday, I opened the box, and there was nothing inside.",
+  "Just a note. It said, good luck.",
+  "By noon, I was totally invisible.",
+  "I walked right past the teacher, the principal, and the bully.",
+  "Nobody saw me. I skipped every test.",
+  "Best day of my life.",
+  "Until I found out nobody could see me at dinner either.",
+  "So what would YOU eat for lunch?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "school",
+   "cam": "wide",
+   "crowd": {
+    "mood": "idle",
+    "prop": "burger"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "hold",
+     "prop": "burger",
+     "expr": "smile"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 8,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "flash"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "tint": "#c8743a",
+     "grow": true,
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BURGER",
+     "color": "#ffd21f",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "me": {
+     "tint": null
+    },
+    "pip": {
+     "at": "c",
+     "tint": "#ffd84a",
+     "grow": true,
+     "pose": "hold",
+     "prop": "icecream",
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "6 PM",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "tint": "#4a7adf",
+     "grow": true,
+     "pose": "shrug",
+     "expr": "bored"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BLUE",
+     "color": "#5fd0ff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "wide",
+   "crowd": {
+    "mood": "watch",
+    "expr": "suspicious"
+   },
+   "acts": {
+    "teacher": {
+     "tint": null
+    },
+    "pip": {
+     "tint": null
+    }
+   }
+  },
+  {
+   "line": 4,
+   "cam": "two",
+   "on": "pip",
+   "with": "me",
+   "acts": {
+    "pip": {
+     "at": [
+      -2.4,
+      -4
+     ],
+     "tint": "#4fae4a",
+     "pose": "shrug",
+     "expr": "smug",
+     "talk": true
+    },
+    "me": {
+     "at": [
+      2.4,
+      -4
+     ],
+     "expr": "neutral"
+    }
+   },
+   "stickers": [
+    {
+     "text": "GREEN",
+     "color": "#7ce06a",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "set": "home",
+   "cam": "medium",
+   "on": "sis",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "sis": {
+     "at": "c",
+     "tint": "#ff8fc0",
+     "pose": "hold",
+     "prop": "donut",
+     "expr": "love"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PINK",
+     "color": "#ff8fc0",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "two",
+   "on": "mom",
+   "with": "me",
+   "acts": {
+    "mom": {
+     "at": "kitchen",
+     "pose": "hold",
+     "prop": "gift",
+     "expr": "wink"
+    },
+    "me": {
+     "at": [
+      4,
+      -8
+     ],
+     "expr": "suspicious"
+    }
+   },
+   "stickers": [
+    {
+     "text": "???",
+     "color": "#ffffff",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "set": "school",
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "tint": "#e0304a",
+     "pose": "crossed",
+     "expr": "angry"
+    }
+   },
+   "stickers": [
+    {
+     "text": "MON",
+     "color": "#ffffff",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "tint": "#c8743a",
+     "pose": "facepalm",
+     "expr": "nervous"
+    }
+   },
+   "stickers": [
+    {
+     "text": "TUE",
+     "color": "#ffffff",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "tint": null,
+     "pose": "hold",
+     "prop": "gift",
+     "expr": "suspicious"
+    }
+   },
+   "stickers": [
+    {
+     "text": "WED",
+     "color": "#ffffff",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "w": 6,
+   "cam": "push",
+   "on": "me",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "hold",
+     "prop": "sign:EMPTY",
+     "expr": "shocked"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "hold",
+     "prop": "sign:GOOD LUCK",
+     "expr": "worried"
+    }
+   }
+  },
+  {
+   "line": 11,
+   "cam": "wide",
+   "fx": [
+    "flash"
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "pose": "point",
+     "expr": "neutral"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NOON",
+     "color": "#ffffff",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "w": 4,
+   "cam": "medium",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "pose": "think",
+     "expr": "suspicious"
+    }
+   },
+   "stickers": [
+    {
+     "text": "GONE",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "set": "street",
+   "cam": "wide",
+   "crowd": {
+    "mood": "walk"
+   },
+   "acts": {
+    "teacher": {
+     "at": "l",
+     "pose": "walk",
+     "expr": "bored"
+    },
+    "bully": {
+     "at": "r",
+     "pose": "crossed",
+     "expr": "suspicious"
+    }
+   }
+  },
+  {
+   "line": 13,
+   "set": "school",
+   "cam": "wide",
+   "board": "TEST TODAY",
+   "crowd": {
+    "mood": "idle"
+   },
+   "acts": {
+    "teacher": {
+     "at": "teacher",
+     "pose": "hold",
+     "prop": "clipboard",
+     "expr": "suspicious"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ABSENT",
+     "color": "#ff5a4a",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "set": "park",
+   "cam": "drone",
+   "fx": [
+    "confetti"
+   ],
+   "crowd": {
+    "mood": "idle"
+   },
+   "stickers": [
+    {
+     "text": "BEST",
+     "color": "#ffd21f",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "set": "home",
+   "cam": "wide",
+   "acts": {
+    "mom": {
+     "at": "table",
+     "pose": "hold",
+     "prop": "pizza",
+     "expr": "smile"
+    },
+    "dad": {
+     "at": "l",
+     "pose": "sit",
+     "expr": "smile"
+    },
+    "sis": {
+     "at": "r",
+     "pose": "sit",
+     "expr": "smile",
+     "tint": null
+    }
+   }
+  },
+  {
+   "line": 15,
+   "w": 5,
+   "cam": "close",
+   "on": "mom",
+   "acts": {
+    "mom": {
+     "at": "table",
+     "pose": "shrug",
+     "expr": "suspicious",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "1 SLICE",
+     "color": "#ffffff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "cam": "pov",
+   "on": "mom",
+   "acts": {
+    "mom": {
+     "at": "table",
+     "pose": "think",
+     "expr": "worried"
+    }
+   },
+   "stickers": [
+    {
+     "text": "???",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  }
+ ]
+}

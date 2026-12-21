@@ -1,0 +1,508 @@
+{
+ "id": "mxb-size-million-dollars",
+ "format": "size",
+ "title": "How Tall Is A Million Dollars, Next To You? 💵",
+ "description": "A million dollars stacked up next to the people of {TOWN}, in hundreds and in ones. Then a billion.",
+ "tags": [
+  "size comparison",
+  "money",
+  "million dollars",
+  "facts",
+  "animation"
+ ],
+ "keys": [
+  "million",
+  "hundred",
+  "thousand",
+  "four",
+  "inches",
+  "forty-three",
+  "shoulders",
+  "fifty-eight",
+  "Liberty",
+  "billion",
+  "tallest",
+  "ankle"
+ ],
+ "lines": [
+  "How tall is a million dollars, stacked up next to you?",
+  "One dollar bill is about as thin as a sheet of paper.",
+  "A hundred dollars in one-dollar bills? Under half an inch.",
+  "A thousand? About four inches. Taller than a donut.",
+  "Now let's switch to hundred-dollar bills.",
+  "A million dollars in hundreds is about forty-three inches tall.",
+  "That's almost up to my shoulders. I'm four foot six.",
+  "But a million dollars in one-dollar bills?",
+  "Three hundred and fifty-eight feet.",
+  "Taller than the Statue of Liberty, pedestal and all.",
+  "And a billion dollars in hundreds?",
+  "Over three thousand five hundred feet.",
+  "That's taller than the tallest building on Earth.",
+  "It would poke through low clouds.",
+  "Back in {TOWN}, the mayor stacked his savings.",
+  "It came up to his ankle.",
+  "How high would your stack go?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "stage",
+   "cam": "wide",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "scale": 0.82,
+     "expr": "awe",
+     "prop": "money",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "$1M",
+     "color": "#7cf08a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "???",
+     "color": "#ffffff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "close",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "r",
+     "prop": "money",
+     "pose": "hold",
+     "expr": "smile",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "PAPER",
+     "color": "#ffffff",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "me",
+   "props": [
+    {
+     "name": "money",
+     "at": [
+      0,
+      1.5
+     ]
+    }
+   ],
+   "acts": {
+    "me": {
+     "at": "l",
+     "prop": "",
+     "expr": "suspicious",
+     "pose": "point"
+    }
+   },
+   "stickers": [
+    {
+     "text": "$100",
+     "color": "#7cf08a",
+     "w": 1
+    },
+    {
+     "text": "<1/2 IN",
+     "color": "#ffffff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "medium",
+   "on": "me",
+   "props": [
+    {
+     "name": "money",
+     "at": [
+      0,
+      1.5
+     ],
+     "scale": 2
+    },
+    {
+     "name": "donut",
+     "at": [
+      1.2,
+      1.5
+     ]
+    }
+   ],
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "awe"
+    }
+   },
+   "stickers": [
+    {
+     "text": "$1,000",
+     "color": "#7cf08a",
+     "w": 0
+    },
+    {
+     "text": "4 IN",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "close",
+   "on": "teacher",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "teacher": {
+     "at": "r",
+     "pose": "point",
+     "expr": "smug",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "$100s",
+     "color": "#7cf08a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "two",
+   "on": "me",
+   "with": "pip",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "awe"
+    },
+    "pip": {
+     "at": "r",
+     "scale": 0.66,
+     "tint": "#5fae5a",
+     "expr": "neutral",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "$1M",
+     "color": "#7cf08a",
+     "w": 1
+    },
+    {
+     "text": "43 IN",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "pose": "point",
+     "expr": "grin",
+     "talk": true
+    },
+    "pip": {
+     "at": "r"
+    }
+   },
+   "stickers": [
+    {
+     "text": "4'6\"",
+     "color": "#ffffff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "nervous"
+    },
+    "pip": {
+     "at": "r",
+     "tint": null,
+     "scale": 1
+    }
+   },
+   "stickers": [
+    {
+     "text": "$1s",
+     "color": "#7cf08a",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "crane",
+   "on": "cop",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "cop": {
+     "at": "c",
+     "scale": 2.2,
+     "tint": "#5fae5a",
+     "grow": true,
+     "expr": "neutral",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "358 FT",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "low",
+   "on": "cop",
+   "acts": {
+    "cop": {
+     "at": "c",
+     "prop": "lamp",
+     "pose": "arms_up",
+     "expr": "proud"
+    }
+   },
+   "stickers": [
+    {
+     "text": "LIBERTY",
+     "color": "#5fe0ff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "w": 5,
+   "cam": "pull",
+   "on": "cop",
+   "acts": {
+    "cop": {
+     "at": "c"
+    },
+    "me": {
+     "at": "far_l",
+     "expr": "awe",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "cam": "close",
+   "on": "teacher",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "teacher": {
+     "at": "r",
+     "expr": "suspicious",
+     "talk": true,
+     "prop": ""
+    },
+    "cop": {
+     "scale": 1,
+     "tint": null,
+     "prop": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "$1B",
+     "color": "#7cf08a",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "crane",
+   "on": "mayor",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "stack": 40,
+     "stackColor": "#5fae5a",
+     "grow": true,
+     "expr": "awe"
+    }
+   },
+   "stickers": [
+    {
+     "text": "3,583 FT",
+     "color": "#ffd21f",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "low",
+   "on": "mayor",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "arms_up"
+    }
+   },
+   "stickers": [
+    {
+     "text": "TALLEST",
+     "color": "#ff5a4a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "crane",
+   "on": "mayor",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "expr": "awe"
+    }
+   },
+   "stickers": [
+    {
+     "text": "CLOUDS",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "set": "square",
+   "cam": "low",
+   "on": "mayor",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "stack": 0,
+     "expr": "smug",
+     "pose": "point",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "mayor",
+   "crowd": {
+    "mood": "laugh"
+   },
+   "props": [
+    {
+     "name": "money",
+     "at": [
+      0.6,
+      0.6
+     ]
+    }
+   ],
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "shrug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ANKLE",
+     "color": "#ff5a4a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "scale": 1,
+     "expr": "wink",
+     "talk": true,
+     "pose": "idle",
+     "prop": ""
+    }
+   }
+  }
+ ]
+}

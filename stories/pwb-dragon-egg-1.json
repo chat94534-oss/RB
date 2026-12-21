@@ -1,0 +1,639 @@
+{
+ "id": "pwb-dragon-egg-1",
+ "format": "powers",
+ "series": "pwb-dragon-egg",
+ "part": 1,
+ "title": "In {TOWN}, Every Kid Gets A Dragon Egg At 12 (Part 1) 🐉",
+ "description": "Part 1 of 3. In {TOWN}, every kid gets a dragon egg at 12. Mine hatched empty, and then every dragon in town vanished.",
+ "tags": [
+  "dragon",
+  "fantasy",
+  "story series",
+  "superpower",
+  "animation",
+  "town rules",
+  "part 1"
+ ],
+ "keys": [
+  "dragon egg",
+  "12",
+  "empty",
+  "stole",
+  "gone"
+ ],
+ "lines": [
+  "In {TOWN}, every kid gets a dragon egg at 12.",
+  "When it hatches, the dragon moves inside you.",
+  "The bully's egg hatched a fire dragon. Now he breathes smoke when he's mad.",
+  "Pip got an ice dragon. His sneezes are snowstorms.",
+  "My sister's dragon is pink, and it purrs whenever Pip walks by.",
+  "My egg just sat there. For a whole year.",
+  "Everyone called it my rock.",
+  "Then last night, it finally cracked.",
+  "I looked inside, and it was empty.",
+  "This morning, I woke up to screaming.",
+  "Every dragon in town was gone.",
+  "The bully couldn't make smoke. Pip couldn't sneeze snow.",
+  "Every aura in {TOWN} went dark... except one.",
+  "Mine.",
+  "By lunch, the whole town was at my door.",
+  "The bully held up my empty egg and said, you stole them.",
+  "And behind him, the mayor was already holding the dragon cage."
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "academy",
+   "cam": "wide",
+   "fx": [
+    "sparkle"
+   ],
+   "board": "EGG DAY|AGE 12|ONE EACH",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "hold",
+     "prop": "ball"
+    },
+    "pip": {
+     "at": "l",
+     "expr": "grin",
+     "pose": "hold",
+     "prop": "ball"
+    },
+    "bully": {
+     "at": "r",
+     "expr": "smug",
+     "pose": "hold",
+     "prop": "ball"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 8,
+   "cam": "close",
+   "on": "me",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "12",
+     "color": "#ffd21f",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "push",
+   "on": "pip",
+   "fx": [
+    "flash",
+    "sparkle"
+   ],
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "power",
+     "prop": "",
+     "aura": "blue"
+    }
+   },
+   "stickers": [
+    {
+     "text": "HATCH",
+     "color": "#ffd21f",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "low",
+   "on": "bully",
+   "fx": [
+    "embers",
+    "flash",
+    "zoom"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "power",
+     "prop": "",
+     "aura": "red"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FIRE",
+     "color": "#ff4a3a",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "w": 8,
+   "cam": "close",
+   "on": "bully",
+   "fx": [
+    "embers"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "fist"
+    }
+   }
+  },
+  {
+   "line": 3,
+   "set": "park",
+   "cam": "medium",
+   "on": "pip",
+   "fx": [
+    "snow"
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "dizzy",
+     "pose": "shiver"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ACHOO",
+     "color": "#4ab8ff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "street",
+   "cam": "two",
+   "on": "sis",
+   "with": "pip",
+   "fx": [
+    "hearts"
+   ],
+   "acts": {
+    "sis": {
+     "at": "l",
+     "expr": "love",
+     "pose": "idle",
+     "aura": "pink"
+    },
+    "pip": {
+     "at": "r",
+     "expr": "nervous",
+     "pose": "walk"
+    }
+   }
+  },
+  {
+   "line": 4,
+   "w": 9,
+   "cam": "close",
+   "on": "pip",
+   "fx": [
+    "hearts"
+   ],
+   "acts": {
+    "pip": {
+     "at": "r",
+     "expr": "love",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PURR",
+     "color": "#ff7ab8",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "set": "home",
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "at": "couch",
+     "expr": "bored",
+     "pose": "sit",
+     "prop": "ball"
+    }
+   }
+  },
+  {
+   "line": 5,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "couch",
+     "expr": "sad",
+     "pose": "sit"
+    }
+   },
+   "stickers": [
+    {
+     "text": "1 YEAR",
+     "color": "#ffffff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "set": "school",
+   "cam": "two",
+   "on": "bully",
+   "with": "me",
+   "crowd": {
+    "mood": "laugh"
+   },
+   "acts": {
+    "bully": {
+     "at": [
+      -2.4,
+      -7
+     ],
+     "expr": "grin",
+     "pose": "point",
+     "talk": true
+    },
+    "me": {
+     "at": [
+      2.4,
+      -7
+     ],
+     "expr": "sad",
+     "pose": "hold"
+    }
+   }
+  },
+  {
+   "line": 7,
+   "set": "home",
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night",
+    "shake",
+    "flash"
+   ],
+   "acts": {
+    "me": {
+     "at": "couch",
+     "expr": "shocked",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "CRACK",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "push",
+   "on": "me",
+   "fx": [
+    "night",
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "at": "couch",
+     "expr": "worried",
+     "pose": "hold"
+    }
+   }
+  },
+  {
+   "line": 8,
+   "w": 5,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night",
+    "freeze"
+   ],
+   "acts": {
+    "me": {
+     "at": "couch",
+     "expr": "shocked",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "EMPTY",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "set": "street",
+   "cam": "wide",
+   "fx": [
+    "shake"
+   ],
+   "crowd": {
+    "mood": "scared"
+   },
+   "acts": {
+    "me": {
+     "at": "door",
+     "expr": "shocked",
+     "pose": "run",
+     "prop": ""
+    }
+   }
+  },
+  {
+   "line": 10,
+   "set": "square",
+   "cam": "drone",
+   "fx": [
+    "redalert"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "mayor": {
+     "at": "hall",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "w": 4,
+   "cam": "close",
+   "on": "mayor",
+   "fx": [
+    "redalert"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "hall",
+     "expr": "worried",
+     "pose": "facepalm"
+    }
+   },
+   "stickers": [
+    {
+     "text": "GONE",
+     "color": "#ff4a3a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "two",
+   "on": "bully",
+   "with": "pip",
+   "acts": {
+    "bully": {
+     "at": "l",
+     "expr": "angry",
+     "pose": "power",
+     "aura": ""
+    },
+    "pip": {
+     "at": "r",
+     "expr": "worried",
+     "pose": "shiver",
+     "aura": ""
+    }
+   }
+  },
+  {
+   "line": 11,
+   "w": 6,
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "r",
+     "expr": "cry",
+     "pose": "shrug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NOTHING",
+     "color": "#ffffff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "wide",
+   "fx": [
+    "night"
+   ],
+   "crowd": {
+    "mood": "frozen"
+   },
+   "acts": {
+    "me": {
+     "at": "front",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 12,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night",
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "front",
+     "expr": "worried",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "EXCEPT",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "push",
+   "on": "me",
+   "fx": [
+    "flash",
+    "zoom",
+    "sparkle"
+   ],
+   "acts": {
+    "me": {
+     "at": "front",
+     "expr": "shocked",
+     "pose": "power",
+     "aura": "green"
+    }
+   }
+  },
+  {
+   "line": 14,
+   "set": "street",
+   "cam": "wide",
+   "fx": [
+    "redalert"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "me": {
+     "at": "door",
+     "expr": "worried",
+     "pose": "scared"
+    }
+   }
+  },
+  {
+   "line": 15,
+   "cam": "ots",
+   "on": "bully",
+   "with": "me",
+   "fx": [
+    "embers"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "point",
+     "prop": "ball",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 15,
+   "w": 9,
+   "cam": "close",
+   "on": "bully",
+   "fx": [
+    "zoom",
+    "shake"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "point"
+    }
+   },
+   "stickers": [
+    {
+     "text": "THIEF",
+     "color": "#ff4a3a",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "cam": "medium",
+   "on": "mayor",
+   "fx": [
+    "redalert",
+    "slowpush"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "road",
+     "expr": "smug",
+     "pose": "hold",
+     "prop": "key"
+    }
+   },
+   "props": [
+    {
+     "name": "crate",
+     "at": "road"
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "w": 7,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "shake",
+    "redalert"
+   ],
+   "acts": {
+    "me": {
+     "at": "door",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PART 2",
+     "color": "#ffd21f",
+     "w": 9
+    }
+   ]
+  }
+ ]
+}

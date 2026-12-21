@@ -1,0 +1,487 @@
+{
+ "id": "float-happy",
+ "format": "powers",
+ "title": "In {TOWN}, The Happier You Are, The Higher You Float 🎈",
+ "description": "In {TOWN}, happy people float. I'd never left the ground... until someone asked me to dance at prom.",
+ "tags": [
+  "superpower",
+  "aura",
+  "hero academy",
+  "funny story",
+  "animation",
+  "town rules",
+  "prom",
+  "crush"
+ ],
+ "keys": [
+  "float",
+  "never",
+  "prom",
+  "dance",
+  "pink"
+ ],
+ "lines": [
+  "In {TOWN}, the happier you are, the higher you float.",
+  "Pip floats so much, he wears ankle weights to school.",
+  "Grandma floats every time someone says bingo.",
+  "Me? I have never left the ground. Not once.",
+  "Not on my birthday. Not on snow days.",
+  "The doctor said I'm just a heavy-hearted kid.",
+  "Then came prom night.",
+  "Everyone floated over the dance floor like balloons.",
+  "I stood by the snack table, holding a cup of punch.",
+  "Then the new girl from math class walked over.",
+  "She asked if I wanted to dance.",
+  "My face went red. My shoes started shaking.",
+  "And I shot straight up through the roof.",
+  "Pink sparks everywhere. The whole town saw it.",
+  "The mayor called it the highest float in history.",
+  "I'm still up here. I can't stop smiling.",
+  "How high would you float?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "square",
+   "cam": "wide",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "walk"
+   },
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "grin",
+     "pose": "float",
+     "lift": 3
+    },
+    "me": {
+     "at": "r",
+     "expr": "bored",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 5,
+   "cam": "low",
+   "on": "pip",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "grin",
+     "pose": "arms_up",
+     "lift": 5
+    }
+   },
+   "stickers": [
+    {
+     "text": "UP",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "set": "school",
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "float",
+     "lift": 1.5
+    }
+   }
+  },
+  {
+   "line": 1,
+   "w": 6,
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "crossed",
+     "lift": 1.5
+    }
+   },
+   "stickers": [
+    {
+     "text": "10 KG",
+     "color": "#ffffff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "set": "home",
+   "cam": "medium",
+   "on": "grandma",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "grandma": {
+     "at": "c",
+     "expr": "love",
+     "pose": "arms_up",
+     "lift": 3
+    }
+   },
+   "stickers": [
+    {
+     "text": "BINGO",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "bored",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 3,
+   "w": 4,
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "sad",
+     "pose": "jump"
+    }
+   },
+   "stickers": [
+    {
+     "text": "0 CM",
+     "color": "#ffffff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "table",
+     "expr": "bored",
+     "pose": "idle",
+     "prop": "cake"
+    }
+   }
+  },
+  {
+   "line": 4,
+   "w": 4,
+   "set": "park",
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "snow"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sad",
+     "pose": "shiver",
+     "prop": ""
+    }
+   }
+  },
+  {
+   "line": 5,
+   "set": "academy",
+   "cam": "two",
+   "on": "teacher",
+   "with": "me",
+   "board": "CHECKUP|FLOAT TEST|RESULT: 0",
+   "acts": {
+    "teacher": {
+     "at": "l",
+     "expr": "suspicious",
+     "pose": "hold",
+     "prop": "clipboard",
+     "talk": true
+    },
+    "me": {
+     "at": "r",
+     "expr": "sad",
+     "pose": "power",
+     "aura": "white"
+    }
+   }
+  },
+  {
+   "line": 6,
+   "set": "prom",
+   "cam": "drone",
+   "fx": [
+    "sparkle"
+   ],
+   "board": "PROM NIGHT",
+   "crowd": {
+    "mood": "dance"
+   },
+   "acts": {
+    "me": {
+     "at": "front",
+     "expr": "nervous",
+     "pose": "idle",
+     "aura": ""
+    }
+   }
+  },
+  {
+   "line": 7,
+   "cam": "wide",
+   "fx": [
+    "confetti"
+   ],
+   "crowd": {
+    "mood": "dance",
+    "expr": "love"
+   },
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "dance",
+     "lift": 3
+    }
+   }
+  },
+  {
+   "line": 8,
+   "cam": "medium",
+   "on": "me",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "far_r",
+     "expr": "bored",
+     "pose": "hold",
+     "prop": "cup"
+    }
+   }
+  },
+  {
+   "line": 9,
+   "cam": "pov",
+   "on": "me",
+   "with": "pip",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "me": {
+     "at": "far_r",
+     "expr": "shocked",
+     "pose": "hold"
+    },
+    "pip": {
+     "at": "far_l",
+     "expr": "wink",
+     "pose": "point",
+     "lift": 0
+    }
+   }
+  },
+  {
+   "line": 10,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "hearts",
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "far_r",
+     "expr": "love",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 11,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "hearts"
+   ],
+   "acts": {
+    "me": {
+     "at": "far_r",
+     "expr": "nervous",
+     "pose": "shiver"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BLUSH",
+     "color": "#ff6fb5",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "w": 5,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "me": {
+     "at": "far_r",
+     "expr": "nervous",
+     "pose": "shiver",
+     "prop": ""
+    }
+   }
+  },
+  {
+   "line": 12,
+   "cam": "low",
+   "on": "me",
+   "fx": [
+    "flash",
+    "zoom",
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "love",
+     "pose": "arms_up",
+     "aura": "pink",
+     "lift": 6,
+     "grow": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "WHOOSH",
+     "color": "#ff6fb5",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "set": "square",
+   "cam": "drone",
+   "fx": [
+    "sparkle",
+    "hearts",
+    "night"
+   ],
+   "crowd": {
+    "mood": "shocked",
+    "expr": "awe"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "love",
+     "pose": "float",
+     "lift": 14
+    }
+   }
+  },
+  {
+   "line": 14,
+   "cam": "medium",
+   "on": "mayor",
+   "fx": [
+    "night"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "mayor": {
+     "at": "front",
+     "expr": "awe",
+     "pose": "point",
+     "prop": "megaphone",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "RECORD",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "sparkle",
+    "night"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "love",
+     "pose": "float",
+     "lift": 14
+    }
+   }
+  },
+  {
+   "line": 16,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "hearts",
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "float",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

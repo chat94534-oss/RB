@@ -1,0 +1,569 @@
+{
+ "id": "pwb-sword-fountain",
+ "format": "powers",
+ "title": "In {TOWN}, Whoever Pulls The Sword Out Of The Fountain Is The Hero ⚔️",
+ "description": "In {TOWN}, a sword has been stuck in the fountain for 300 years. I pulled it out by accident.",
+ "tags": [
+  "fantasy",
+  "sword",
+  "hero",
+  "powers",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "sword",
+  "300 years",
+  "hero",
+  "won't let go",
+  "three weeks"
+ ],
+ "lines": [
+  "In {TOWN}, there's a sword stuck in the fountain, and whoever pulls it out becomes the hero.",
+  "It's been stuck for 300 years.",
+  "The bully tried every day for a year. Nothing.",
+  "The cop tried with his car. The car broke.",
+  "Even the mayor tried, and his hat flew off.",
+  "Yesterday, I was tired, so I leaned on it to tie my shoe.",
+  "And it slid right out.",
+  "Gold light shot into the sky.",
+  "The sword said, finally. Someone who isn't showing off.",
+  "The whole town cheered. The bully dropped his ice cream.",
+  "There's just one problem.",
+  "It won't let go of me.",
+  "I've been holding it for three weeks.",
+  "I sleep with it. I shower with it. I eat cereal with it.",
+  "Pip has to open every door for me.",
+  "Would you still pull it out?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "square",
+   "cam": "wide",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "stickers": [
+    {
+     "text": "SWORD",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 10,
+   "cam": "close",
+   "on": "me",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "HERO",
+     "color": "#ffd21f",
+     "w": 15
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "push",
+   "on": "grandma",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "grandma": {
+     "at": "front",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "300",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "bully",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "bully": {
+     "at": "fountain",
+     "expr": "angry",
+     "pose": "power",
+     "aura": "red"
+    }
+   }
+  },
+  {
+   "line": 2,
+   "w": 7,
+   "cam": "close",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "fountain",
+     "expr": "cry",
+     "pose": "fall"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NOTHING",
+     "color": "#ffffff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "set": "street",
+   "cam": "medium",
+   "on": "cop",
+   "acts": {
+    "cop": {
+     "at": "car",
+     "expr": "proud",
+     "pose": "point"
+    }
+   }
+  },
+  {
+   "line": 3,
+   "w": 6,
+   "cam": "wide",
+   "fx": [
+    "shake",
+    "flash"
+   ],
+   "acts": {
+    "cop": {
+     "at": "car",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "CRUNCH",
+     "color": "#ff4a3a",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "square",
+   "cam": "medium",
+   "on": "mayor",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "fountain",
+     "expr": "angry",
+     "pose": "power"
+    }
+   }
+  },
+  {
+   "line": 4,
+   "w": 6,
+   "cam": "close",
+   "on": "mayor",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "fountain",
+     "expr": "shocked",
+     "pose": "fall"
+    }
+   },
+   "stickers": [
+    {
+     "text": "POP",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "wide",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "fountain",
+     "expr": "sleepy",
+     "pose": "walk"
+    }
+   }
+  },
+  {
+   "line": 5,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "fountain",
+     "expr": "bored",
+     "pose": "sit"
+    }
+   },
+   "stickers": [
+    {
+     "text": "TIRED",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "push",
+   "on": "me",
+   "fx": [
+    "freeze",
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "at": "fountain",
+     "expr": "shocked",
+     "pose": "hold",
+     "prop": "sword"
+    }
+   }
+  },
+  {
+   "line": 7,
+   "cam": "crane",
+   "on": "me",
+   "fx": [
+    "flash",
+    "zoom",
+    "sparkle",
+    "shake"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "me": {
+     "at": "fountain",
+     "expr": "awe",
+     "pose": "arms_up",
+     "aura": "gold",
+     "grow": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "WHOA",
+     "color": "#ffd21f",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "me": {
+     "at": "fountain",
+     "expr": "shocked",
+     "pose": "hold"
+    }
+   }
+  },
+  {
+   "line": 8,
+   "w": 3,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "me": {
+     "at": "fountain",
+     "expr": "grin",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FINALLY",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "drone",
+   "fx": [
+    "confetti",
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "me": {
+     "at": "fountain",
+     "expr": "proud",
+     "pose": "power"
+    }
+   }
+  },
+  {
+   "line": 9,
+   "w": 5,
+   "cam": "close",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "idle",
+     "prop": "icecream",
+     "aura": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "PLOP",
+     "color": "#ffffff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "set": "street",
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "hold",
+     "aura": ""
+    }
+   }
+  },
+  {
+   "line": 11,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "worried",
+     "pose": "shrug"
+    }
+   }
+  },
+  {
+   "line": 11,
+   "w": 3,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "STUCK",
+     "color": "#ff4a3a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "set": "school",
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "desk2",
+     "expr": "bored",
+     "pose": "sit"
+    }
+   }
+  },
+  {
+   "line": 12,
+   "w": 5,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "desk2",
+     "expr": "sad",
+     "pose": "sit"
+    }
+   },
+   "stickers": [
+    {
+     "text": "3 WEEKS",
+     "color": "#ff4a3a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "set": "home",
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "at": "couch",
+     "expr": "sleepy",
+     "pose": "sit"
+    }
+   }
+  },
+  {
+   "line": 13,
+   "w": 8,
+   "cam": "two",
+   "on": "me",
+   "with": "mom",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "bored",
+     "pose": "hold"
+    },
+    "mom": {
+     "at": "r",
+     "expr": "worried",
+     "pose": "hold",
+     "prop": "cup"
+    }
+   },
+   "stickers": [
+    {
+     "text": "CEREAL",
+     "color": "#ffd21f",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "set": "street",
+   "cam": "two",
+   "on": "pip",
+   "with": "me",
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "bored",
+     "pose": "point"
+    },
+    "me": {
+     "at": "r",
+     "expr": "nervous",
+     "pose": "hold"
+    }
+   }
+  },
+  {
+   "line": 14,
+   "w": 4,
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "door",
+     "expr": "sad",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "DOOR",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "set": "street",
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "hold",
+     "aura": "gold",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

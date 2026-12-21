@@ -1,0 +1,504 @@
+{
+ "id": "mxb-screen-time-sign",
+ "format": "rule",
+ "title": "In {TOWN}, Everyone Can See Your Screen Time 📱",
+ "description": "In {TOWN}, everyone can see your screen time. Mom offered $100 to whoever got lowest. Then Dad came out of the garage.",
+ "tags": [
+  "town rules",
+  "screen time",
+  "phone",
+  "funny story",
+  "animation"
+ ],
+ "keys": [
+  "screen",
+  "time",
+  "zero",
+  "eleven",
+  "six",
+  "hundred",
+  "dollars",
+  "two",
+  "one",
+  "fourteen",
+  "books"
+ ],
+ "lines": [
+  "In {TOWN}, your screen time floats above your head.",
+  "Everybody can see it. All day.",
+  "Grandma's is zero. She thinks phones are tiny TVs.",
+  "Pip's is eleven hours. He had to buy a taller door.",
+  "Mine was six, so my mom made a rule.",
+  "Whoever in this house has the lowest number by Sunday gets a hundred dollars.",
+  "I put my phone in the fridge. Sis buried hers in the yard.",
+  "My sister read actual books.",
+  "On Sunday, we lined up for the money.",
+  "Me, two hours. Sis, one hour.",
+  "Then Dad came out of the garage, where he'd been hiding all week.",
+  "Fourteen hours.",
+  "Mom took the hundred dollars back.",
+  "And she banned his phone for a month.",
+  "Now he's hooked on my sister's books.",
+  "Would you last one day at zero?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "square",
+   "cam": "wide",
+   "crowd": {
+    "mood": "walk",
+    "prop": "phone"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "prop": "phone",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "9H",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 4,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "expr": "nervous"
+    }
+   },
+   "stickers": [
+    {
+     "text": "6H",
+     "color": "#ff5a4a",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "drone",
+   "crowd": {
+    "mood": "watch",
+    "prop": "phone",
+    "expr": "suspicious"
+   },
+   "stickers": [
+    {
+     "text": "ALL DAY",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "set": "home",
+   "cam": "medium",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "couch",
+     "pose": "sit",
+     "expr": "smile"
+    }
+   },
+   "stickers": [
+    {
+     "text": "0H",
+     "color": "#7cf08a",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "w": 4,
+   "cam": "close",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "couch",
+     "pose": "sit",
+     "prop": "phone",
+     "expr": "suspicious"
+    }
+   },
+   "stickers": [
+    {
+     "text": "TINY TV",
+     "color": "#ffffff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "set": "street",
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "c",
+     "prop": "phone",
+     "pose": "hold",
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "11H",
+     "color": "#ff5a4a",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "w": 5,
+   "cam": "low",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "door",
+     "pose": "bow",
+     "expr": "nervous"
+    }
+   },
+   "stickers": [
+    {
+     "text": "DOOR",
+     "color": "#ffffff",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "home",
+   "cam": "two",
+   "on": "mom",
+   "with": "me",
+   "acts": {
+    "mom": {
+     "at": "r",
+     "expr": "angry",
+     "pose": "point",
+     "talk": true
+    },
+    "me": {
+     "at": "l",
+     "expr": "nervous",
+     "prop": "phone"
+    }
+   },
+   "stickers": [
+    {
+     "text": "6H",
+     "color": "#ff5a4a",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "close",
+   "on": "mom",
+   "acts": {
+    "mom": {
+     "expr": "proud",
+     "talk": true,
+     "prop": "money",
+     "pose": "hold"
+    }
+   }
+  },
+  {
+   "line": 5,
+   "w": 9,
+   "cam": "wide",
+   "acts": {
+    "mom": {
+     "at": "c",
+     "prop": "money",
+     "pose": "arms_up",
+     "expr": "smug"
+    },
+    "sis": {
+     "at": "l",
+     "expr": "awe"
+    },
+    "me": {
+     "at": "r",
+     "expr": "awe",
+     "prop": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "$100",
+     "color": "#7cf08a",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "kitchen",
+     "prop": "phone",
+     "pose": "sneak",
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FRIDGE",
+     "color": "#5fe0ff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "w": 7,
+   "cam": "medium",
+   "on": "sis",
+   "acts": {
+    "sis": {
+     "at": "door",
+     "prop": "shovel",
+     "pose": "hold",
+     "expr": "smug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BURIED",
+     "color": "#ffffff",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "close",
+   "on": "sis",
+   "acts": {
+    "sis": {
+     "at": "couch",
+     "pose": "sit",
+     "prop": "book",
+     "expr": "proud"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BOOKS",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "wide",
+   "acts": {
+    "mom": {
+     "at": "c",
+     "prop": "money",
+     "pose": "hold",
+     "expr": "neutral"
+    },
+    "me": {
+     "at": "l",
+     "expr": "proud",
+     "prop": ""
+    },
+    "sis": {
+     "at": "r",
+     "expr": "smug",
+     "prop": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "SUNDAY",
+     "color": "#ffffff",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "proud",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "2H",
+     "color": "#7cf08a",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "w": 3,
+   "cam": "close",
+   "on": "sis",
+   "acts": {
+    "sis": {
+     "at": "r",
+     "expr": "smug",
+     "pose": "crossed"
+    }
+   },
+   "stickers": [
+    {
+     "text": "1H",
+     "color": "#7cf08a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "medium",
+   "on": "dad",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "dad": {
+     "at": "door",
+     "pose": "walk",
+     "expr": "nervous",
+     "prop": "phone"
+    }
+   }
+  },
+  {
+   "line": 11,
+   "cam": "push",
+   "on": "dad",
+   "fx": [
+    "shake",
+    "zoom",
+    "redalert"
+   ],
+   "acts": {
+    "dad": {
+     "at": "c",
+     "expr": "shocked",
+     "prop": "phone"
+    }
+   },
+   "stickers": [
+    {
+     "text": "14H",
+     "color": "#ff5a4a",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "two",
+   "on": "mom",
+   "with": "dad",
+   "acts": {
+    "mom": {
+     "at": "r",
+     "expr": "angry",
+     "prop": "money",
+     "pose": "point"
+    },
+    "dad": {
+     "at": "l",
+     "expr": "nervous",
+     "prop": ""
+    }
+   }
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "dad",
+   "acts": {
+    "dad": {
+     "expr": "cry",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "1 MONTH",
+     "color": "#ff5a4a",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "medium",
+   "on": "dad",
+   "fx": [
+    "hearts"
+   ],
+   "acts": {
+    "dad": {
+     "at": "couch",
+     "pose": "sit",
+     "prop": "book",
+     "expr": "love"
+    }
+   },
+   "stickers": [
+    {
+     "text": "HOOKED",
+     "color": "#ffd21f",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "wink",
+     "talk": true,
+     "prop": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "0H?",
+     "color": "#7cf08a",
+     "w": 6
+    }
+   ]
+  }
+ ]
+}

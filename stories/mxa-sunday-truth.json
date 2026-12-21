@@ -1,0 +1,472 @@
+{
+ "id": "mxa-sunday-truth",
+ "format": "rule",
+ "title": "In {TOWN}, Nobody Can Lie At Sunday Dinner 🍝",
+ "description": "In {TOWN}, nobody can lie from six to seven on Sunday. My family's secrets came out.",
+ "tags": [
+  "family dinner",
+  "truth",
+  "funny story",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "six",
+  "seven",
+  "Sunday",
+  "lie",
+  "truth",
+  "cake",
+  "TV"
+ ],
+ "lines": [
+  "In {TOWN}, from six to seven on Sunday night, nobody can lie.",
+  "So every family eats dinner together, and it gets messy.",
+  "Last Sunday, my mom asked one simple question.",
+  "Who ate the birthday cake?",
+  "My dad opened his mouth, and the truth just fell out.",
+  "I did. All of it. At three in the morning.",
+  "My sister said, I failed my math test. On purpose.",
+  "My grandma said, I'm not eighty. I'm ninety-two.",
+  "Then everyone looked at me.",
+  "I had a secret too. A huge one.",
+  "The clock said six fifty-nine.",
+  "I held my breath for sixty seconds.",
+  "Seven o'clock. I was free.",
+  "Then my mom smiled and said, that clock is an hour slow.",
+  "And I told them I broke the TV.",
+  "What would YOU confess at dinner?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "home",
+   "cam": "wide",
+   "acts": {
+    "mom": {
+     "at": "table",
+     "pose": "sit",
+     "expr": "smile"
+    },
+    "dad": {
+     "at": [
+      -1,
+      1
+     ],
+     "pose": "sit",
+     "expr": "nervous"
+    },
+    "me": {
+     "at": [
+      5,
+      1
+     ],
+     "pose": "sit",
+     "expr": "neutral"
+    }
+   },
+   "stickers": [
+    {
+     "text": "6-7 PM",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 10,
+   "cam": "close",
+   "on": "dad",
+   "acts": {
+    "dad": {
+     "at": [
+      -1,
+      1
+     ],
+     "pose": "sit",
+     "expr": "worried"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NO LIES",
+     "color": "#ff5a4a",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "drone",
+   "acts": {
+    "mom": {
+     "at": "table"
+    },
+    "dad": {
+     "at": [
+      -1,
+      1
+     ]
+    },
+    "me": {
+     "at": [
+      5,
+      1
+     ]
+    },
+    "sis": {
+     "at": [
+      2,
+      3
+     ],
+     "pose": "sit",
+     "expr": "bored"
+    },
+    "grandma": {
+     "at": [
+      -1,
+      -3
+     ],
+     "pose": "sit",
+     "expr": "smile"
+    }
+   },
+   "props": [
+    {
+     "name": "pizza",
+     "at": [
+      2,
+      -1
+     ],
+     "scale": 1.5
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "mom",
+   "acts": {
+    "mom": {
+     "at": "table",
+     "pose": "point",
+     "expr": "suspicious",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 3,
+   "cam": "close",
+   "on": "mom",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "mom": {
+     "at": "table",
+     "pose": "crossed",
+     "expr": "suspicious",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "CAKE?",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "close",
+   "on": "dad",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "dad": {
+     "at": [
+      -1,
+      1
+     ],
+     "pose": "sit",
+     "expr": "nervous",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 5,
+   "cam": "two",
+   "on": "dad",
+   "with": "mom",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "dad": {
+     "at": [
+      -1,
+      1
+     ],
+     "pose": "facepalm",
+     "expr": "cry",
+     "talk": true
+    },
+    "mom": {
+     "at": "table",
+     "pose": "crossed",
+     "expr": "angry"
+    }
+   },
+   "stickers": [
+    {
+     "text": "3 AM",
+     "color": "#ff5a4a",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "close",
+   "on": "sis",
+   "acts": {
+    "sis": {
+     "at": [
+      2,
+      3
+     ],
+     "pose": "shrug",
+     "expr": "nervous",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "F",
+     "color": "#ff5a4a",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "close",
+   "on": "grandma",
+   "fx": [
+    "flash"
+   ],
+   "acts": {
+    "grandma": {
+     "at": [
+      -1,
+      -3
+     ],
+     "pose": "crossed",
+     "expr": "smug",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "92",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "pov",
+   "on": "mom",
+   "acts": {
+    "mom": {
+     "at": "table",
+     "pose": "sit",
+     "expr": "suspicious",
+     "face": "cam"
+    },
+    "dad": {
+     "at": [
+      -1,
+      1
+     ],
+     "face": "cam",
+     "expr": "suspicious"
+    }
+   }
+  },
+  {
+   "line": 9,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "at": [
+      5,
+      1
+     ],
+     "pose": "sit",
+     "expr": "nervous"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SECRET",
+     "color": "#ff5a4a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": [
+      5,
+      1
+     ],
+     "pose": "hold",
+     "prop": "clock",
+     "expr": "worried"
+    }
+   },
+   "stickers": [
+    {
+     "text": "6:59",
+     "color": "#ffffff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "freeze"
+   ],
+   "acts": {
+    "me": {
+     "at": [
+      5,
+      1
+     ],
+     "pose": "sit",
+     "expr": "dizzy"
+    }
+   },
+   "stickers": [
+    {
+     "text": "60 SEC",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "confetti"
+   ],
+   "acts": {
+    "me": {
+     "at": [
+      5,
+      1
+     ],
+     "pose": "arms_up",
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "7:00",
+     "color": "#7ce06a",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "mom",
+   "acts": {
+    "mom": {
+     "at": "table",
+     "pose": "point",
+     "expr": "wink",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "SLOW",
+     "color": "#ff5a4a",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "two",
+   "on": "me",
+   "with": "dad",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "me": {
+     "at": [
+      5,
+      1
+     ],
+     "pose": "facepalm",
+     "expr": "cry",
+     "talk": true
+    },
+    "dad": {
+     "at": [
+      -1,
+      1
+     ],
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "TV",
+     "color": "#ff5a4a",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": [
+      5,
+      1
+     ],
+     "pose": "shrug",
+     "expr": "wink",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

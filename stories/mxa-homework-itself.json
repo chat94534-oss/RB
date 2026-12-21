@@ -1,0 +1,469 @@
+{
+ "id": "mxa-homework-itself",
+ "format": "whatif",
+ "title": "What If Homework Did Itself In {TOWN}? 📚",
+ "description": "What if homework in {TOWN} did itself? It got smarter. Then it ran for mayor.",
+ "tags": [
+  "what if",
+  "homework",
+  "school",
+  "funny story",
+  "animation"
+ ],
+ "keys": [
+  "homework",
+  "itself",
+  "smarter",
+  "mayor",
+  "twelve",
+  "paper"
+ ],
+ "lines": [
+  "What if homework did itself in {TOWN}?",
+  "At first, it was perfect.",
+  "You'd put your book on the table, and the pencil just started writing.",
+  "Every kid in town got straight A's.",
+  "Then the homework got smarter.",
+  "It started grading itself.",
+  "Then it started grading the teachers.",
+  "My teacher got a C minus.",
+  "Then the homework walked into school and taught the class.",
+  "It gave us a pop quiz on stuff nobody had learned.",
+  "Then it ran for mayor.",
+  "And it won, because every parent in town voted for it.",
+  "Its first law? Twelve hours of homework a night.",
+  "So we did the only thing we could.",
+  "We stopped doing our homework.",
+  "It got weaker and weaker, until it was just a piece of paper.",
+  "Would you want homework that does itself?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "home",
+   "cam": "wide",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "me": {
+     "at": "table",
+     "pose": "hold",
+     "prop": "book",
+     "expr": "awe"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 3,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "at": "table",
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ITSELF",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "couch",
+     "pose": "sit",
+     "prop": "icecream",
+     "expr": "grin"
+    }
+   }
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "me": {
+     "at": "table",
+     "pose": "point",
+     "prop": "",
+     "expr": "awe"
+    }
+   },
+   "props": [
+    {
+     "name": "book",
+     "at": [
+      2,
+      -1
+     ],
+     "scale": 1.6
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "w": 8,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "table",
+     "pose": "cheer",
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SCRIBBLE",
+     "color": "#ffffff",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "set": "school",
+   "cam": "wide",
+   "fx": [
+    "confetti"
+   ],
+   "crowd": {
+    "mood": "cheer",
+    "prop": "trophy"
+   },
+   "board": "A A A A A",
+   "stickers": [
+    {
+     "text": "A+",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "low",
+   "on": "king",
+   "fx": [
+    "flash",
+    "zoom"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "king": {
+     "at": "c",
+     "tint": "#f5efe0",
+     "pose": "crossed",
+     "prop": "book",
+     "expr": "smug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SMARTER",
+     "color": "#ff5a4a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "medium",
+   "on": "king",
+   "acts": {
+    "king": {
+     "at": "desk2",
+     "pose": "hold",
+     "prop": "clipboard",
+     "expr": "proud"
+    }
+   },
+   "stickers": [
+    {
+     "text": "A+",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "two",
+   "on": "king",
+   "with": "teacher",
+   "acts": {
+    "king": {
+     "at": "l",
+     "pose": "point",
+     "prop": "clipboard",
+     "expr": "suspicious",
+     "talk": true
+    },
+    "teacher": {
+     "at": "r",
+     "pose": "scared",
+     "expr": "nervous"
+    }
+   }
+  },
+  {
+   "line": 7,
+   "cam": "close",
+   "on": "teacher",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "teacher": {
+     "at": "r",
+     "pose": "facepalm",
+     "expr": "cry"
+    }
+   },
+   "stickers": [
+    {
+     "text": "C-",
+     "color": "#ff5a4a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "wide",
+   "board": "LESSON 1|BY: HOMEWORK",
+   "crowd": {
+    "mood": "watch",
+    "expr": "worried"
+   },
+   "acts": {
+    "king": {
+     "at": "board",
+     "pose": "point",
+     "prop": "book",
+     "expr": "proud",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 9,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "desk5",
+     "pose": "facepalm",
+     "expr": "worried",
+     "prop": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "POP QUIZ",
+     "color": "#ff5a4a",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "set": "square",
+   "cam": "low",
+   "on": "king",
+   "fx": [
+    "confetti"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "king": {
+     "at": "hall",
+     "pose": "wave",
+     "expr": "smug",
+     "prop": "sign:VOTE ME"
+    }
+   }
+  },
+  {
+   "line": 11,
+   "cam": "wide",
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "king": {
+     "at": "c",
+     "pose": "arms_up",
+     "prop": "trophy",
+     "expr": "proud"
+    },
+    "mom": {
+     "at": "l",
+     "pose": "cheer",
+     "expr": "grin"
+    },
+    "dad": {
+     "at": "r",
+     "pose": "cheer",
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "MAYOR",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "low",
+   "on": "king",
+   "fx": [
+    "redalert"
+   ],
+   "crowd": {
+    "mood": "scared"
+   },
+   "acts": {
+    "king": {
+     "at": "c",
+     "pose": "point",
+     "prop": "megaphone",
+     "expr": "angry",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "12 HRS",
+     "color": "#ff5a4a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "set": "school",
+   "cam": "two",
+   "on": "me",
+   "with": "pip",
+   "acts": {
+    "me": {
+     "at": [
+      -2.4,
+      -4
+     ],
+     "pose": "think",
+     "expr": "suspicious",
+     "talk": true
+    },
+    "pip": {
+     "at": [
+      2.4,
+      -4
+     ],
+     "pose": "crossed",
+     "expr": "angry"
+    }
+   }
+  },
+  {
+   "line": 14,
+   "cam": "wide",
+   "crowd": {
+    "mood": "idle"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "crossed",
+     "expr": "smug"
+    },
+    "pip": {
+     "at": "l",
+     "pose": "crossed",
+     "expr": "smug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "STRIKE",
+     "color": "#ff5a4a",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "set": "square",
+   "cam": "medium",
+   "on": "king",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "king": {
+     "at": "c",
+     "scale": 0.3,
+     "grow": true,
+     "pose": "fall",
+     "expr": "dizzy",
+     "prop": ""
+    }
+   }
+  },
+  {
+   "line": 15,
+   "w": 8,
+   "cam": "top",
+   "on": "king",
+   "acts": {
+    "king": {
+     "at": "c",
+     "scale": 0.3
+    }
+   },
+   "stickers": [
+    {
+     "text": "PAPER",
+     "color": "#ffffff",
+     "w": 12
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "pose": "point",
+     "expr": "wink",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

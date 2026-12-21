@@ -1,0 +1,481 @@
+{
+ "id": "loud-power",
+ "format": "powers",
+ "title": "In {TOWN}, Your Power Is As Strong As Your Voice Is Loud 📢",
+ "description": "In {TOWN}, the louder you are, the stronger your power. I'm the quietest kid in school.",
+ "tags": [
+  "superpower",
+  "aura",
+  "hero academy",
+  "funny story",
+  "animation",
+  "town rules",
+  "school dance",
+  "crush"
+ ],
+ "keys": [
+  "loud",
+  "quietest",
+  "yelled",
+  "green",
+  "cool"
+ ],
+ "lines": [
+  "In {TOWN}, your power is only as strong as your voice is loud.",
+  "Pip yells so loud, his aura blows leaves off the trees.",
+  "The bully's battle cry cracks windows.",
+  "I'm the quietest kid in school. I even whisper my own name.",
+  "My aura is about as strong as a candle.",
+  "At the academy, they made me sit in the library.",
+  "Then, at the spring dance, the speakers blew up.",
+  "Sparks flew everywhere, and the lights went out.",
+  "Pip was standing right under the falling banner.",
+  "I opened my mouth and, for the first time ever, I yelled.",
+  "Pip! Move!",
+  "My aura blasted out bright green, so loud it shook the whole hall.",
+  "The banner flew off like paper.",
+  "Everyone stared at me.",
+  "Then the quiet girl from the library walked over, blushing.",
+  "She whispered, that was really cool.",
+  "I whispered back, thanks. Who's the loudest person you know?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "academy",
+   "cam": "wide",
+   "fx": [
+    "embers"
+   ],
+   "board": "LOUDER =|STRONGER",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "angry",
+     "pose": "power",
+     "prop": "megaphone",
+     "aura": "blue",
+     "talk": true
+    },
+    "me": {
+     "at": "r",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 9,
+   "cam": "close",
+   "on": "pip",
+   "fx": [
+    "shake",
+    "zoom"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "angry",
+     "pose": "power",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "LOUD",
+     "color": "#5fd0ff",
+     "w": 12
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "set": "park",
+   "cam": "wide",
+   "fx": [
+    "shake",
+    "embers"
+   ],
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "arms_up",
+     "prop": "",
+     "talk": true
+    }
+   },
+   "props": [
+    {
+     "name": "tree",
+     "at": [
+      -5,
+      -5
+     ],
+     "scale": 1.3
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "set": "school",
+   "cam": "low",
+   "on": "bully",
+   "fx": [
+    "shake",
+    "flash",
+    "embers"
+   ],
+   "crowd": {
+    "mood": "scared"
+   },
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "fist",
+     "aura": "red",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "CRACK",
+     "color": "#ff4a3a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "desk2",
+     "expr": "nervous",
+     "pose": "sit",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 3,
+   "w": 6,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "desk2",
+     "expr": "nervous",
+     "pose": "sit"
+    }
+   },
+   "stickers": [
+    {
+     "text": "psst",
+     "color": "#ffffff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "academy",
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sad",
+     "pose": "power",
+     "aura": "white"
+    }
+   },
+   "stickers": [
+    {
+     "text": "TINY",
+     "color": "#ffffff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "set": "school",
+   "cam": "wide",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "desk6",
+     "expr": "bored",
+     "pose": "sit",
+     "prop": "book",
+     "aura": ""
+    }
+   }
+  },
+  {
+   "line": 6,
+   "set": "prom",
+   "cam": "wide",
+   "fx": [
+    "confetti"
+   ],
+   "board": "SPRING DANCE",
+   "crowd": {
+    "mood": "dance"
+   },
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "dance"
+    },
+    "me": {
+     "at": "far_r",
+     "expr": "nervous",
+     "pose": "idle",
+     "prop": "cup"
+    }
+   }
+  },
+  {
+   "line": 6,
+   "w": 6,
+   "cam": "low",
+   "fx": [
+    "flash",
+    "shake"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "stickers": [
+    {
+     "text": "BANG",
+     "color": "#ff4a3a",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "wide",
+   "fx": [
+    "night",
+    "embers",
+    "redalert"
+   ],
+   "crowd": {
+    "mood": "scared"
+   },
+   "acts": {
+    "pip": {
+     "at": "stage",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 8,
+   "cam": "top",
+   "on": "pip",
+   "fx": [
+    "night",
+    "redalert"
+   ],
+   "acts": {
+    "pip": {
+     "at": "stage",
+     "expr": "worried",
+     "pose": "scared"
+    }
+   }
+  },
+  {
+   "line": 9,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night",
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "at": "far_r",
+     "expr": "angry",
+     "pose": "idle",
+     "prop": ""
+    }
+   }
+  },
+  {
+   "line": 10,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "night",
+    "shake",
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "at": "far_r",
+     "expr": "angry",
+     "pose": "power",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "MOVE!",
+     "color": "#ff4a3a",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "crane",
+   "on": "me",
+   "fx": [
+    "flash",
+    "zoom",
+    "sparkle",
+    "shake"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "power",
+     "aura": "green",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "GREEN",
+     "color": "#5fe08a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "wide",
+   "fx": [
+    "shake",
+    "confetti"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "arms_up"
+    },
+    "pip": {
+     "at": "stage",
+     "expr": "dizzy",
+     "pose": "fall"
+    }
+   }
+  },
+  {
+   "line": 13,
+   "cam": "medium",
+   "crowd": {
+    "mood": "frozen",
+    "expr": "awe"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "idle",
+     "aura": ""
+    }
+   }
+  },
+  {
+   "line": 14,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "hearts"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "love",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 15,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "hearts",
+    "sparkle"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "love",
+     "pose": "shrug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "COOL",
+     "color": "#ff6fb5",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "hearts"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

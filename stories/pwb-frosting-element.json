@@ -1,0 +1,592 @@
+{
+ "id": "pwb-frosting-element",
+ "format": "powers",
+ "title": "In {TOWN}, The First Thing You Touch At 13 Is Your Element 🎂",
+ "description": "In {TOWN}, the first thing you touch on your 13th birthday becomes your element. Mine was cake frosting.",
+ "tags": [
+  "superpower",
+  "elements",
+  "powers",
+  "funny story",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "element",
+  "water",
+  "fire",
+  "frosting",
+  "13th"
+ ],
+ "lines": [
+  "In {TOWN}, your element is the first thing you touch on your 13th birthday.",
+  "Pip touched the pond and got water.",
+  "The bully grabbed a candle on purpose. Fire, obviously.",
+  "My sister touched a feather, and now she flies to school.",
+  "So I planned my birthday perfectly.",
+  "I'd wake up and grab the lightning rod on the roof.",
+  "But my mom woke me up first... with a birthday cake.",
+  "My hand landed right in the frosting.",
+  "My element is frosting.",
+  "At the academy trial, the bully set the whole hall on fire.",
+  "Pip's water just turned into steam.",
+  "Everyone ran for the door, but the flames blocked it.",
+  "So I did the only thing I could.",
+  "I frosted the fire.",
+  "A pink wave of frosting buried every flame in the building.",
+  "Now the bully touches my cake every birthday, just in case.",
+  "So what would you touch first?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "academy",
+   "cam": "wide",
+   "fx": [
+    "embers"
+   ],
+   "board": "ELEMENTS|WATER  FIRE  WIND|???",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "idle",
+     "prop": "cake"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 9,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "hold",
+     "prop": "cake"
+    }
+   },
+   "stickers": [
+    {
+     "text": "13",
+     "color": "#ffd21f",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "set": "park",
+   "cam": "medium",
+   "on": "pip",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "pip": {
+     "at": "pond",
+     "expr": "grin",
+     "pose": "power",
+     "aura": "blue"
+    }
+   },
+   "stickers": [
+    {
+     "text": "WATER",
+     "color": "#4ab8ff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "set": "academy",
+   "cam": "low",
+   "on": "bully",
+   "fx": [
+    "embers"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "power",
+     "aura": "red",
+     "prop": ""
+    }
+   }
+  },
+  {
+   "line": 2,
+   "w": 6,
+   "cam": "close",
+   "on": "bully",
+   "fx": [
+    "embers",
+    "zoom"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "fist"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FIRE",
+     "color": "#ff4a3a",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "set": "street",
+   "cam": "wide",
+   "on": "sis",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "sis": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "float",
+     "aura": "white"
+    }
+   }
+  },
+  {
+   "line": 3,
+   "w": 6,
+   "cam": "close",
+   "on": "sis",
+   "acts": {
+    "sis": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "float"
+    }
+   },
+   "stickers": [
+    {
+     "text": "WIND",
+     "color": "#ffffff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "home",
+   "cam": "medium",
+   "on": "me",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "table",
+     "expr": "smug",
+     "pose": "think",
+     "prop": "clipboard"
+    }
+   }
+  },
+  {
+   "line": 5,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "at": "table",
+     "expr": "grin",
+     "pose": "point",
+     "prop": "clipboard"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ZAP",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "two",
+   "on": "mom",
+   "with": "me",
+   "acts": {
+    "mom": {
+     "at": "l",
+     "expr": "grin",
+     "pose": "hold",
+     "prop": "cake",
+     "talk": true
+    },
+    "me": {
+     "at": "r",
+     "expr": "sleepy",
+     "pose": "idle",
+     "prop": ""
+    }
+   }
+  },
+  {
+   "line": 6,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "at": "r",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NO!",
+     "color": "#ff4a3a",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "close",
+   "on": "mom",
+   "fx": [
+    "freeze"
+   ],
+   "acts": {
+    "mom": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "hold",
+     "prop": "cake"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SPLAT",
+     "color": "#ff7ab8",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "push",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "bored",
+     "pose": "idle",
+     "aura": "pink"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FROSTING",
+     "color": "#ff7ab8",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "set": "academy",
+   "cam": "wide",
+   "fx": [
+    "embers",
+    "shake"
+   ],
+   "board": "RANK TRIAL|ROUND 1|FIRE vs ALL",
+   "crowd": {
+    "mood": "scared"
+   },
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "fist"
+    },
+    "me": {
+     "at": "far_r",
+     "expr": "worried",
+     "pose": "scared"
+    },
+    "pip": {
+     "at": "far_l",
+     "expr": "worried",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 9,
+   "w": 7,
+   "cam": "low",
+   "on": "bully",
+   "fx": [
+    "embers",
+    "flash",
+    "redalert"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "power"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "cam": "medium",
+   "on": "pip",
+   "fx": [
+    "embers"
+   ],
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "dizzy",
+     "pose": "power"
+    }
+   },
+   "stickers": [
+    {
+     "text": "STEAM",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "wide",
+   "fx": [
+    "embers",
+    "redalert"
+   ],
+   "crowd": {
+    "mood": "run"
+   },
+   "acts": {
+    "teacher": {
+     "at": "door",
+     "expr": "shocked",
+     "pose": "run"
+    }
+   }
+  },
+  {
+   "line": 11,
+   "w": 6,
+   "cam": "close",
+   "on": "teacher",
+   "fx": [
+    "redalert"
+   ],
+   "acts": {
+    "teacher": {
+     "at": "door",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BLOCKED",
+     "color": "#ff4a3a",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "power"
+    }
+   }
+  },
+  {
+   "line": 13,
+   "cam": "low",
+   "on": "me",
+   "fx": [
+    "flash",
+    "zoom",
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "fist",
+     "aura": "pink",
+     "grow": true
+    }
+   }
+  },
+  {
+   "line": 14,
+   "cam": "drone",
+   "fx": [
+    "sparkle",
+    "shake"
+   ],
+   "board": "NEW RANK|FROSTING|S RANK",
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "arms_up"
+    }
+   },
+   "stickers": [
+    {
+     "text": "WHOOSH",
+     "color": "#ff7ab8",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "w": 6,
+   "cam": "wide",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "bully": {
+     "at": "far_l",
+     "expr": "shocked",
+     "pose": "fall",
+     "aura": ""
+    },
+    "pip": {
+     "at": "far_r",
+     "expr": "awe",
+     "pose": "cheer"
+    }
+   }
+  },
+  {
+   "line": 15,
+   "set": "home",
+   "cam": "two",
+   "on": "bully",
+   "with": "me",
+   "acts": {
+    "bully": {
+     "at": "l",
+     "expr": "nervous",
+     "pose": "hold",
+     "prop": "cake",
+     "talk": true
+    },
+    "me": {
+     "at": "r",
+     "expr": "smug",
+     "pose": "crossed",
+     "aura": ""
+    }
+   }
+  },
+  {
+   "line": 15,
+   "w": 8,
+   "cam": "close",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "l",
+     "expr": "worried",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "JUST IN",
+     "color": "#ffd21f",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "set": "academy",
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "power",
+     "aura": "pink",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

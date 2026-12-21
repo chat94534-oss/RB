@@ -1,0 +1,619 @@
+{
+ "id": "pwb-bell-swap",
+ "format": "powers",
+ "title": "In {TOWN}, When The Bell Rings You Swap Powers 🔔",
+ "description": "In {TOWN}, the school bell swaps your power with whoever sits next to you. I sat next to Grandma.",
+ "tags": [
+  "superpower",
+  "power swap",
+  "powers",
+  "funny story",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "swap",
+  "super strength",
+  "glowing ears",
+  "grandma",
+  "ring"
+ ],
+ "lines": [
+  "In {TOWN}, when the school bell rings, you swap powers with whoever is next to you.",
+  "So everyone fights for the seat next to the bully. He has super strength.",
+  "Nobody ever sits next to me. My power is glowing ears.",
+  "But today was Grandparents Day, and the only seat left was next to my grandma.",
+  "Ring.",
+  "Suddenly I could lift the whole desk with one finger.",
+  "Grandma has been super strong this whole time.",
+  "She never told anyone because she didn't want to carry the groceries.",
+  "And she got my glowing ears. She loves them. Free night light.",
+  "Then the bully tried to steal her seat.",
+  "I lifted him up with one finger.",
+  "The whole class went silent.",
+  "Ring.",
+  "The bell rang again, and this time I was next to the bully.",
+  "Now he has glowing ears, and I'm the strongest kid in school.",
+  "So who would you sit next to?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "school",
+   "cam": "wide",
+   "board": "BELL = SWAP|SIT SMART",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "me": {
+     "at": "desk2",
+     "expr": "nervous",
+     "pose": "sit"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 10,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "zoom"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "desk2",
+     "expr": "shocked",
+     "pose": "sit"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SWAP",
+     "color": "#ffd21f",
+     "w": 12
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "wide",
+   "fx": [
+    "shake"
+   ],
+   "crowd": {
+    "mood": "run"
+   },
+   "acts": {
+    "bully": {
+     "at": "desk5",
+     "expr": "smug",
+     "pose": "crossed",
+     "aura": "red"
+    }
+   }
+  },
+  {
+   "line": 1,
+   "w": 9,
+   "cam": "low",
+   "on": "bully",
+   "fx": [
+    "embers"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "bully": {
+     "at": "desk5",
+     "expr": "proud",
+     "pose": "power"
+    }
+   },
+   "stickers": [
+    {
+     "text": "STRONG",
+     "color": "#ff4a3a",
+     "w": 12
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "desk2",
+     "expr": "sad",
+     "pose": "sit",
+     "aura": "white"
+    }
+   }
+  },
+  {
+   "line": 2,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "me": {
+     "at": "desk2",
+     "expr": "bored",
+     "pose": "sit"
+    }
+   },
+   "stickers": [
+    {
+     "text": "GLOW",
+     "color": "#ffffff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "medium",
+   "on": "grandma",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "grandma": {
+     "at": "desk3",
+     "expr": "smile",
+     "pose": "wave"
+    }
+   }
+  },
+  {
+   "line": 3,
+   "w": 9,
+   "cam": "two",
+   "on": "grandma",
+   "with": "me",
+   "acts": {
+    "grandma": {
+     "at": [
+      2.4,
+      -7
+     ],
+     "expr": "grin",
+     "pose": "sit",
+     "talk": true
+    },
+    "me": {
+     "at": [
+      -2.4,
+      -7
+     ],
+     "expr": "worried",
+     "pose": "sit"
+    }
+   },
+   "stickers": [
+    {
+     "text": "GRANDMA",
+     "color": "#ff7ab8",
+     "w": 13
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "close",
+   "on": "teacher",
+   "fx": [
+    "flash",
+    "shake"
+   ],
+   "acts": {
+    "teacher": {
+     "at": "teacher",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "RING",
+     "color": "#ffd21f",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "low",
+   "on": "me",
+   "fx": [
+    "embers",
+    "zoom"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "power",
+     "aura": "red",
+     "grow": true
+    }
+   }
+  },
+  {
+   "line": 5,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "fist"
+    }
+   },
+   "stickers": [
+    {
+     "text": "1 FINGER",
+     "color": "#ff4a3a",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "close",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "desk3",
+     "expr": "smug",
+     "pose": "crossed",
+     "aura": "white"
+    }
+   }
+  },
+  {
+   "line": 6,
+   "w": 4,
+   "cam": "push",
+   "on": "grandma",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "grandma": {
+     "at": "desk3",
+     "expr": "wink",
+     "pose": "crossed"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SECRET",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "set": "home",
+   "cam": "medium",
+   "on": "grandma",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "grandma": {
+     "at": "kitchen",
+     "expr": "bored",
+     "pose": "sit"
+    }
+   }
+  },
+  {
+   "line": 7,
+   "w": 8,
+   "cam": "two",
+   "on": "dad",
+   "with": "grandma",
+   "acts": {
+    "dad": {
+     "at": "l",
+     "expr": "nervous",
+     "pose": "hold",
+     "prop": "crate",
+     "talk": true
+    },
+    "grandma": {
+     "at": "r",
+     "expr": "sleepy",
+     "pose": "sit"
+    }
+   }
+  },
+  {
+   "line": 8,
+   "set": "home",
+   "cam": "medium",
+   "on": "grandma",
+   "fx": [
+    "night",
+    "sparkle"
+   ],
+   "acts": {
+    "grandma": {
+     "at": "couch",
+     "expr": "love",
+     "pose": "sit"
+    }
+   },
+   "stickers": [
+    {
+     "text": "GLOW",
+     "color": "#ffffff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "set": "school",
+   "cam": "two",
+   "on": "bully",
+   "with": "grandma",
+   "acts": {
+    "bully": {
+     "at": [
+      -2.4,
+      -7
+     ],
+     "expr": "angry",
+     "pose": "point",
+     "talk": true
+    },
+    "grandma": {
+     "at": [
+      2.4,
+      -7
+     ],
+     "expr": "worried",
+     "pose": "sit"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "cam": "low",
+   "on": "me",
+   "fx": [
+    "shake",
+    "embers",
+    "zoom"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "fist"
+    },
+    "bully": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "float",
+     "lift": 3
+    }
+   }
+  },
+  {
+   "line": 10,
+   "w": 4,
+   "cam": "close",
+   "on": "bully",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "bully": {
+     "at": "l",
+     "expr": "dizzy",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "1 FINGER",
+     "color": "#ff4a3a",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "wide",
+   "fx": [
+    "freeze"
+   ],
+   "crowd": {
+    "mood": "frozen"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "fist"
+    },
+    "bully": {
+     "at": "l",
+     "expr": "nervous",
+     "pose": "scared",
+     "lift": 0
+    }
+   }
+  },
+  {
+   "line": 12,
+   "cam": "close",
+   "on": "teacher",
+   "fx": [
+    "flash",
+    "shake"
+   ],
+   "acts": {
+    "teacher": {
+     "at": "teacher",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "RING",
+     "color": "#ffd21f",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "two",
+   "on": "me",
+   "with": "bully",
+   "acts": {
+    "me": {
+     "at": [
+      -2.4,
+      -7
+     ],
+     "expr": "worried",
+     "pose": "sit"
+    },
+    "bully": {
+     "at": [
+      2.4,
+      -7
+     ],
+     "expr": "smug",
+     "pose": "sit"
+    }
+   }
+  },
+  {
+   "line": 13,
+   "w": 8,
+   "cam": "close",
+   "on": "bully",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "bully": {
+     "at": [
+      2.4,
+      -7
+     ],
+     "expr": "shocked",
+     "pose": "sit"
+    }
+   },
+   "stickers": [
+    {
+     "text": "UH OH",
+     "color": "#ff4a3a",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "medium",
+   "on": "bully",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "laugh"
+   },
+   "acts": {
+    "bully": {
+     "at": "desk5",
+     "expr": "cry",
+     "pose": "sit",
+     "aura": "white"
+    }
+   },
+   "stickers": [
+    {
+     "text": "GLOW",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "w": 6,
+   "cam": "low",
+   "on": "me",
+   "fx": [
+    "embers",
+    "flash",
+    "zoom"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "power",
+     "aura": "red"
+    }
+   }
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "embers"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "crossed",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

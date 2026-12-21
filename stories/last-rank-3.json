@@ -1,0 +1,513 @@
+{
+ "id": "last-rank-3",
+ "format": "powers",
+ "title": "In {TOWN}, I Had To Duel My Best Friend (Part 3) 📉",
+ "description": "Part 3 of 3. The board picked Pip. Only one of us could stay at the hero academy.",
+ "tags": [
+  "superpower",
+  "aura",
+  "hero academy",
+  "story series",
+  "animation",
+  "funny story",
+  "part 3"
+ ],
+ "keys": [
+  "pip",
+  "duel",
+  "blue",
+  "protect",
+  "test"
+ ],
+ "series": "last-rank",
+ "part": 3,
+ "lines": [
+  "In {TOWN}, the loser of the hero duel leaves the academy forever, and I had to fight Pip.",
+  "My best friend since kindergarten.",
+  "Pip leaned in and whispered, I'll fall down. You win.",
+  "I said, if you fall, I walk out with you.",
+  "The bell rang. Pip's purple aura roared to life.",
+  "Mine barely glowed.",
+  "He hit the floor so hard, it cracked in half.",
+  "Then a piece of the ceiling broke loose,",
+  "right above Pip's head.",
+  "I didn't think. I just jumped.",
+  "And my aura exploded.",
+  "Not a flicker. A blue fire that filled the whole academy.",
+  "The ceiling stopped in midair.",
+  "Everyone froze. Even the bully.",
+  "The teacher smiled and tore up the rank board.",
+  "That was the real test, he said. You both pass.",
+  "Then the baker walked in, wearing a teacher's badge.",
+  "Would you have let your best friend win?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "academy",
+   "cam": "wide",
+   "fx": [
+    "embers"
+   ],
+   "board": "DUEL|ME|VS|PIP",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "worried",
+     "pose": "power",
+     "aura": "white",
+     "face": "pip"
+    },
+    "pip": {
+     "at": "r",
+     "expr": "worried",
+     "pose": "power",
+     "aura": "purple",
+     "face": "me"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 12,
+   "cam": "two",
+   "on": "me",
+   "with": "pip",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "sad",
+     "pose": "idle",
+     "face": "pip"
+    },
+    "pip": {
+     "at": "r",
+     "expr": "sad",
+     "pose": "idle",
+     "face": "me"
+    }
+   },
+   "stickers": [
+    {
+     "text": "VS",
+     "color": "#ff4a3a",
+     "w": 16
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "r",
+     "expr": "smile",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BFF",
+     "color": "#ffd21f",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "two",
+   "on": "pip",
+   "with": "me",
+   "acts": {
+    "pip": {
+     "at": "r",
+     "expr": "wink",
+     "pose": "shrug",
+     "talk": true
+    },
+    "me": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 3,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "angry",
+     "pose": "crossed",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 4,
+   "cam": "wide",
+   "fx": [
+    "flash"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "nervous",
+     "pose": "power"
+    },
+    "pip": {
+     "at": "r",
+     "expr": "angry",
+     "pose": "power"
+    }
+   }
+  },
+  {
+   "line": 4,
+   "w": 3,
+   "cam": "low",
+   "on": "pip",
+   "fx": [
+    "embers",
+    "zoom"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "pip": {
+     "at": "r",
+     "expr": "angry",
+     "pose": "power"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ROAR",
+     "color": "#c070ff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "nervous",
+     "pose": "power"
+    }
+   },
+   "stickers": [
+    {
+     "text": "...",
+     "color": "#ffffff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "low",
+   "on": "pip",
+   "fx": [
+    "shake",
+    "flash"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "pip": {
+     "at": "r",
+     "expr": "angry",
+     "pose": "fist"
+    }
+   },
+   "props": [
+    {
+     "name": "rubble",
+     "at": [
+      0,
+      -1
+     ],
+     "scale": 0.9
+    }
+   ],
+   "stickers": [
+    {
+     "text": "CRACK",
+     "color": "#ff4a3a",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "wide",
+   "fx": [
+    "shake",
+    "redalert"
+   ],
+   "crowd": {
+    "mood": "scared"
+   },
+   "acts": {
+    "pip": {
+     "at": "r",
+     "expr": "shocked",
+     "pose": "idle"
+    },
+    "me": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   },
+   "props": [
+    {
+     "name": "rubble",
+     "at": [
+      0,
+      -1
+     ],
+     "scale": 0.9
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "top",
+   "on": "pip",
+   "fx": [
+    "redalert"
+   ],
+   "acts": {
+    "pip": {
+     "at": "r",
+     "expr": "worried",
+     "pose": "scared"
+    }
+   }
+  },
+  {
+   "line": 9,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "jump"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "flash",
+    "shake"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "power",
+     "aura": "blue"
+    }
+   }
+  },
+  {
+   "line": 11,
+   "cam": "crane",
+   "on": "me",
+   "fx": [
+    "flash",
+    "sparkle",
+    "embers",
+    "zoom"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "arms_up"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BLUE",
+     "color": "#5fd0ff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "wide",
+   "fx": [
+    "freeze",
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "frozen"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "arms_up"
+    },
+    "pip": {
+     "at": "r",
+     "expr": "awe",
+     "pose": "fall"
+    }
+   },
+   "props": [
+    {
+     "name": "rubble",
+     "at": [
+      0,
+      -1
+     ],
+     "scale": 1.2
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "medium",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "far_l",
+     "expr": "shocked",
+     "pose": "scared",
+     "aura": "red"
+    }
+   },
+   "stickers": [
+    {
+     "text": "!!",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "medium",
+   "on": "teacher",
+   "fx": [
+    "sparkle"
+   ],
+   "board": "RANKS|TORN UP",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "smile",
+     "pose": "cheer"
+    }
+   }
+  },
+  {
+   "line": 15,
+   "cam": "two",
+   "on": "teacher",
+   "with": "me",
+   "acts": {
+    "teacher": {
+     "at": "l",
+     "expr": "proud",
+     "pose": "point",
+     "talk": true
+    },
+    "me": {
+     "at": "r",
+     "expr": "awe",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PASS",
+     "color": "#5fe08a",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "cam": "wide",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "baker": {
+     "at": "door",
+     "expr": "grin",
+     "pose": "wave",
+     "prop": "sign:TEACHER"
+    },
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "idle"
+    },
+    "pip": {
+     "at": "r",
+     "expr": "grin",
+     "pose": "cheer"
+    }
+   }
+  },
+  {
+   "line": 17,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "power",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

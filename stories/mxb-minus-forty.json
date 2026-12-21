@@ -1,0 +1,478 @@
+{
+ "id": "mxb-minus-forty",
+ "format": "science",
+ "title": "What Happens If You Go Outside At Minus 40? 🥶",
+ "description": "What really happens to you at minus forty degrees, told with the people of {TOWN}.",
+ "tags": [
+  "science",
+  "cold",
+  "weather",
+  "what happens if",
+  "animation"
+ ],
+ "keys": [
+  "minus",
+  "forty",
+  "nose",
+  "eyelashes",
+  "phone",
+  "boiling",
+  "snow",
+  "bubble",
+  "frostbite",
+  "ten",
+  "same",
+  "four"
+ ],
+ "lines": [
+  "What happens if you go outside at minus forty degrees?",
+  "First, the second you breathe in, your nose hairs freeze.",
+  "Your eyelashes get crunchy with ice.",
+  "Your phone can die, even at full charge.",
+  "Throw a cup of boiling water into the air,",
+  "and it turns into snow before it hits the ground.",
+  "Blow a bubble, and it freezes into a crystal ball.",
+  "But here's the scary part.",
+  "Bare skin can get frostbite in about ten minutes.",
+  "If it's windy, even faster.",
+  "That's why people there cover every inch of their face.",
+  "And here's the weirdest fact.",
+  "Minus forty is the only temperature that's the same in Fahrenheit and Celsius.",
+  "Back in {TOWN}, Pip went out in shorts to prove he's tough.",
+  "He lasted four seconds.",
+  "How long would you last?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "park",
+   "cam": "wide",
+   "fx": [
+    "snow",
+    "freeze"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "worried",
+     "pose": "shiver"
+    }
+   },
+   "stickers": [
+    {
+     "text": "-40°",
+     "color": "#5fe0ff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "snow"
+   ],
+   "acts": {
+    "me": {
+     "expr": "nervous"
+    }
+   }
+  },
+  {
+   "line": 1,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "snow",
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "expr": "shocked",
+     "pose": "shiver"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NOSE",
+     "color": "#5fe0ff",
+     "w": 7
+    },
+    {
+     "text": "FROZEN",
+     "color": "#ffffff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "close",
+   "on": "sis",
+   "fx": [
+    "snow",
+    "sparkle"
+   ],
+   "acts": {
+    "sis": {
+     "at": "r",
+     "expr": "sleepy",
+     "pose": "shiver"
+    }
+   },
+   "stickers": [
+    {
+     "text": "CRUNCH",
+     "color": "#5fe0ff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "medium",
+   "on": "dad",
+   "fx": [
+    "snow"
+   ],
+   "acts": {
+    "dad": {
+     "at": "c",
+     "prop": "phone",
+     "pose": "hold",
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "0%",
+     "color": "#ff5a4a",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "medium",
+   "on": "teacher",
+   "fx": [
+    "snow"
+   ],
+   "acts": {
+    "teacher": {
+     "at": "c",
+     "prop": "cup",
+     "pose": "hold",
+     "expr": "smug",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "BOILING",
+     "color": "#ff5a4a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "w": 6,
+   "cam": "low",
+   "on": "teacher",
+   "fx": [
+    "snow",
+    "flash"
+   ],
+   "acts": {
+    "teacher": {
+     "pose": "arms_up",
+     "expr": "grin"
+    }
+   }
+  },
+  {
+   "line": 5,
+   "cam": "wide",
+   "fx": [
+    "snow",
+    "sparkle",
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "watch",
+    "expr": "awe"
+   },
+   "acts": {
+    "teacher": {
+     "at": "c",
+     "prop": "",
+     "pose": "arms_up",
+     "expr": "proud"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SNOW!",
+     "color": "#5fe0ff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "close",
+   "on": "sis",
+   "fx": [
+    "snow",
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "sis": {
+     "at": "c",
+     "prop": "balloon",
+     "pose": "hold",
+     "expr": "awe"
+    }
+   },
+   "stickers": [
+    {
+     "text": "CRYSTAL",
+     "color": "#5fe0ff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "push",
+   "on": "teacher",
+   "fx": [
+    "snow",
+    "redalert"
+   ],
+   "acts": {
+    "teacher": {
+     "at": "c",
+     "expr": "suspicious",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 8,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "snow",
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "worried",
+     "pose": "shiver",
+     "tint": null
+    }
+   },
+   "stickers": [
+    {
+     "text": "FROSTBITE",
+     "color": "#ff5a4a",
+     "w": 4
+    },
+    {
+     "text": "10 MIN",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "wide",
+   "fx": [
+    "snow",
+    "shake"
+   ],
+   "crowd": {
+    "mood": "run",
+    "expr": "worried"
+   },
+   "stickers": [
+    {
+     "text": "FASTER",
+     "color": "#ff5a4a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "medium",
+   "on": "grandma",
+   "fx": [
+    "snow"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "grandma": {
+     "at": "c",
+     "pose": "crossed",
+     "expr": "smug",
+     "prop": "umbrella"
+    }
+   },
+   "stickers": [
+    {
+     "text": "COVER UP",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "close",
+   "on": "teacher",
+   "fx": [
+    "snow",
+    "zoom"
+   ],
+   "acts": {
+    "teacher": {
+     "at": "c",
+     "expr": "grin",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 12,
+   "set": "school",
+   "cam": "medium",
+   "on": "teacher",
+   "board": "-40 F = -40 C",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "pose": "point",
+     "expr": "proud",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "SAME",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "w": 8,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "desk2",
+     "pose": "sit",
+     "expr": "awe"
+    }
+   },
+   "stickers": [
+    {
+     "text": "°F = °C",
+     "color": "#ffffff",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "set": "park",
+   "cam": "low",
+   "on": "pip",
+   "fx": [
+    "snow"
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "pip": {
+     "at": "c",
+     "pose": "fist",
+     "expr": "smug",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "SHORTS",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "push",
+   "on": "pip",
+   "fx": [
+    "snow",
+    "freeze",
+    "shake"
+   ],
+   "crowd": {
+    "mood": "laugh"
+   },
+   "acts": {
+    "pip": {
+     "at": "c",
+     "tint": "#9fd8ff",
+     "grow": true,
+     "pose": "shiver",
+     "expr": "cry"
+    }
+   },
+   "stickers": [
+    {
+     "text": "4 SEC",
+     "color": "#ff5a4a",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "snow"
+   ],
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "wink",
+     "talk": true,
+     "pose": "shiver"
+    },
+    "pip": {
+     "tint": null
+    }
+   }
+  }
+ ]
+}

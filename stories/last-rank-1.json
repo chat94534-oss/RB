@@ -1,0 +1,538 @@
+{
+ "id": "last-rank-1",
+ "format": "powers",
+ "title": "In {TOWN}, The Weakest Kid Gets Kicked Out Every Friday (Part 1) 📉",
+ "description": "Part 1 of 3. In {TOWN}, the weakest kid at the hero academy gets kicked out every Friday. I'm last... and then a hidden name showed up.",
+ "tags": [
+  "superpower",
+  "aura",
+  "hero academy",
+  "story series",
+  "animation",
+  "funny story",
+  "part 1"
+ ],
+ "keys": [
+  "fifty",
+  "forever",
+  "fifty-one",
+  "erased",
+  "pip"
+ ],
+ "series": "last-rank",
+ "part": 1,
+ "lines": [
+  "In {TOWN}, the weakest kid at the hero academy gets kicked out every Friday.",
+  "Forever. No second chances.",
+  "The rank board shows everyone's power.",
+  "The bully is number one. Pip is number forty-nine.",
+  "I'm number fifty. Out of fifty.",
+  "Pip offered to fail his test on purpose, so I could stay.",
+  "I told him no way.",
+  "So all week, I trained.",
+  "Push-ups at sunrise. Power stance until midnight. Grandma timed me.",
+  "On Friday, I gave it everything I had.",
+  "My aura flickered once, like a dying lamp, and went out.",
+  "The teacher sighed and picked up his clipboard.",
+  "But before he could read my name,",
+  "the board flashed red.",
+  "A new name appeared under mine. Rank fifty-one. Nobody had ever seen it.",
+  "The teacher went pale and dropped the clipboard.",
+  "And that name was erased from this academy thirty years ago."
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "academy",
+   "cam": "wide",
+   "fx": [
+    "embers"
+   ],
+   "board": "WEEKLY RANKS|1. BULLY|49. PIP|50. ME",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "idle",
+     "aura": "white"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 9,
+   "cam": "close",
+   "on": "me",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "worried",
+     "pose": "shiver"
+    }
+   },
+   "stickers": [
+    {
+     "text": "OUT",
+     "color": "#ff4a3a",
+     "w": 12
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "angry",
+     "pose": "point",
+     "prop": "clipboard",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "FOREVER",
+     "color": "#ff4a3a",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "low",
+   "fx": [
+    "sparkle"
+   ],
+   "board": "RANK BOARD|POWER LEVELS|LIVE",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "proud",
+     "pose": "hold"
+    }
+   }
+  },
+  {
+   "line": 3,
+   "cam": "low",
+   "on": "bully",
+   "fx": [
+    "embers"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "power",
+     "aura": "red"
+    }
+   },
+   "stickers": [
+    {
+     "text": "#1",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "w": 5,
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "shrug",
+     "aura": "purple"
+    }
+   },
+   "stickers": [
+    {
+     "text": "#49",
+     "color": "#c070ff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sad",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "#50",
+     "color": "#ffffff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "set": "school",
+   "cam": "two",
+   "on": "pip",
+   "with": "me",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "pip": {
+     "at": [
+      -2.4,
+      -7
+     ],
+     "expr": "worried",
+     "pose": "point",
+     "talk": true
+    },
+    "me": {
+     "at": [
+      2.4,
+      -7
+     ],
+     "expr": "suspicious",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 6,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "crossed",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "NO WAY",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "set": "park",
+   "cam": "wide",
+   "fx": [
+    "embers"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "power",
+     "aura": "white"
+    }
+   }
+  },
+  {
+   "line": 8,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "fist"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SUNRISE",
+     "color": "#ffd21f",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "w": 5,
+   "cam": "two",
+   "on": "me",
+   "with": "grandma",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "sleepy",
+     "pose": "power"
+    },
+    "grandma": {
+     "at": "r",
+     "expr": "smug",
+     "pose": "hold",
+     "prop": "clock",
+     "face": "me"
+    }
+   },
+   "stickers": [
+    {
+     "text": "12:00",
+     "color": "#ffffff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "set": "academy",
+   "cam": "push",
+   "on": "me",
+   "fx": [
+    "embers"
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "power",
+     "aura": "white",
+     "prop": ""
+    }
+   }
+  },
+  {
+   "line": 10,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "freeze"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "power"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "w": 8,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sad",
+     "pose": "idle",
+     "aura": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "0",
+     "color": "#ffffff",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "medium",
+   "on": "teacher",
+   "crowd": {
+    "mood": "laugh"
+   },
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "bored",
+     "pose": "hold",
+     "prop": "clipboard"
+    }
+   }
+  },
+  {
+   "line": 12,
+   "cam": "close",
+   "on": "teacher",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "neutral",
+     "pose": "hold",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 13,
+   "cam": "wide",
+   "fx": [
+    "redalert",
+    "flash",
+    "shake"
+   ],
+   "board": "ERROR|ERROR|ERROR",
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "shocked",
+     "pose": "scared"
+    },
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   }
+  },
+  {
+   "line": 14,
+   "cam": "low",
+   "fx": [
+    "redalert"
+   ],
+   "board": "RANKS|50. ME|51. ??????",
+   "crowd": {
+    "mood": "frozen"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 14,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "zoom",
+    "flash"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "#51",
+     "color": "#ff4a3a",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "medium",
+   "on": "teacher",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "shocked",
+     "pose": "scared",
+     "prop": ""
+    }
+   }
+  },
+  {
+   "line": 16,
+   "cam": "close",
+   "on": "teacher",
+   "fx": [
+    "redalert",
+    "slowpush"
+   ],
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "worried",
+     "pose": "shiver",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 16,
+   "w": 5,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "redalert",
+    "zoom"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "30 YEARS",
+     "color": "#ff4a3a",
+     "w": 8
+    },
+    {
+     "text": "PART 2",
+     "color": "#ffd21f",
+     "w": 10
+    }
+   ]
+  }
+ ]
+}

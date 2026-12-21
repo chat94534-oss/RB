@@ -1,0 +1,432 @@
+{
+ "id": "mxa-chore-younger",
+ "format": "rule",
+ "title": "In {TOWN}, Every Chore Makes You One Day Younger 🧹",
+ "description": "In {TOWN}, chores make you younger. My grandma has been cleaning for sixty years.",
+ "tags": [
+  "chores",
+  "grandma",
+  "funny story",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "chore",
+  "younger",
+  "day",
+  "week",
+  "eleven",
+  "sixty"
+ ],
+ "lines": [
+  "In {TOWN}, every chore you finish makes you one day younger.",
+  "Wash the dishes? One day.",
+  "Clean your whole room? A full week.",
+  "Most adults do just enough to stay the same age.",
+  "My dad never does any, so he looks about ninety.",
+  "But my grandma has been cleaning every day for sixty years.",
+  "Last month, she was eighty.",
+  "Now she's eleven, and she goes to my school.",
+  "She sits next to me. She gets better grades than me.",
+  "She even got asked to the school dance before me.",
+  "So I decided to fight back.",
+  "I cleaned the whole house in one night.",
+  "Dishes, laundry, even the gutters on the roof.",
+  "I woke up three weeks younger.",
+  "And now my grandma is my babysitter.",
+  "Would you do chores to stay young?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "home",
+   "cam": "wide",
+   "acts": {
+    "grandma": {
+     "at": "kitchen",
+     "pose": "hold",
+     "prop": "broom",
+     "expr": "proud"
+    },
+    "me": {
+     "at": "couch",
+     "pose": "sit",
+     "expr": "bored"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 7,
+   "cam": "close",
+   "on": "grandma",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "grandma": {
+     "at": "kitchen",
+     "expr": "wink"
+    }
+   },
+   "stickers": [
+    {
+     "text": "-1 DAY",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "mom",
+   "acts": {
+    "mom": {
+     "at": "kitchen",
+     "pose": "hold",
+     "prop": "cup",
+     "expr": "smile"
+    }
+   },
+   "stickers": [
+    {
+     "text": "-1 DAY",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "sis",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "sis": {
+     "at": "c",
+     "pose": "hold",
+     "prop": "broom",
+     "expr": "proud"
+    }
+   },
+   "stickers": [
+    {
+     "text": "-1 WEEK",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "set": "street",
+   "cam": "wide",
+   "crowd": {
+    "mood": "walk",
+    "prop": "broom"
+   }
+  },
+  {
+   "line": 4,
+   "set": "home",
+   "cam": "two",
+   "on": "dad",
+   "with": "me",
+   "acts": {
+    "dad": {
+     "at": "couch",
+     "pose": "sit",
+     "expr": "sleepy",
+     "prop": "phone"
+    },
+    "me": {
+     "at": [
+      -2,
+      -6
+     ],
+     "expr": "suspicious"
+    }
+   },
+   "stickers": [
+    {
+     "text": "90?",
+     "color": "#ff5a4a",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "medium",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "kitchen",
+     "pose": "hold",
+     "prop": "broom",
+     "expr": "proud"
+    }
+   },
+   "stickers": [
+    {
+     "text": "60 YRS",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "close",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "kitchen",
+     "expr": "smile"
+    }
+   },
+   "stickers": [
+    {
+     "text": "80",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "set": "school",
+   "cam": "low",
+   "on": "grandma",
+   "fx": [
+    "flash",
+    "zoom"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "grandma": {
+     "at": "c",
+     "scale": 0.78,
+     "grow": true,
+     "pose": "wave",
+     "expr": "grin",
+     "prop": "backpack"
+    }
+   },
+   "stickers": [
+    {
+     "text": "11",
+     "color": "#ffd21f",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "two",
+   "on": "grandma",
+   "with": "me",
+   "acts": {
+    "grandma": {
+     "at": [
+      -2.4,
+      -4
+     ],
+     "pose": "hold",
+     "prop": "trophy",
+     "expr": "proud"
+    },
+    "me": {
+     "at": [
+      2.4,
+      -4
+     ],
+     "pose": "crossed",
+     "expr": "bored"
+    }
+   },
+   "stickers": [
+    {
+     "text": "A+",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "set": "prom",
+   "cam": "medium",
+   "on": "grandma",
+   "fx": [
+    "hearts"
+   ],
+   "board": "SCHOOL DANCE",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "grandma": {
+     "at": "c",
+     "pose": "hold",
+     "prop": "flower",
+     "expr": "love"
+    }
+   }
+  },
+  {
+   "line": 9,
+   "w": 5,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "far_r",
+     "pose": "facepalm",
+     "expr": "sad"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "set": "home",
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "fist",
+     "expr": "angry",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 11,
+   "cam": "wide",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "at": "kitchen",
+     "pose": "hold",
+     "prop": "broom",
+     "expr": "angry"
+    }
+   },
+   "stickers": [
+    {
+     "text": "1 NIGHT",
+     "color": "#ffffff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "set": "street",
+   "cam": "low",
+   "on": "me",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "at": "door",
+     "lift": 5,
+     "pose": "hold",
+     "prop": "shovel",
+     "expr": "nervous"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ROOF",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "set": "home",
+   "cam": "push",
+   "on": "me",
+   "fx": [
+    "flash"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "scale": 0.85,
+     "grow": true,
+     "pose": "arms_up",
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "-3 WKS",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "two",
+   "on": "grandma",
+   "with": "me",
+   "acts": {
+    "grandma": {
+     "at": [
+      -2.4,
+      -2
+     ],
+     "scale": 0.78,
+     "pose": "crossed",
+     "expr": "smug",
+     "talk": true,
+     "prop": "clock"
+    },
+    "me": {
+     "at": [
+      2.4,
+      -2
+     ],
+     "pose": "sit",
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BEDTIME",
+     "color": "#ff5a4a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "r",
+     "pose": "shrug",
+     "expr": "wink",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

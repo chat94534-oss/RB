@@ -1,0 +1,519 @@
+{
+ "id": "mxb-tornado-lift",
+ "format": "science",
+ "title": "What Happens If A Tornado Picks You Up? 🌪️",
+ "description": "What really happens if a tornado picks you up, and the record for surviving it, told with the people of {TOWN}.",
+ "tags": [
+  "science",
+  "tornado",
+  "weather",
+  "what happens if",
+  "animation"
+ ],
+ "keys": [
+  "tornado",
+  "three",
+  "hundred",
+  "flying",
+  "two",
+  "thirteen",
+  "four",
+  "football",
+  "record",
+  "ten",
+  "minutes",
+  "lowest",
+  "seventy"
+ ],
+ "lines": [
+  "What happens if a tornado picks you up?",
+  "The strongest tornado winds ever measured were over three hundred miles an hour.",
+  "That's faster than a race car.",
+  "Most of what hurts people isn't the wind. It's the stuff flying in it.",
+  "Tornadoes have carried paper more than two hundred miles away.",
+  "But a few people have been picked up, and lived.",
+  "In two thousand six, a teenager in Missouri got pulled out of his home.",
+  "He flew over thirteen hundred feet.",
+  "That's longer than four football fields.",
+  "He landed in a field, with just bumps and bruises.",
+  "It's still the world record.",
+  "Most tornadoes are over in less than ten minutes.",
+  "So if one's coming, get to the lowest floor, away from windows, and cover your head.",
+  "Back in {TOWN}, Pip says he could outrun one.",
+  "Some move at seventy miles an hour. Could you?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "park",
+   "cam": "low",
+   "on": "me",
+   "fx": [
+    "rain",
+    "shake"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "TORNADO",
+     "color": "#ff5a4a",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 5,
+   "cam": "crane",
+   "on": "me",
+   "fx": [
+    "rain",
+    "shake"
+   ],
+   "acts": {
+    "me": {
+     "lift": 4,
+     "pose": "spin",
+     "expr": "dizzy",
+     "grow": true
+    }
+   }
+  },
+  {
+   "line": 1,
+   "set": "school",
+   "cam": "medium",
+   "on": "teacher",
+   "board": "300+ MPH",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "pose": "point",
+     "expr": "proud",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "300+",
+     "color": "#ff5a4a",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "set": "street",
+   "cam": "wide",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "cop": {
+     "at": "road",
+     "pose": "run",
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "RACE CAR",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "set": "park",
+   "cam": "wide",
+   "fx": [
+    "rain",
+    "shake"
+   ],
+   "crowd": {
+    "mood": "run"
+   },
+   "props": [
+    {
+     "name": "crate",
+     "at": [
+      -4,
+      -2
+     ]
+    },
+    {
+     "name": "rubble",
+     "at": "c"
+    }
+   ],
+   "acts": {
+    "me": {
+     "at": "bench",
+     "lift": 0,
+     "expr": "worried",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NOT WIND",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "w": 8,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "rain",
+    "flash"
+   ],
+   "acts": {
+    "me": {
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FLYING",
+     "color": "#ff5a4a",
+     "w": 13
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "square",
+   "cam": "drone",
+   "fx": [
+    "rain"
+   ],
+   "crowd": {
+    "mood": "watch",
+    "prop": "book"
+   },
+   "stickers": [
+    {
+     "text": "200+ MI",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "set": "park",
+   "cam": "close",
+   "on": "teacher",
+   "fx": [
+    "rain"
+   ],
+   "acts": {
+    "teacher": {
+     "at": "c",
+     "expr": "suspicious",
+     "talk": true,
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "LIVED",
+     "color": "#7cf08a",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "set": "home",
+   "cam": "medium",
+   "on": "bully",
+   "fx": [
+    "rain",
+    "shake"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "2006",
+     "color": "#ffffff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "w": 9,
+   "cam": "crane",
+   "on": "bully",
+   "fx": [
+    "rain",
+    "shake",
+    "flash"
+   ],
+   "acts": {
+    "bully": {
+     "lift": 5,
+     "pose": "spin",
+     "expr": "dizzy",
+     "grow": true
+    }
+   }
+  },
+  {
+   "line": 7,
+   "set": "park",
+   "cam": "drone",
+   "fx": [
+    "rain"
+   ],
+   "acts": {
+    "bully": {
+     "at": "far_r",
+     "lift": 8,
+     "pose": "float",
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "1,300 FT",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "wide",
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "bully": {
+     "at": "far_r",
+     "lift": 6,
+     "pose": "float",
+     "expr": "dizzy"
+    }
+   },
+   "stickers": [
+    {
+     "text": "4 FIELDS",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "medium",
+   "on": "bully",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "lift": 0,
+     "pose": "fall",
+     "expr": "dizzy"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BRUISES",
+     "color": "#ffffff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "low",
+   "on": "bully",
+   "fx": [
+    "confetti"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "pose": "arms_up",
+     "expr": "proud",
+     "prop": "trophy"
+    }
+   },
+   "stickers": [
+    {
+     "text": "RECORD",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "close",
+   "on": "teacher",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "teacher": {
+     "at": "c",
+     "prop": "clock",
+     "pose": "hold",
+     "expr": "smile",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "<10 MIN",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "set": "home",
+   "cam": "medium",
+   "on": "mom",
+   "fx": [
+    "rain",
+    "shake"
+   ],
+   "acts": {
+    "mom": {
+     "at": "c",
+     "pose": "point",
+     "expr": "worried",
+     "talk": true
+    },
+    "sis": {
+     "at": "l",
+     "pose": "scared",
+     "expr": "worried"
+    }
+   },
+   "stickers": [
+    {
+     "text": "LOWEST",
+     "color": "#7cf08a",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "w": 9,
+   "cam": "close",
+   "on": "sis",
+   "fx": [
+    "rain"
+   ],
+   "acts": {
+    "sis": {
+     "at": "couch",
+     "pose": "scared",
+     "expr": "nervous"
+    }
+   },
+   "stickers": [
+    {
+     "text": "COVER",
+     "color": "#7cf08a",
+     "w": 13
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "set": "park",
+   "cam": "low",
+   "on": "pip",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "pip": {
+     "at": "c",
+     "pose": "run",
+     "expr": "smug",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "OUTRUN",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "push",
+   "on": "pip",
+   "fx": [
+    "rain",
+    "shake",
+    "zoom"
+   ],
+   "acts": {
+    "pip": {
+     "at": "c",
+     "pose": "scared",
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "70 MPH",
+     "color": "#ff5a4a",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "w": 7,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "lift": 0,
+     "expr": "wink",
+     "talk": true,
+     "pose": "idle"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,504 @@
+{
+ "id": "mxb-phone-in-rice",
+ "format": "science",
+ "title": "What Happens If You Put A Wet Phone In Rice? 📱",
+ "description": "Does rice really save a wet phone? What actually happens, told with the people of {TOWN}.",
+ "tags": [
+  "science",
+  "phone",
+  "rice",
+  "what happens if",
+  "animation",
+  "life hack"
+ ],
+ "keys": [
+  "rice",
+  "tested",
+  "air",
+  "dust",
+  "minerals",
+  "plug",
+  "short",
+  "rust",
+  "thirty",
+  "minutes",
+  "dinner"
+ ],
+ "lines": [
+  "What happens if you put a wet phone in rice?",
+  "Everybody's grandma swears it works.",
+  "But people tested it.",
+  "Phones left out in the open air dried just as well, or even better.",
+  "And tiny bits of rice dust can get stuck in the charging port.",
+  "Even phone makers now say, please don't use rice.",
+  "Here's what actually kills a wet phone.",
+  "Pure water barely carries electricity.",
+  "But the minerals in tap water and pool water do.",
+  "So if you plug it in while it's wet, that's when it can short out.",
+  "And even if it turns on, rust can creep in days later.",
+  "The right move? Turn it off, gently tap the water out, and let it air dry.",
+  "Wait at least thirty minutes before charging.",
+  "Back in {TOWN}, Grandma still uses rice.",
+  "Now her phone smells like dinner.",
+  "Rice or air, what's your move?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "home",
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "kitchen",
+     "prop": "phone",
+     "pose": "hold",
+     "expr": "worried"
+    }
+   },
+   "props": [
+    {
+     "name": "cup",
+     "at": "table"
+    }
+   ],
+   "stickers": [
+    {
+     "text": "WET",
+     "color": "#5fe0ff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 7,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "expr": "nervous"
+    }
+   },
+   "stickers": [
+    {
+     "text": "RICE?",
+     "color": "#ffffff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "two",
+   "on": "grandma",
+   "with": "me",
+   "acts": {
+    "grandma": {
+     "at": "r",
+     "pose": "point",
+     "expr": "proud",
+     "talk": true
+    },
+    "me": {
+     "at": "l",
+     "expr": "suspicious"
+    }
+   },
+   "stickers": [
+    {
+     "text": "IT WORKS",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "set": "school",
+   "cam": "medium",
+   "on": "teacher",
+   "board": "RICE vs AIR",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "prop": "clipboard",
+     "pose": "hold",
+     "expr": "suspicious"
+    }
+   },
+   "stickers": [
+    {
+     "text": "TEST",
+     "color": "#ffffff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "wide",
+   "props": [
+    {
+     "name": "phone",
+     "at": "desk1"
+    },
+    {
+     "name": "phone",
+     "at": "desk3"
+    }
+   ],
+   "acts": {
+    "teacher": {
+     "at": "teacher",
+     "expr": "awe",
+     "pose": "point"
+    }
+   },
+   "stickers": [
+    {
+     "text": "AIR",
+     "color": "#5fe0ff",
+     "w": 7
+    },
+    {
+     "text": "= OR >",
+     "color": "#7cf08a",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "close",
+   "on": "teacher",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "teacher": {
+     "at": "c",
+     "expr": "worried",
+     "talk": true,
+     "prop": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "DUST",
+     "color": "#ff5a4a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "w": 8,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "prop": "phone",
+     "pose": "hold",
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PORT",
+     "color": "#ff5a4a",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "low",
+   "on": "teacher",
+   "fx": [
+    "redalert"
+   ],
+   "acts": {
+    "teacher": {
+     "at": "c",
+     "pose": "crossed",
+     "expr": "angry",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "NO RICE",
+     "color": "#ff5a4a",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "push",
+   "on": "teacher",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "suspicious",
+     "pose": "point"
+    }
+   },
+   "board": "WHAT KILLS IT?"
+  },
+  {
+   "line": 7,
+   "cam": "medium",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "prop": "cup",
+     "pose": "hold",
+     "expr": "smile",
+     "talk": true
+    }
+   },
+   "board": "PURE WATER = OK",
+   "stickers": [
+    {
+     "text": "PURE",
+     "color": "#5fe0ff",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "set": "park",
+   "cam": "wide",
+   "fx": [
+    "flash"
+   ],
+   "acts": {
+    "pip": {
+     "at": "pond",
+     "prop": "phone",
+     "pose": "fall",
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "MINERALS",
+     "color": "#ff5a4a",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "set": "home",
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "tv",
+     "prop": "phone",
+     "pose": "hold",
+     "expr": "nervous"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PLUG",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "w": 9,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "flash",
+    "shake"
+   ],
+   "acts": {
+    "me": {
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ZAP",
+     "color": "#ff5a4a",
+     "w": 14
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "medium",
+   "on": "dad",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "dad": {
+     "at": "c",
+     "prop": "phone",
+     "pose": "hold",
+     "expr": "sad"
+    }
+   },
+   "stickers": [
+    {
+     "text": "RUST",
+     "color": "#ff5a4a",
+     "w": 6
+    },
+    {
+     "text": "DAYS",
+     "color": "#ffffff",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "close",
+   "on": "teacher",
+   "set": "school",
+   "board": "OFF|TAP|AIR DRY",
+   "acts": {
+    "teacher": {
+     "at": "c",
+     "expr": "proud",
+     "talk": true,
+     "pose": "point"
+    }
+   },
+   "stickers": [
+    {
+     "text": "OFF",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "w": 6,
+   "cam": "medium",
+   "on": "me",
+   "set": "home",
+   "acts": {
+    "me": {
+     "at": "table",
+     "prop": "phone",
+     "pose": "hold",
+     "expr": "smile"
+    }
+   },
+   "stickers": [
+    {
+     "text": "TAP",
+     "color": "#ffffff",
+     "w": 7
+    },
+    {
+     "text": "AIR",
+     "color": "#5fe0ff",
+     "w": 13
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "table",
+     "prop": "clock",
+     "pose": "hold",
+     "expr": "proud"
+    }
+   },
+   "stickers": [
+    {
+     "text": "30 MIN",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "medium",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "kitchen",
+     "prop": "phone",
+     "pose": "hold",
+     "expr": "smug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "RICE",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "two",
+   "on": "grandma",
+   "with": "me",
+   "acts": {
+    "grandma": {
+     "at": "r",
+     "prop": "phone",
+     "pose": "hold",
+     "expr": "love"
+    },
+    "me": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "facepalm"
+    }
+   },
+   "stickers": [
+    {
+     "text": "DINNER",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "wink",
+     "talk": true,
+     "pose": "idle",
+     "prop": ""
+    }
+   }
+  }
+ ]
+}

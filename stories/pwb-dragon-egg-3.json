@@ -1,0 +1,539 @@
+{
+ "id": "pwb-dragon-egg-3",
+ "format": "powers",
+ "series": "pwb-dragon-egg",
+ "part": 3,
+ "title": "In {TOWN}, My Dragon Was Hiding Inside Me (Part 3) 🐉",
+ "description": "Part 3 of 3. The mayor stole every dragon in {TOWN} and came for mine. He picked the wrong egg.",
+ "tags": [
+  "dragon",
+  "fantasy",
+  "story series",
+  "superpower",
+  "animation",
+  "town rules",
+  "part 3"
+ ],
+ "keys": [
+  "dragon",
+  "green",
+  "oldest",
+  "hamster",
+  "glowing"
+ ],
+ "lines": [
+  "In {TOWN}, the mayor stole every kid's dragon, and now he wanted mine.",
+  "His hand went straight for my heart.",
+  "And something inside me roared.",
+  "My dragon never left. It was hiding, waiting to grow.",
+  "My aura exploded green. The oldest color in {TOWN}.",
+  "Every glass jar in the hall cracked.",
+  "And every stolen dragon flew home.",
+  "The bully got his smoke back. Pip sneezed a blizzard.",
+  "The mayor shrank down to the size of a hamster.",
+  "Turns out, he never had a dragon of his own.",
+  "Outside, the whole town was waiting.",
+  "My sister's pink dragon purred, and she finally held Pip's hand.",
+  "Pip turned redder than the bully's fire.",
+  "And the bully? He said sorry. Then he asked if my dragon could teach his.",
+  "Now I'm the youngest dragon keeper in {TOWN} history.",
+  "But last night, my empty shell started glowing again.",
+  "So what color would your dragon be?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "academy",
+   "cam": "wide",
+   "fx": [
+    "night",
+    "embers"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "fist",
+     "aura": "purple"
+    },
+    "me": {
+     "at": "front",
+     "expr": "shocked",
+     "pose": "scared",
+     "aura": ""
+    }
+   },
+   "props": [
+    {
+     "name": "lamp",
+     "at": "far_l"
+    },
+    {
+     "name": "lamp",
+     "at": "far_r"
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 9,
+   "cam": "close",
+   "on": "mayor",
+   "fx": [
+    "redalert"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "power"
+    }
+   },
+   "stickers": [
+    {
+     "text": "MINE",
+     "color": "#c070ff",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "ots",
+   "on": "me",
+   "with": "mayor",
+   "fx": [
+    "redalert",
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "at": "front",
+     "expr": "worried",
+     "pose": "scared"
+    }
+   }
+  },
+  {
+   "line": 2,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "shake",
+    "flash"
+   ],
+   "acts": {
+    "me": {
+     "at": "front",
+     "expr": "angry",
+     "pose": "power"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ROAR",
+     "color": "#4ade80",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "push",
+   "on": "me",
+   "fx": [
+    "sparkle",
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "at": "front",
+     "expr": "angry",
+     "pose": "power",
+     "aura": "green"
+    }
+   }
+  },
+  {
+   "line": 4,
+   "cam": "crane",
+   "on": "me",
+   "fx": [
+    "flash",
+    "zoom",
+    "shake",
+    "sparkle"
+   ],
+   "board": "OLDEST COLOR|GREEN|DRAGON KEEPER",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "front",
+     "expr": "proud",
+     "pose": "arms_up",
+     "aura": "green",
+     "scale": 1.6,
+     "grow": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "GREEN",
+     "color": "#4ade80",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "w": 5,
+   "cam": "low",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "me": {
+     "at": "front",
+     "expr": "angry",
+     "pose": "fist"
+    }
+   }
+  },
+  {
+   "line": 5,
+   "cam": "wide",
+   "fx": [
+    "shake",
+    "flash"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "CRACK",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "drone",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "expr": "cry",
+     "pose": "fall"
+    }
+   }
+  },
+  {
+   "line": 7,
+   "set": "square",
+   "cam": "low",
+   "on": "bully",
+   "fx": [
+    "embers",
+    "zoom"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "power",
+     "aura": "red"
+    }
+   }
+  },
+  {
+   "line": 7,
+   "w": 6,
+   "cam": "medium",
+   "on": "pip",
+   "fx": [
+    "snow"
+   ],
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "dizzy",
+     "pose": "shiver",
+     "aura": "blue"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ACHOO",
+     "color": "#4ab8ff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "set": "academy",
+   "cam": "top",
+   "on": "mayor",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "scared",
+     "aura": "",
+     "scale": 0.35,
+     "grow": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "TINY",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "close",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "expr": "cry",
+     "pose": "sit"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "set": "square",
+   "cam": "wide",
+   "fx": [
+    "sparkle",
+    "confetti"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "me": {
+     "at": "hall",
+     "expr": "proud",
+     "pose": "walk",
+     "scale": 1
+    }
+   }
+  },
+  {
+   "line": 11,
+   "cam": "two",
+   "on": "sis",
+   "with": "pip",
+   "fx": [
+    "hearts"
+   ],
+   "acts": {
+    "sis": {
+     "at": "l",
+     "expr": "love",
+     "pose": "hold",
+     "aura": "pink"
+    },
+    "pip": {
+     "at": "r",
+     "expr": "shocked",
+     "pose": "hold",
+     "aura": "blue"
+    }
+   }
+  },
+  {
+   "line": 11,
+   "w": 7,
+   "cam": "close",
+   "on": "sis",
+   "fx": [
+    "hearts"
+   ],
+   "acts": {
+    "sis": {
+     "at": "l",
+     "expr": "smile",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PURR",
+     "color": "#ff7ab8",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "close",
+   "on": "pip",
+   "fx": [
+    "hearts"
+   ],
+   "acts": {
+    "pip": {
+     "at": "r",
+     "expr": "love",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BLUSH",
+     "color": "#ff7ab8",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "two",
+   "on": "bully",
+   "with": "me",
+   "acts": {
+    "bully": {
+     "at": "l",
+     "expr": "nervous",
+     "pose": "bow",
+     "talk": true
+    },
+    "me": {
+     "at": "r",
+     "expr": "smug",
+     "pose": "crossed"
+    }
+   }
+  },
+  {
+   "line": 13,
+   "w": 7,
+   "cam": "close",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "l",
+     "expr": "smile",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "SORRY",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "low",
+   "on": "me",
+   "fx": [
+    "sparkle",
+    "confetti"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "power",
+     "aura": "green"
+    }
+   }
+  },
+  {
+   "line": 15,
+   "set": "home",
+   "cam": "push",
+   "on": "me",
+   "fx": [
+    "night",
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "at": "couch",
+     "expr": "suspicious",
+     "pose": "sit",
+     "prop": "ball",
+     "aura": ""
+    }
+   }
+  },
+  {
+   "line": 15,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night",
+    "sparkle",
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "at": "couch",
+     "expr": "shocked",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "GLOW",
+     "color": "#4ade80",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "set": "academy",
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "power",
+     "prop": "",
+     "aura": "green",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

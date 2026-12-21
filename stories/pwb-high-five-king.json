@@ -1,0 +1,548 @@
+{
+ "id": "pwb-high-five-king",
+ "format": "powers",
+ "title": "In {TOWN}, A High Five Swaps Your Powers For A Day ✋",
+ "description": "In {TOWN}, a high five swaps powers for a day. I accidentally high-fived the king.",
+ "tags": [
+  "superpower",
+  "power swap",
+  "powers",
+  "funny story",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "high-five",
+  "swap",
+  "king",
+  "stopping time",
+  "socks"
+ ],
+ "lines": [
+  "In {TOWN}, if you high-five someone, you swap powers for a whole day.",
+  "That's why nobody high-fives in {TOWN}. Not even at sports.",
+  "My power is finding lost socks. That's it.",
+  "Then the king visited our school.",
+  "He held his hand up to wave, and I panicked and high-fived it.",
+  "The whole gym gasped.",
+  "The king's power is stopping time.",
+  "I snapped my fingers, and the whole town froze.",
+  "I tied the bully's shoes together. I ate every donut in the bakery.",
+  "Then I unfroze everything.",
+  "Meanwhile, the king had my power.",
+  "He found 400 lost socks and a crown he lost in 1990.",
+  "He said it was the best day of his life.",
+  "Now he won't high-five me back.",
+  "So I'm stuck stopping time, and he's out there finding socks.",
+  "Would you swap back?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "square",
+   "cam": "two",
+   "on": "pip",
+   "with": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "grin",
+     "pose": "arms_up"
+    },
+    "me": {
+     "at": "r",
+     "expr": "shocked",
+     "pose": "arms_up"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 8,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "flash",
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "at": "r",
+     "expr": "awe",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SWAP",
+     "color": "#ffd21f",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "set": "park",
+   "cam": "wide",
+   "fx": [
+    "freeze"
+   ],
+   "crowd": {
+    "mood": "frozen"
+   },
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "hold",
+     "prop": "ball"
+    }
+   }
+  },
+  {
+   "line": 1,
+   "w": 7,
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "suspicious",
+     "pose": "crossed",
+     "prop": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "NO",
+     "color": "#ff4a3a",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "set": "home",
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "me": {
+     "at": "couch",
+     "expr": "bored",
+     "pose": "hold",
+     "prop": "sign:SOCK"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SOCKS",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "set": "school",
+   "cam": "wide",
+   "fx": [
+    "confetti"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "king": {
+     "at": "door",
+     "expr": "proud",
+     "pose": "wave"
+    }
+   }
+  },
+  {
+   "line": 4,
+   "cam": "medium",
+   "on": "king",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "king": {
+     "at": "c",
+     "expr": "smile",
+     "pose": "wave"
+    }
+   }
+  },
+  {
+   "line": 4,
+   "w": 7,
+   "cam": "two",
+   "on": "me",
+   "with": "king",
+   "fx": [
+    "flash",
+    "shake"
+   ],
+   "acts": {
+    "me": {
+     "at": [
+      -2.4,
+      -7
+     ],
+     "expr": "nervous",
+     "pose": "arms_up",
+     "prop": ""
+    },
+    "king": {
+     "at": [
+      2.4,
+      -7
+     ],
+     "expr": "shocked",
+     "pose": "arms_up"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SLAP",
+     "color": "#ffd21f",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "wide",
+   "fx": [
+    "freeze"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "stickers": [
+    {
+     "text": "GASP",
+     "color": "#ffffff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "set": "academy",
+   "cam": "low",
+   "on": "king",
+   "fx": [
+    "sparkle",
+    "zoom"
+   ],
+   "board": "KING POWER|STOP TIME",
+   "acts": {
+    "king": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "power",
+     "aura": "blue"
+    }
+   }
+  },
+  {
+   "line": 7,
+   "set": "square",
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "flash",
+    "sparkle"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "point",
+     "aura": "blue"
+    }
+   }
+  },
+  {
+   "line": 7,
+   "w": 4,
+   "cam": "drone",
+   "fx": [
+    "freeze"
+   ],
+   "crowd": {
+    "mood": "frozen"
+   },
+   "stickers": [
+    {
+     "text": "FROZEN",
+     "color": "#4ab8ff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "medium",
+   "on": "bully",
+   "fx": [
+    "freeze"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "neutral",
+     "pose": "walk"
+    }
+   }
+  },
+  {
+   "line": 8,
+   "w": 4,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "grin",
+     "pose": "sneak"
+    }
+   }
+  },
+  {
+   "line": 8,
+   "w": 7,
+   "set": "shop",
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "freeze"
+   ],
+   "acts": {
+    "me": {
+     "at": "counter",
+     "expr": "love",
+     "pose": "hold",
+     "prop": "donut"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NOM",
+     "color": "#ffd21f",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "set": "square",
+   "cam": "wide",
+   "fx": [
+    "flash",
+    "shake"
+   ],
+   "crowd": {
+    "mood": "walk"
+   },
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "dizzy",
+     "pose": "fall"
+    },
+    "me": {
+     "at": "l",
+     "expr": "wink",
+     "pose": "crossed",
+     "prop": ""
+    }
+   }
+  },
+  {
+   "line": 10,
+   "set": "park",
+   "cam": "medium",
+   "on": "king",
+   "acts": {
+    "king": {
+     "at": "c",
+     "expr": "neutral",
+     "pose": "hold",
+     "prop": "sign:SOCK",
+     "aura": ""
+    }
+   }
+  },
+  {
+   "line": 11,
+   "cam": "wide",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "king": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "arms_up"
+    }
+   }
+  },
+  {
+   "line": 11,
+   "w": 7,
+   "cam": "close",
+   "on": "king",
+   "fx": [
+    "sparkle",
+    "zoom"
+   ],
+   "acts": {
+    "king": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "hold",
+     "prop": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "1990",
+     "color": "#ffd21f",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "two",
+   "on": "king",
+   "with": "pip",
+   "fx": [
+    "hearts"
+   ],
+   "acts": {
+    "king": {
+     "at": "l",
+     "expr": "cry",
+     "pose": "hug",
+     "talk": true
+    },
+    "pip": {
+     "at": "r",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 13,
+   "set": "square",
+   "cam": "two",
+   "on": "me",
+   "with": "king",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "worried",
+     "pose": "arms_up"
+    },
+    "king": {
+     "at": "r",
+     "expr": "smug",
+     "pose": "crossed"
+    }
+   }
+  },
+  {
+   "line": 13,
+   "w": 4,
+   "cam": "close",
+   "on": "king",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "king": {
+     "at": "r",
+     "expr": "suspicious",
+     "pose": "crossed"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NOPE",
+     "color": "#ff4a3a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "freeze"
+   ],
+   "crowd": {
+    "mood": "frozen"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sad",
+     "pose": "shrug",
+     "aura": "blue"
+    }
+   }
+  },
+  {
+   "line": 14,
+   "w": 6,
+   "set": "park",
+   "cam": "wide",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "king": {
+     "at": "far_l",
+     "expr": "grin",
+     "pose": "hold",
+     "prop": "sign:SOCK"
+    }
+   }
+  },
+  {
+   "line": 15,
+   "set": "square",
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

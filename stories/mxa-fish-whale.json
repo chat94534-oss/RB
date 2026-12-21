@@ -1,0 +1,532 @@
+{
+ "id": "mxa-fish-whale",
+ "format": "rule",
+ "title": "In {TOWN}, Feed Your Fish After 9 PM And It Grows 🐋",
+ "description": "In {TOWN}, feeding your fish after nine makes it grow a foot overnight. Pip didn't listen.",
+ "tags": [
+  "pet fish",
+  "whale",
+  "funny story",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "nine",
+  "foot",
+  "fish",
+  "thirty",
+  "feet",
+  "bathtub",
+  "pond"
+ ],
+ "lines": [
+  "In {TOWN}, if you feed your pet fish after nine PM, it grows one foot overnight.",
+  "Everyone knows the rule. Everyone feeds before nine.",
+  "Everyone except Pip.",
+  "He felt bad. His fish looked hungry.",
+  "Day one, his fish was too big for the bowl.",
+  "Day four, it was living in the bathtub.",
+  "Day ten, his mom moved it to the park pond.",
+  "By the end of the month, it was thirty feet long.",
+  "Kids rode it like a boat.",
+  "The mayor charged a dollar a ride.",
+  "Then the pond got too small.",
+  "Last night, it flopped out onto the street.",
+  "The whole town carried it to the lake.",
+  "Everyone cried when it swam away.",
+  "Pip cried the most.",
+  "This morning, he bought a new fish.",
+  "And it's already nine fifteen.",
+  "Would you feed it?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "home",
+   "cam": "medium",
+   "on": "pip",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "pip": {
+     "at": "table",
+     "pose": "hold",
+     "prop": "fish",
+     "expr": "smile"
+    }
+   },
+   "props": [
+    {
+     "name": "clock",
+     "at": [
+      0,
+      -9
+     ],
+     "scale": 2.5
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 11,
+   "cam": "close",
+   "on": "pip",
+   "fx": [
+    "night",
+    "zoom"
+   ],
+   "acts": {
+    "pip": {
+     "at": "table",
+     "pose": "hold",
+     "prop": "fish",
+     "expr": "awe"
+    }
+   },
+   "stickers": [
+    {
+     "text": "+1 FT",
+     "color": "#ffd21f",
+     "w": 13
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "set": "street",
+   "cam": "wide",
+   "crowd": {
+    "mood": "walk",
+    "prop": "fish"
+   },
+   "stickers": [
+    {
+     "text": "8:59",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "c",
+     "pose": "shrug",
+     "expr": "nervous",
+     "prop": "fish"
+    }
+   }
+  },
+  {
+   "line": 3,
+   "set": "home",
+   "cam": "medium",
+   "on": "pip",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "pip": {
+     "at": "table",
+     "pose": "hold",
+     "prop": "fish",
+     "expr": "sad"
+    }
+   },
+   "stickers": [
+    {
+     "text": "9:01",
+     "color": "#ff5a4a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "medium",
+   "on": "pip",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "pip": {
+     "at": "table",
+     "pose": "scared",
+     "expr": "shocked",
+     "prop": ""
+    }
+   },
+   "props": [
+    {
+     "name": "fish",
+     "at": [
+      0,
+      -1
+     ],
+     "scale": 3
+    }
+   ],
+   "stickers": [
+    {
+     "text": "DAY 1",
+     "color": "#ffffff",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "wide",
+   "acts": {
+    "pip": {
+     "at": "r",
+     "pose": "facepalm",
+     "expr": "worried"
+    }
+   },
+   "props": [
+    {
+     "name": "tub",
+     "at": [
+      -2,
+      -3
+     ],
+     "scale": 1
+    },
+    {
+     "name": "fish",
+     "at": [
+      -2,
+      -3
+     ],
+     "scale": 4
+    }
+   ],
+   "stickers": [
+    {
+     "text": "DAY 4",
+     "color": "#ffffff",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "set": "park",
+   "cam": "wide",
+   "acts": {
+    "mom": {
+     "at": "pond",
+     "pose": "point",
+     "expr": "worried"
+    },
+    "pip": {
+     "at": "l",
+     "expr": "nervous"
+    }
+   },
+   "props": [
+    {
+     "name": "whale",
+     "at": [
+      -8,
+      -6
+     ],
+     "scale": 0.6
+    }
+   ],
+   "stickers": [
+    {
+     "text": "DAY 10",
+     "color": "#ffffff",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "drone",
+   "fx": [
+    "zoom"
+   ],
+   "crowd": {
+    "mood": "watch",
+    "expr": "awe"
+   },
+   "props": [
+    {
+     "name": "whale",
+     "at": [
+      -8,
+      -6
+     ],
+     "scale": 2
+    }
+   ],
+   "stickers": [
+    {
+     "text": "30 FT",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "low",
+   "on": "pip",
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "pip": {
+     "at": [
+      -8,
+      -6
+     ],
+     "lift": 2.2,
+     "pose": "arms_up",
+     "expr": "grin"
+    },
+    "sis": {
+     "at": [
+      -6.5,
+      -6
+     ],
+     "lift": 2.2,
+     "pose": "cheer",
+     "expr": "grin"
+    }
+   },
+   "props": [
+    {
+     "name": "whale",
+     "at": [
+      -8,
+      -6
+     ],
+     "scale": 2
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "medium",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "bench",
+     "pose": "hold",
+     "prop": "money",
+     "expr": "smug",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "$1",
+     "color": "#7ce06a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "wide",
+   "fx": [
+    "shake"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "props": [
+    {
+     "name": "whale",
+     "at": [
+      -8,
+      -6
+     ],
+     "scale": 2.6
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "set": "street",
+   "cam": "wide",
+   "fx": [
+    "night",
+    "shake"
+   ],
+   "crowd": {
+    "mood": "scared"
+   },
+   "props": [
+    {
+     "name": "whale",
+     "at": [
+      0,
+      -1
+     ],
+     "scale": 2.6
+    }
+   ],
+   "stickers": [
+    {
+     "text": "FLOP",
+     "color": "#ff5a4a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "drone",
+   "crowd": {
+    "mood": "walk"
+   },
+   "acts": {
+    "pip": {
+     "at": "l",
+     "pose": "walk",
+     "expr": "worried"
+    },
+    "cop": {
+     "at": "r",
+     "pose": "walk",
+     "expr": "proud"
+    }
+   },
+   "props": [
+    {
+     "name": "whale",
+     "at": [
+      0,
+      -1
+     ],
+     "scale": 2.6
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "set": "park",
+   "cam": "wide",
+   "fx": [
+    "rain"
+   ],
+   "crowd": {
+    "mood": "watch",
+    "expr": "cry"
+   },
+   "props": [
+    {
+     "name": "whale",
+     "at": [
+      0,
+      -10
+     ],
+     "scale": 2.6
+    }
+   ],
+   "stickers": [
+    {
+     "text": "BYE",
+     "color": "#5fd0ff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "close",
+   "on": "pip",
+   "fx": [
+    "rain"
+   ],
+   "acts": {
+    "pip": {
+     "at": "c",
+     "pose": "wave",
+     "expr": "cry",
+     "lift": 0
+    }
+   }
+  },
+  {
+   "line": 15,
+   "set": "home",
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "table",
+     "pose": "hold",
+     "prop": "fish",
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NEW",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "cam": "close",
+   "on": "pip",
+   "fx": [
+    "night",
+    "zoom"
+   ],
+   "acts": {
+    "pip": {
+     "at": "table",
+     "pose": "hold",
+     "prop": "fish",
+     "expr": "nervous"
+    }
+   },
+   "props": [
+    {
+     "name": "clock",
+     "at": [
+      0,
+      -9
+     ],
+     "scale": 2.5
+    }
+   ],
+   "stickers": [
+    {
+     "text": "9:15",
+     "color": "#ff5a4a",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 17,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "at": "r",
+     "pose": "shrug",
+     "expr": "wink",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

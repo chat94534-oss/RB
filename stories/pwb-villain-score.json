@@ -1,0 +1,573 @@
+{
+ "id": "pwb-villain-score",
+ "format": "powers",
+ "title": "In {TOWN}, The Academy Board Shows Your Villain Score 😈",
+ "description": "In {TOWN}, the academy board shows your villain score. Mine was 99, until I read the small print.",
+ "tags": [
+  "villain origin",
+  "superpower",
+  "powers",
+  "plot twist",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "villain score",
+  "99",
+  "100",
+  "minus",
+  "small print"
+ ],
+ "lines": [
+  "In {TOWN}, the academy board shows your villain score.",
+  "Most kids get a 2 or a 3.",
+  "The bully got 40, and he's weirdly proud of it.",
+  "Pip got 0. He cried when he stepped on an ant.",
+  "Then I stepped up, and the board said 99.",
+  "The whole room backed away from me.",
+  "My own mom started sleeping with the lights on.",
+  "So I tried to prove it wrong.",
+  "I helped old ladies. I gave away my lunch. I even hugged the bully.",
+  "My score went up to 100.",
+  "Then I finally read the small print under my name.",
+  "It wasn't a villain score. It was how many villains you'll stop.",
+  "Then I saw one name with a minus sign.",
+  "The teacher's. Minus one thousand.",
+  "And he just saw me notice. Would you want to know your score?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "academy",
+   "cam": "wide",
+   "fx": [
+    "sparkle"
+   ],
+   "board": "VILLAIN SCORE|STEP UP|NO CRYING",
+   "crowd": {
+    "mood": "watch"
+   }
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "close",
+   "on": "teacher",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "smug",
+     "pose": "point",
+     "prop": "clipboard"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SCORE",
+     "color": "#c070ff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "sis",
+   "board": "SIS: 2",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "sis": {
+     "at": "c",
+     "expr": "bored",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "2",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "low",
+   "on": "bully",
+   "fx": [
+    "embers"
+   ],
+   "board": "BULLY: 40",
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "power",
+     "aura": "red"
+    }
+   },
+   "stickers": [
+    {
+     "text": "40",
+     "color": "#ff4a3a",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "w": 6,
+   "cam": "close",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "crossed"
+    }
+   }
+  },
+  {
+   "line": 3,
+   "cam": "medium",
+   "on": "pip",
+   "board": "PIP: 0",
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "wave"
+    }
+   },
+   "stickers": [
+    {
+     "text": "0",
+     "color": "#4ade80",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "w": 4,
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "cry",
+     "pose": "shrug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ANT",
+     "color": "#ffffff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "push",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 4,
+   "w": 6,
+   "cam": "low",
+   "on": "me",
+   "fx": [
+    "redalert",
+    "flash",
+    "zoom"
+   ],
+   "board": "YOU: 99|!!!",
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "scared",
+     "aura": "purple"
+    }
+   },
+   "stickers": [
+    {
+     "text": "99",
+     "color": "#ff4a3a",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "wide",
+   "fx": [
+    "redalert"
+   ],
+   "crowd": {
+    "mood": "scared"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "worried",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 6,
+   "set": "home",
+   "cam": "medium",
+   "on": "mom",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "mom": {
+     "at": "couch",
+     "expr": "nervous",
+     "pose": "sit",
+     "prop": "lamp"
+    }
+   }
+  },
+  {
+   "line": 6,
+   "w": 5,
+   "cam": "close",
+   "on": "mom",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "mom": {
+     "at": "couch",
+     "expr": "worried",
+     "pose": "shiver"
+    }
+   },
+   "stickers": [
+    {
+     "text": "LIGHTS",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "set": "street",
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "fist",
+     "aura": ""
+    }
+   }
+  },
+  {
+   "line": 8,
+   "cam": "two",
+   "on": "me",
+   "with": "grandma",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "smile",
+     "pose": "hold",
+     "prop": "backpack"
+    },
+    "grandma": {
+     "at": "r",
+     "expr": "love",
+     "pose": "walk"
+    }
+   }
+  },
+  {
+   "line": 8,
+   "w": 5,
+   "set": "school",
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": [
+      -2.4,
+      -7
+     ],
+     "expr": "grin",
+     "pose": "hold",
+     "prop": "pizza"
+    }
+   }
+  },
+  {
+   "line": 8,
+   "w": 10,
+   "cam": "two",
+   "on": "me",
+   "with": "bully",
+   "fx": [
+    "hearts"
+   ],
+   "acts": {
+    "me": {
+     "at": [
+      -2.4,
+      -7
+     ],
+     "expr": "love",
+     "pose": "hug",
+     "prop": ""
+    },
+    "bully": {
+     "at": [
+      2.4,
+      -7
+     ],
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "HUG",
+     "color": "#ff7ab8",
+     "w": 12
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "set": "academy",
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "flash",
+    "zoom"
+   ],
+   "board": "YOU: 100",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "100",
+     "color": "#ff4a3a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "push",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "board",
+     "expr": "suspicious",
+     "pose": "think"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "board": "VILLAINS|YOU WILL STOP|100",
+   "acts": {
+    "me": {
+     "at": "board",
+     "expr": "awe",
+     "pose": "point"
+    }
+   }
+  },
+  {
+   "line": 11,
+   "cam": "crane",
+   "on": "me",
+   "fx": [
+    "flash",
+    "sparkle",
+    "zoom"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "power",
+     "aura": "gold",
+     "grow": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "HERO",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "w": 7,
+   "cam": "wide",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "arms_up"
+    },
+    "pip": {
+     "at": "far_l",
+     "expr": "awe",
+     "pose": "cheer"
+    }
+   }
+  },
+  {
+   "line": 12,
+   "cam": "push",
+   "on": "me",
+   "fx": [
+    "slowpush",
+    "redalert"
+   ],
+   "board": "TEACHER: -1000",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "board",
+     "expr": "suspicious",
+     "pose": "think"
+    }
+   }
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "teacher",
+   "fx": [
+    "redalert",
+    "zoom"
+   ],
+   "acts": {
+    "teacher": {
+     "at": "door",
+     "expr": "neutral",
+     "pose": "idle",
+     "prop": ""
+    }
+   }
+  },
+  {
+   "line": 13,
+   "w": 2,
+   "cam": "push",
+   "on": "teacher",
+   "fx": [
+    "redalert",
+    "embers"
+   ],
+   "acts": {
+    "teacher": {
+     "at": "door",
+     "expr": "smug",
+     "pose": "crossed"
+    }
+   },
+   "stickers": [
+    {
+     "text": "-1000",
+     "color": "#ff4a3a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "ots",
+   "on": "teacher",
+   "with": "me",
+   "fx": [
+    "redalert"
+   ],
+   "acts": {
+    "teacher": {
+     "at": "door",
+     "expr": "suspicious",
+     "pose": "idle",
+     "face": "me"
+    }
+   }
+  },
+  {
+   "line": 14,
+   "w": 5,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "zoom",
+    "shake"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "worried",
+     "pose": "scared",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

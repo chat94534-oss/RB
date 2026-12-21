@@ -1,0 +1,408 @@
+{
+ "id": "mxa-deepest-ocean",
+ "format": "science",
+ "title": "What Happens At The Bottom Of The Deepest Ocean? 🌊",
+ "description": "The real Challenger Deep, explained with the people of {TOWN}: darkness, cold and crushing pressure.",
+ "tags": [
+  "science",
+  "ocean",
+  "Mariana Trench",
+  "facts",
+  "animation"
+ ],
+ "keys": [
+  "Challenger",
+  "eleven",
+  "Everest",
+  "mile",
+  "thousand",
+  "eight",
+  "tons"
+ ],
+ "lines": [
+  "What happens if you go to the deepest spot in the ocean?",
+  "It's called Challenger Deep, in the Mariana Trench.",
+  "It's almost eleven kilometers down. About thirty-six thousand feet.",
+  "If you dropped Mount Everest in, its peak would still be more than a mile underwater.",
+  "After about a thousand meters, the sunlight is gone.",
+  "It's pitch black, and close to freezing.",
+  "And the pressure is over a thousand times what you feel up here.",
+  "That's about eight tons on every square inch.",
+  "Without a special sub, you'd be crushed.",
+  "But things still live down there.",
+  "Tiny shrimp-like creatures called amphipods crawl along the bottom.",
+  "Far fewer people have been to the bottom than to space.",
+  "Back in {TOWN}, Pip says he's been to the bottom of the pool.",
+  "It's four feet deep.",
+  "Would you ride a sub down there?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "park",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "pond",
+     "pose": "point",
+     "expr": "suspicious"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 8,
+   "cam": "top",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "at": "pond",
+     "expr": "awe"
+    }
+   },
+   "stickers": [
+    {
+     "text": "DEEPEST",
+     "color": "#5fd0ff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "set": "school",
+   "cam": "medium",
+   "on": "teacher",
+   "board": "CHALLENGER DEEP",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "pose": "point",
+     "prop": "book",
+     "expr": "proud",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 2,
+   "cam": "close",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "smile",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "11 KM",
+     "color": "#ffd21f",
+     "w": 2
+    },
+    {
+     "text": "36K FT",
+     "color": "#5fd0ff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "set": "stage",
+   "cam": "crane",
+   "on": "king",
+   "acts": {
+    "king": {
+     "at": "c",
+     "scale": 4,
+     "stack": 4,
+     "stackColor": "#f4f6f8",
+     "expr": "proud",
+     "face": "cam"
+    }
+   },
+   "stickers": [
+    {
+     "text": "EVEREST",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "w": 8,
+   "cam": "drone",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "king": {
+     "at": "c",
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "+1 MILE",
+     "color": "#5fd0ff",
+     "w": 14
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "park",
+   "cam": "wide",
+   "fx": [
+    "night"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "hold",
+     "prop": "lamp",
+     "expr": "nervous"
+    }
+   },
+   "stickers": [
+    {
+     "text": "1,000 M",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night",
+    "snow"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "shiver",
+     "expr": "worried"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BRRR",
+     "color": "#5fd0ff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "night",
+    "shake"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "scared",
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "1,000x",
+     "color": "#ff5a4a",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "set": "stage",
+   "cam": "low",
+   "on": "dad",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "dad": {
+     "at": "c",
+     "pose": "hold",
+     "prop": "crate",
+     "expr": "dizzy",
+     "face": "cam"
+    }
+   },
+   "props": [
+    {
+     "name": "crate",
+     "at": [
+      0,
+      -0.5
+     ],
+     "scale": 1.5
+    }
+   ],
+   "stickers": [
+    {
+     "text": "8 TONS",
+     "color": "#ff5a4a",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "close",
+   "on": "dad",
+   "fx": [
+    "redalert"
+   ],
+   "acts": {
+    "dad": {
+     "at": "c",
+     "prop": "",
+     "pose": "fall",
+     "expr": "dizzy"
+    }
+   },
+   "stickers": [
+    {
+     "text": "CRUNCH",
+     "color": "#ff5a4a",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "set": "park",
+   "cam": "medium",
+   "on": "pip",
+   "fx": [
+    "night",
+    "sparkle"
+   ],
+   "acts": {
+    "pip": {
+     "at": "c",
+     "pose": "hold",
+     "prop": "lamp",
+     "expr": "awe"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "cam": "close",
+   "on": "pip",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "pip": {
+     "at": "c",
+     "pose": "hold",
+     "prop": "fish",
+     "expr": "love"
+    }
+   },
+   "stickers": [
+    {
+     "text": "AMPHIPOD",
+     "color": "#ff8fc0",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "set": "square",
+   "cam": "wide",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "teacher": {
+     "at": "c",
+     "pose": "crossed",
+     "prop": "",
+     "expr": "proud",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "SPACE",
+     "color": "#ffffff",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "set": "park",
+   "cam": "two",
+   "on": "pip",
+   "with": "me",
+   "acts": {
+    "pip": {
+     "at": "l",
+     "pose": "arms_up",
+     "prop": "",
+     "expr": "proud",
+     "talk": true
+    },
+    "me": {
+     "at": "r",
+     "pose": "crossed",
+     "prop": "",
+     "expr": "suspicious"
+    }
+   }
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "l",
+     "pose": "shrug",
+     "expr": "smug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "4 FT",
+     "color": "#ffffff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "r",
+     "pose": "point",
+     "expr": "wink",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

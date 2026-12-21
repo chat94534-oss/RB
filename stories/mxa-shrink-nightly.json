@@ -1,0 +1,494 @@
+{
+ "id": "mxa-shrink-nightly",
+ "format": "whatif",
+ "title": "What If Everyone In {TOWN} Shrank By Half Every Night? 🔍",
+ "description": "What if everyone in {TOWN} shrank by half every time they slept? Grandma took a nap.",
+ "tags": [
+  "what if",
+  "tiny",
+  "shrinking",
+  "funny story",
+  "animation"
+ ],
+ "keys": [
+  "half",
+  "night",
+  "ants",
+  "pea",
+  "matchbox",
+  "awake"
+ ],
+ "lines": [
+  "What if everyone in {TOWN} shrank by half every night?",
+  "Night one, every door handle was above my head.",
+  "Night two, I needed a ladder to get on the couch.",
+  "Night three, my cereal bowl was a swimming pool.",
+  "Night four, one crumb of pizza fed the whole family.",
+  "Night five, we were the size of ants.",
+  "One raindrop could knock you over.",
+  "The mayor gave a speech from the top of a donut.",
+  "Then the scientists figured it out.",
+  "It only happens when you sleep.",
+  "So the whole town stopped sleeping.",
+  "We stayed awake for three days straight.",
+  "Everyone stopped shrinking.",
+  "But nobody told my grandma.",
+  "She took a nap. Now she's the size of a pea.",
+  "We keep her in a matchbox. She says it's cozy.",
+  "Could you stay awake to stay big?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "street",
+   "cam": "wide",
+   "fx": [
+    "night"
+   ],
+   "crowd": {
+    "mood": "sleep"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "idle",
+     "expr": "sleepy"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "scale": 0.5,
+     "grow": true,
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "HALF",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "set": "home",
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "door",
+     "scale": 0.5,
+     "pose": "jump",
+     "expr": "worried"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NIGHT 1",
+     "color": "#ffffff",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "couch",
+     "scale": 0.25,
+     "grow": true,
+     "pose": "jump",
+     "expr": "nervous"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NIGHT 2",
+     "color": "#ffffff",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "me": {
+     "at": "table",
+     "scale": 0.18,
+     "grow": true,
+     "pose": "spin",
+     "expr": "grin"
+    }
+   },
+   "props": [
+    {
+     "name": "cup",
+     "at": [
+      2,
+      -1
+     ],
+     "scale": 4
+    }
+   ],
+   "stickers": [
+    {
+     "text": "POOL",
+     "color": "#5fd0ff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "table",
+     "scale": 0.12
+    },
+    "mom": {
+     "at": [
+      3,
+      -1
+     ],
+     "scale": 0.12,
+     "pose": "cheer",
+     "expr": "grin"
+    },
+    "dad": {
+     "at": [
+      1,
+      -1
+     ],
+     "scale": 0.12,
+     "pose": "cheer",
+     "expr": "grin"
+    }
+   },
+   "props": [
+    {
+     "name": "pizza",
+     "at": [
+      2,
+      0
+     ],
+     "scale": 2
+    }
+   ],
+   "stickers": [
+    {
+     "text": "NIGHT 4",
+     "color": "#ffffff",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "set": "park",
+   "cam": "top",
+   "crowd": {
+    "mood": "walk",
+    "scale": [
+     0.06,
+     0.08
+    ]
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "scale": 0.07,
+     "pose": "walk",
+     "expr": "worried"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ANTS",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "rain",
+    "shake"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "fall",
+     "expr": "dizzy"
+    }
+   }
+  },
+  {
+   "line": 7,
+   "set": "square",
+   "cam": "low",
+   "on": "mayor",
+   "crowd": {
+    "mood": "watch",
+    "scale": [
+     0.06,
+     0.08
+    ]
+   },
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "scale": 0.07,
+     "lift": 0.5,
+     "pose": "point",
+     "prop": "megaphone",
+     "expr": "proud",
+     "talk": true
+    }
+   },
+   "props": [
+    {
+     "name": "donut",
+     "at": [
+      0,
+      0
+     ],
+     "scale": 2
+    }
+   ],
+   "stickers": [
+    {
+     "text": "DONUT",
+     "color": "#ff8fc0",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "set": "school",
+   "cam": "medium",
+   "on": "teacher",
+   "board": "SLEEP = SHRINK",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "scale": 0.07,
+     "pose": "point",
+     "prop": "clipboard",
+     "expr": "shocked",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 9,
+   "cam": "close",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "suspicious",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "SLEEP",
+     "color": "#ff5a4a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "set": "square",
+   "cam": "wide",
+   "fx": [
+    "night"
+   ],
+   "crowd": {
+    "mood": "watch",
+    "scale": [
+     0.06,
+     0.08
+    ],
+    "expr": "nervous"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "scale": 0.07,
+     "pose": "crossed",
+     "expr": "angry"
+    }
+   }
+  },
+  {
+   "line": 11,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night",
+    "shake"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "shiver",
+     "expr": "dizzy",
+     "prop": "cup"
+    }
+   },
+   "stickers": [
+    {
+     "text": "72 HRS",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "wide",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "cheer",
+    "scale": [
+     0.06,
+     0.08
+    ]
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "cheer",
+     "expr": "grin",
+     "prop": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "STOP",
+     "color": "#7ce06a",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "set": "home",
+   "cam": "push",
+   "on": "grandma",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "grandma": {
+     "at": "couch",
+     "scale": 0.07,
+     "pose": "sit",
+     "expr": "sleepy"
+    }
+   }
+  },
+  {
+   "line": 14,
+   "cam": "top",
+   "on": "grandma",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "grandma": {
+     "at": "couch",
+     "scale": 0.02,
+     "grow": true,
+     "pose": "sit",
+     "expr": "sleepy"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PEA",
+     "color": "#7ce06a",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "grandma",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "grandma": {
+     "at": "table",
+     "scale": 0.02,
+     "pose": "wave",
+     "expr": "smile"
+    }
+   },
+   "props": [
+    {
+     "name": "crate",
+     "at": [
+      0,
+      -1
+     ],
+     "scale": 0.15
+    }
+   ],
+   "stickers": [
+    {
+     "text": "COZY",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "at": "r",
+     "scale": 0.07,
+     "pose": "shrug",
+     "expr": "sleepy",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

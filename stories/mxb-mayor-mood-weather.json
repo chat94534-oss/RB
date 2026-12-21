@@ -1,0 +1,520 @@
+{
+ "id": "mxb-mayor-mood-weather",
+ "format": "rule",
+ "title": "In {TOWN}, The Weather Matches The Mayor's Mood 🌧️",
+ "description": "In {TOWN}, the weather follows the mayor's mood. It rained for three weeks, so we set him up with the baker.",
+ "tags": [
+  "town rules",
+  "weather",
+  "funny story",
+  "animation",
+  "crush"
+ ],
+ "keys": [
+  "mood",
+  "sunny",
+  "hails",
+  "rains",
+  "three",
+  "crush",
+  "baker",
+  "snowing",
+  "waiting"
+ ],
+ "lines": [
+  "In {TOWN}, the weather matches the mayor's mood.",
+  "When he's happy, it's sunny. When he's angry, it hails.",
+  "When he's sad, it rains for days.",
+  "And for three weeks straight, it had been raining.",
+  "Because the mayor has a crush on the baker.",
+  "And he's way too scared to tell her.",
+  "So me and Pip made a plan.",
+  "We sent the baker a cake with a note that said, from the mayor.",
+  "She read it, and smiled.",
+  "The rain stopped. The whole town cheered.",
+  "She said yes to one date, at the park, on Friday.",
+  "Sunshine every single day.",
+  "But then Friday came.",
+  "The mayor got so nervous,",
+  "it started snowing in the middle of summer.",
+  "The whole park froze, with the baker still waiting on the bench.",
+  "So would you tell the mayor she's still waiting?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "square",
+   "cam": "low",
+   "on": "mayor",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "expr": "smile",
+     "pose": "arms_up"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 5,
+   "cam": "close",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "expr": "proud"
+    }
+   },
+   "stickers": [
+    {
+     "text": "MOOD",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "wide",
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "wave"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SUNNY",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "w": 6,
+   "cam": "close",
+   "on": "mayor",
+   "fx": [
+    "snow",
+    "shake"
+   ],
+   "crowd": {
+    "mood": "scared"
+   },
+   "acts": {
+    "mayor": {
+     "expr": "angry",
+     "pose": "fist"
+    }
+   },
+   "stickers": [
+    {
+     "text": "HAIL",
+     "color": "#ffffff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "mayor",
+   "fx": [
+    "rain"
+   ],
+   "acts": {
+    "mayor": {
+     "expr": "sad",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "RAIN",
+     "color": "#5fe0ff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "wide",
+   "fx": [
+    "rain",
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "walk",
+    "prop": "umbrella",
+    "expr": "bored"
+   },
+   "stickers": [
+    {
+     "text": "3 WEEKS",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "close",
+   "on": "mayor",
+   "fx": [
+    "rain",
+    "hearts"
+   ],
+   "crowd": {
+    "mood": "hidden",
+    "prop": ""
+   },
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "expr": "love"
+    }
+   }
+  },
+  {
+   "line": 4,
+   "w": 6,
+   "set": "shop",
+   "cam": "medium",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "at": "counter",
+     "expr": "smile",
+     "prop": "cake",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "CRUSH",
+     "color": "#ff8fc0",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "set": "square",
+   "cam": "close",
+   "on": "mayor",
+   "fx": [
+    "rain"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SCARED",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "set": "park",
+   "cam": "two",
+   "on": "me",
+   "with": "pip",
+   "fx": [
+    "rain"
+   ],
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "grin",
+     "talk": true,
+     "prop": "umbrella"
+    },
+    "pip": {
+     "at": "r",
+     "expr": "smug",
+     "pose": "crossed"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PLAN",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "set": "shop",
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "door",
+     "prop": "cake",
+     "pose": "sneak",
+     "expr": "grin"
+    }
+   }
+  },
+  {
+   "line": 7,
+   "w": 8,
+   "cam": "two",
+   "on": "baker",
+   "with": "pip",
+   "acts": {
+    "baker": {
+     "at": "counter",
+     "prop": "sign:FROM THE MAYOR",
+     "pose": "hold",
+     "expr": "awe"
+    },
+    "pip": {
+     "at": "c",
+     "prop": "",
+     "expr": "wink"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FROM MAYOR",
+     "color": "#ffd21f",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "close",
+   "on": "baker",
+   "fx": [
+    "hearts"
+   ],
+   "acts": {
+    "baker": {
+     "expr": "love",
+     "prop": ""
+    }
+   }
+  },
+  {
+   "line": 9,
+   "set": "square",
+   "cam": "wide",
+   "fx": [
+    "confetti"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "arms_up"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SUN!",
+     "color": "#ffd21f",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "w": 4,
+   "cam": "drone",
+   "crowd": {
+    "mood": "dance"
+   }
+  },
+  {
+   "line": 10,
+   "cam": "two",
+   "on": "mayor",
+   "with": "baker",
+   "fx": [
+    "hearts"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "l",
+     "expr": "love"
+    },
+    "baker": {
+     "at": "r",
+     "expr": "smile",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "YES",
+     "color": "#ff8fc0",
+     "w": 2
+    },
+    {
+     "text": "FRIDAY",
+     "color": "#ffffff",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "set": "park",
+   "cam": "wide",
+   "crowd": {
+    "mood": "walk",
+    "prop": "icecream"
+   },
+   "stickers": [
+    {
+     "text": "SUNNY",
+     "color": "#ffd21f",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "push",
+   "on": "mayor",
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "hidden",
+    "prop": ""
+   },
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FRIDAY",
+     "color": "#ffffff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "mayor",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "mayor": {
+     "expr": "worried",
+     "pose": "shiver"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NERVOUS",
+     "color": "#ff5a4a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "wide",
+   "fx": [
+    "snow",
+    "flash"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "mayor": {
+     "at": "far_r",
+     "pose": "shiver",
+     "expr": "worried"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SNOW",
+     "color": "#ffffff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "drone",
+   "fx": [
+    "snow",
+    "freeze"
+   ],
+   "crowd": {
+    "mood": "frozen"
+   }
+  },
+  {
+   "line": 15,
+   "w": 6,
+   "cam": "medium",
+   "on": "baker",
+   "fx": [
+    "snow",
+    "slowpush"
+   ],
+   "acts": {
+    "baker": {
+     "at": "bench",
+     "pose": "sit",
+     "expr": "sad"
+    }
+   },
+   "stickers": [
+    {
+     "text": "WAITING",
+     "color": "#ff8fc0",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "snow"
+   ],
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "wink",
+     "talk": true,
+     "prop": ""
+    }
+   }
+  }
+ ]
+}

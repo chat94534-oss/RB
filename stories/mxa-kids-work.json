@@ -1,0 +1,501 @@
+{
+ "id": "mxa-kids-work",
+ "format": "whatif",
+ "title": "What If Kids Ran {TOWN} And Adults Went To School? 🏫",
+ "description": "What if the kids of {TOWN} went to work and the adults went back to school?",
+ "tags": [
+  "what if",
+  "role swap",
+  "school",
+  "funny story",
+  "animation"
+ ],
+ "keys": [
+  "kids",
+  "adults",
+  "school",
+  "bakery",
+  "mayor",
+  "dessert",
+  "report"
+ ],
+ "lines": [
+  "What if kids in {TOWN} went to work, and adults went to school?",
+  "My dad sits at my old desk now.",
+  "He raises his hand to go to the bathroom.",
+  "The teacher makes him wait.",
+  "My mom got detention for checking her phone.",
+  "Meanwhile, I run the bakery.",
+  "Every cake is ninety percent frosting.",
+  "Pip became the town cop.",
+  "He gives out tickets for being boring.",
+  "He gave my grandma three tickets for knitting too slowly.",
+  "My sister became the mayor.",
+  "Her first law: dessert before dinner.",
+  "Her second law: bedtime is optional.",
+  "By Friday, the whole town was sticky, tired, and broke.",
+  "Then the adults got their report cards.",
+  "Straight A's. Every single one.",
+  "Because they'd done it all before.",
+  "So they asked for their jobs back, and we said no.",
+  "Which job would YOU take?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "square",
+   "cam": "wide",
+   "fx": [
+    "confetti"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "arms_up",
+     "expr": "grin",
+     "prop": "clipboard"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 8,
+   "set": "school",
+   "cam": "wide",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "dad": {
+     "at": "desk2",
+     "pose": "sit",
+     "expr": "bored",
+     "prop": "backpack"
+    },
+    "mom": {
+     "at": "desk3",
+     "pose": "sit",
+     "expr": "nervous"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ADULTS",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "dad",
+   "acts": {
+    "dad": {
+     "at": "desk5",
+     "pose": "sit",
+     "expr": "sad"
+    }
+   },
+   "stickers": [
+    {
+     "text": "MY DESK",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "close",
+   "on": "dad",
+   "acts": {
+    "dad": {
+     "at": "desk5",
+     "pose": "arms_up",
+     "expr": "nervous"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PLEASE",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "two",
+   "on": "teacher",
+   "with": "dad",
+   "acts": {
+    "teacher": {
+     "at": [
+      -2.4,
+      -1
+     ],
+     "pose": "crossed",
+     "expr": "smug",
+     "talk": true
+    },
+    "dad": {
+     "at": [
+      2.4,
+      0
+     ],
+     "pose": "shiver",
+     "expr": "worried"
+    }
+   },
+   "stickers": [
+    {
+     "text": "WAIT",
+     "color": "#ff5a4a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "medium",
+   "on": "mom",
+   "fx": [
+    "redalert"
+   ],
+   "acts": {
+    "mom": {
+     "at": "desk3",
+     "pose": "hold",
+     "prop": "phone",
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BUSTED",
+     "color": "#ff5a4a",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "set": "square",
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "bakery",
+     "pose": "hold",
+     "prop": "cake",
+     "expr": "proud"
+    }
+   }
+  },
+  {
+   "line": 6,
+   "set": "shop",
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "me": {
+     "at": "counter",
+     "pose": "hold",
+     "prop": "cake",
+     "expr": "love"
+    }
+   },
+   "stickers": [
+    {
+     "text": "90%",
+     "color": "#ff8fc0",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "set": "street",
+   "cam": "low",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "c",
+     "pose": "crossed",
+     "prop": "clipboard",
+     "expr": "smug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "COP",
+     "color": "#5fd0ff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "two",
+   "on": "pip",
+   "with": "baker",
+   "acts": {
+    "pip": {
+     "at": "l",
+     "pose": "point",
+     "expr": "suspicious",
+     "talk": true
+    },
+    "baker": {
+     "at": "r",
+     "pose": "shrug",
+     "expr": "bored"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BORING",
+     "color": "#ff5a4a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "set": "park",
+   "cam": "two",
+   "on": "pip",
+   "with": "grandma",
+   "acts": {
+    "pip": {
+     "at": "l",
+     "pose": "hold",
+     "prop": "clipboard",
+     "expr": "angry",
+     "talk": true
+    },
+    "grandma": {
+     "at": "bench",
+     "pose": "sit",
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "x3",
+     "color": "#ff5a4a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "set": "square",
+   "cam": "low",
+   "on": "sis",
+   "fx": [
+    "confetti"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "sis": {
+     "at": "hall",
+     "pose": "arms_up",
+     "expr": "proud",
+     "prop": "trophy"
+    }
+   },
+   "stickers": [
+    {
+     "text": "MAYOR",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "medium",
+   "on": "sis",
+   "acts": {
+    "sis": {
+     "at": "c",
+     "pose": "hold",
+     "prop": "icecream",
+     "expr": "grin",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "LAW 1",
+     "color": "#ffd21f",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "medium",
+   "on": "sis",
+   "acts": {
+    "sis": {
+     "at": "c",
+     "pose": "point",
+     "prop": "megaphone",
+     "expr": "wink",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "LAW 2",
+     "color": "#ffd21f",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "drone",
+   "fx": [
+    "night"
+   ],
+   "crowd": {
+    "mood": "sleep",
+    "prop": "candy"
+   },
+   "stickers": [
+    {
+     "text": "BROKE",
+     "color": "#ff5a4a",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "set": "school",
+   "cam": "medium",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "pose": "hold",
+     "prop": "clipboard",
+     "expr": "neutral"
+    }
+   }
+  },
+  {
+   "line": 15,
+   "cam": "wide",
+   "fx": [
+    "confetti"
+   ],
+   "board": "A A A A",
+   "acts": {
+    "dad": {
+     "at": "desk2",
+     "pose": "cheer",
+     "expr": "proud",
+     "prop": "trophy"
+    },
+    "mom": {
+     "at": "desk3",
+     "pose": "cheer",
+     "expr": "grin",
+     "prop": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "A+",
+     "color": "#ffd21f",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "cam": "close",
+   "on": "dad",
+   "acts": {
+    "dad": {
+     "at": "desk2",
+     "pose": "shrug",
+     "expr": "smug",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 17,
+   "set": "square",
+   "cam": "two",
+   "on": "dad",
+   "with": "me",
+   "acts": {
+    "dad": {
+     "at": "l",
+     "pose": "hug",
+     "prop": "",
+     "expr": "nervous",
+     "talk": true
+    },
+    "me": {
+     "at": "r",
+     "pose": "crossed",
+     "prop": "cake",
+     "expr": "smug"
+    }
+   }
+  },
+  {
+   "line": 17,
+   "w": 8,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "r",
+     "pose": "crossed",
+     "expr": "smug",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "NO",
+     "color": "#ff5a4a",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 18,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "point",
+     "expr": "wink",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

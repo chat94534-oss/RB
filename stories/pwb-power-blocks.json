@@ -1,0 +1,598 @@
+{
+ "id": "pwb-power-blocks",
+ "format": "powers",
+ "title": "In {TOWN}, Your Power Level Floats Above Your Head 🧱",
+ "description": "In {TOWN}, your power level floats above your head as blocks. The bully has ten. I have one.",
+ "tags": [
+  "superpower",
+  "power level",
+  "powers",
+  "funny story",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "blocks",
+  "ten",
+  "one",
+  "forty",
+  "roof"
+ ],
+ "lines": [
+  "In {TOWN}, your power level floats above your head as blocks.",
+  "The bully has ten blocks. He has to duck through doors.",
+  "Pip has five, and he balances his cap on top.",
+  "My sister has seven, and she uses them as a bookshelf.",
+  "I have one. One tiny block.",
+  "Today the academy held the stack trial.",
+  "Everyone had to power up as hard as they could.",
+  "The bully screamed, and his stack shot up to twenty.",
+  "Then it got too tall and fell right on his head.",
+  "Pip's tower wobbled straight into the ceiling fan.",
+  "I just stood there, calm, with my one block.",
+  "Then I breathed in... and it started growing.",
+  "Ten. Twenty. Forty.",
+  "It went straight through the roof.",
+  "Turns out my block was never small. It was just folded.",
+  "Now planes have to fly around me. Would you want one block or ten?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "square",
+   "cam": "wide",
+   "crowd": {
+    "mood": "walk",
+    "stack": [
+     1,
+     8
+    ]
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "neutral",
+     "pose": "walk",
+     "stack": 1,
+     "stackColor": "#ffd21f"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 7,
+   "cam": "close",
+   "on": "me",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BLOCKS",
+     "color": "#ffd21f",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "set": "street",
+   "cam": "low",
+   "on": "bully",
+   "fx": [
+    "embers"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "crossed",
+     "stack": 10,
+     "stackColor": "#ff4a3a"
+    }
+   },
+   "stickers": [
+    {
+     "text": "10",
+     "color": "#ff4a3a",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "w": 6,
+   "cam": "medium",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "door",
+     "expr": "angry",
+     "pose": "sneak"
+    }
+   },
+   "stickers": [
+    {
+     "text": "DUCK",
+     "color": "#ffffff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "set": "park",
+   "cam": "medium",
+   "on": "pip",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "idle",
+     "stack": 5,
+     "stackColor": "#4ab8ff"
+    }
+   },
+   "stickers": [
+    {
+     "text": "5",
+     "color": "#4ab8ff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "set": "home",
+   "cam": "medium",
+   "on": "sis",
+   "acts": {
+    "sis": {
+     "at": "couch",
+     "expr": "bored",
+     "pose": "sit",
+     "stack": 7,
+     "stackColor": "#ff7ab8",
+     "prop": "book"
+    }
+   },
+   "stickers": [
+    {
+     "text": "7",
+     "color": "#ff7ab8",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "square",
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sad",
+     "pose": "shrug"
+    }
+   }
+  },
+  {
+   "line": 4,
+   "w": 3,
+   "cam": "top",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "bored",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "1",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "set": "academy",
+   "cam": "wide",
+   "fx": [
+    "sparkle"
+   ],
+   "board": "STACK TRIAL|POWER UP|TALLEST WINS",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "bully": {
+     "at": "l",
+     "expr": "smug",
+     "pose": "power"
+    },
+    "pip": {
+     "at": "far_l",
+     "expr": "nervous",
+     "pose": "idle"
+    },
+    "me": {
+     "at": "far_r",
+     "expr": "worried",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 6,
+   "cam": "close",
+   "on": "teacher",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "grin",
+     "pose": "point",
+     "prop": "megaphone",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 7,
+   "cam": "crane",
+   "on": "bully",
+   "fx": [
+    "shake",
+    "embers",
+    "zoom"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "power",
+     "aura": "red",
+     "stack": 20,
+     "grow": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "20",
+     "color": "#ff4a3a",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "wide",
+   "fx": [
+    "shake"
+   ],
+   "crowd": {
+    "mood": "laugh"
+   },
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   }
+  },
+  {
+   "line": 8,
+   "w": 6,
+   "cam": "close",
+   "on": "bully",
+   "fx": [
+    "shake",
+    "flash"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "dizzy",
+     "pose": "fall",
+     "stack": 0,
+     "aura": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "BONK",
+     "color": "#ffd21f",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "medium",
+   "on": "pip",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "worried",
+     "pose": "power",
+     "stack": 12,
+     "grow": true
+    }
+   }
+  },
+  {
+   "line": 9,
+   "w": 5,
+   "cam": "close",
+   "on": "pip",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "dizzy",
+     "pose": "spin",
+     "stack": 0
+    }
+   },
+   "stickers": [
+    {
+     "text": "WOBBLE",
+     "color": "#4ab8ff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "push",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "neutral",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 11,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "sparkle",
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "power"
+    }
+   }
+  },
+  {
+   "line": 11,
+   "w": 5,
+   "cam": "low",
+   "on": "me",
+   "fx": [
+    "sparkle",
+    "shake"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "power",
+     "aura": "gold",
+     "stack": 4,
+     "grow": true
+    }
+   }
+  },
+  {
+   "line": 12,
+   "cam": "crane",
+   "on": "me",
+   "fx": [
+    "flash",
+    "zoom",
+    "shake",
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "arms_up",
+     "stack": 40,
+     "grow": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "10",
+     "color": "#ffd21f",
+     "w": 0
+    },
+    {
+     "text": "20",
+     "color": "#ffd21f",
+     "w": 1
+    },
+    {
+     "text": "40",
+     "color": "#ffd21f",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "set": "square",
+   "cam": "drone",
+   "fx": [
+    "shake",
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "me": {
+     "at": "hall",
+     "expr": "proud",
+     "pose": "arms_up"
+    }
+   }
+  },
+  {
+   "line": 13,
+   "w": 3,
+   "cam": "crane",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "me": {
+     "at": "hall",
+     "expr": "grin",
+     "pose": "power"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ROOF",
+     "color": "#ff4a3a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "crossed",
+     "aura": ""
+    }
+   }
+  },
+  {
+   "line": 14,
+   "w": 6,
+   "cam": "two",
+   "on": "pip",
+   "with": "bully",
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "awe",
+     "pose": "idle"
+    },
+    "bully": {
+     "at": "r",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FOLDED",
+     "color": "#ffd21f",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "drone",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 15,
+   "w": 7,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

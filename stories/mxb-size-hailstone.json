@@ -1,0 +1,611 @@
+{
+ "id": "mxb-size-hailstone",
+ "format": "size",
+ "title": "How Big Can A Hailstone Get, Next To You? 🧊",
+ "description": "From peas to the record-breaker: hailstones lined up next to the people of {TOWN}.",
+ "tags": [
+  "size comparison",
+  "hail",
+  "weather",
+  "facts",
+  "animation"
+ ],
+ "keys": [
+  "peas",
+  "golf",
+  "baseball",
+  "softball",
+  "eight",
+  "inches",
+  "two",
+  "pounds",
+  "hundred",
+  "freezer",
+  "record",
+  "umbrella"
+ ],
+ "lines": [
+  "How big can a hailstone get next to you?",
+  "Most hail is tiny, like peas.",
+  "Some is as big as a golf ball. That dents cars.",
+  "Some is the size of a baseball. That breaks windows.",
+  "Some is as big as a softball. That smashes through roofs.",
+  "But the biggest hailstone ever found in America fell in South Dakota.",
+  "Eight inches wide.",
+  "About as big as my head.",
+  "It weighed almost two pounds.",
+  "And giant hail can fall faster than a hundred miles an hour.",
+  "That's faster than a car on the highway.",
+  "The man who found it put it in his freezer to save it.",
+  "It's still the record, more than fifteen years later.",
+  "Back in {TOWN}, Pip thinks he can catch one.",
+  "With an umbrella.",
+  "The umbrella lost.",
+  "Would you try to catch one?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "stage",
+   "cam": "wide",
+   "fx": [
+    "snow"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "idle"
+    }
+   },
+   "props": [
+    {
+     "name": "ball",
+     "at": [
+      2.2,
+      1
+     ],
+     "scale": 0.9
+    }
+   ],
+   "stickers": [
+    {
+     "text": "HAIL",
+     "color": "#5fe0ff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 5,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "snow"
+   ],
+   "acts": {
+    "me": {
+     "expr": "nervous"
+    }
+   },
+   "stickers": [
+    {
+     "text": "???",
+     "color": "#ffffff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "me",
+   "props": [
+    {
+     "name": "ball",
+     "at": [
+      1.2,
+      1
+     ],
+     "scale": 0.08
+    }
+   ],
+   "acts": {
+    "me": {
+     "at": "l",
+     "pose": "point",
+     "expr": "smile"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PEA",
+     "color": "#7cf08a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "me",
+   "props": [
+    {
+     "name": "ball",
+     "at": [
+      1.2,
+      1
+     ],
+     "scale": 0.2
+    }
+   ],
+   "acts": {
+    "me": {
+     "at": "l",
+     "pose": "point",
+     "expr": "suspicious"
+    }
+   },
+   "stickers": [
+    {
+     "text": "GOLF",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "w": 7,
+   "set": "street",
+   "cam": "medium",
+   "on": "cop",
+   "fx": [
+    "snow",
+    "shake"
+   ],
+   "acts": {
+    "cop": {
+     "at": "car",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "DENTS",
+     "color": "#ff5a4a",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "set": "stage",
+   "cam": "medium",
+   "on": "me",
+   "props": [
+    {
+     "name": "ball",
+     "at": [
+      1.2,
+      1
+     ],
+     "scale": 0.3
+    }
+   ],
+   "acts": {
+    "me": {
+     "at": "l",
+     "pose": "point",
+     "expr": "worried"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BASEBALL",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "w": 6,
+   "set": "home",
+   "cam": "close",
+   "on": "dad",
+   "fx": [
+    "snow",
+    "flash"
+   ],
+   "acts": {
+    "dad": {
+     "at": "tv",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "CRASH",
+     "color": "#ff5a4a",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "stage",
+   "cam": "medium",
+   "on": "me",
+   "props": [
+    {
+     "name": "ball",
+     "at": [
+      1.2,
+      1
+     ],
+     "scale": 0.42
+    }
+   ],
+   "acts": {
+    "me": {
+     "at": "l",
+     "pose": "scared",
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SOFTBALL",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "w": 6,
+   "set": "home",
+   "cam": "wide",
+   "fx": [
+    "snow",
+    "shake"
+   ],
+   "props": [
+    {
+     "name": "rubble",
+     "at": "c"
+    }
+   ],
+   "acts": {
+    "grandma": {
+     "at": "couch",
+     "pose": "sit",
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ROOF",
+     "color": "#ff5a4a",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "set": "stage",
+   "cam": "wide",
+   "fx": [
+    "slowpush"
+   ],
+   "props": [
+    {
+     "name": "ball",
+     "at": [
+      0,
+      1
+     ],
+     "scale": 0.9
+    }
+   ],
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "awe"
+    }
+   },
+   "stickers": [
+    {
+     "text": "RECORD",
+     "color": "#ffd21f",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "push",
+   "on": "me",
+   "fx": [
+    "zoom"
+   ],
+   "props": [
+    {
+     "name": "ball",
+     "at": [
+      1.4,
+      1
+     ],
+     "scale": 0.9
+    }
+   ],
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "arms_up"
+    }
+   },
+   "stickers": [
+    {
+     "text": "8 IN",
+     "color": "#ffd21f",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "close",
+   "on": "me",
+   "props": [
+    {
+     "name": "ball",
+     "at": [
+      1.4,
+      1
+     ],
+     "scale": 0.9
+    }
+   ],
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "dizzy",
+     "pose": "point"
+    }
+   },
+   "stickers": [
+    {
+     "text": "MY HEAD",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "medium",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "at": "c",
+     "prop": "ball",
+     "pose": "hold",
+     "expr": "nervous"
+    }
+   },
+   "stickers": [
+    {
+     "text": "2 LB",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "set": "street",
+   "cam": "low",
+   "on": "me",
+   "fx": [
+    "snow",
+    "shake"
+   ],
+   "crowd": {
+    "mood": "run"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "run",
+     "expr": "worried"
+    }
+   },
+   "stickers": [
+    {
+     "text": "100 MPH",
+     "color": "#ff5a4a",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "wide",
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "walk"
+   },
+   "acts": {
+    "cop": {
+     "at": "car",
+     "pose": "sit",
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FASTER",
+     "color": "#ffffff",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "set": "home",
+   "cam": "medium",
+   "on": "dad",
+   "acts": {
+    "dad": {
+     "at": "kitchen",
+     "prop": "ball",
+     "pose": "hold",
+     "expr": "proud"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FREEZER",
+     "color": "#5fe0ff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "set": "stage",
+   "cam": "low",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "props": [
+    {
+     "name": "trophy",
+     "at": [
+      1.6,
+      1
+     ],
+     "scale": 2
+    }
+   ],
+   "acts": {
+    "me": {
+     "at": "l",
+     "pose": "point",
+     "expr": "awe"
+    }
+   },
+   "stickers": [
+    {
+     "text": "15+ YRS",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "set": "park",
+   "cam": "medium",
+   "on": "pip",
+   "fx": [
+    "snow"
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "pip": {
+     "at": "c",
+     "pose": "crossed",
+     "expr": "smug",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 14,
+   "cam": "low",
+   "on": "pip",
+   "fx": [
+    "snow"
+   ],
+   "acts": {
+    "pip": {
+     "at": "c",
+     "prop": "umbrella",
+     "pose": "hold",
+     "expr": "proud"
+    }
+   },
+   "stickers": [
+    {
+     "text": "UMBRELLA",
+     "color": "#5fe0ff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "push",
+   "on": "pip",
+   "fx": [
+    "flash",
+    "shake"
+   ],
+   "crowd": {
+    "mood": "laugh"
+   },
+   "acts": {
+    "pip": {
+     "at": "c",
+     "prop": "",
+     "pose": "fall",
+     "expr": "dizzy"
+    }
+   },
+   "props": [
+    {
+     "name": "rubble",
+     "at": "c"
+    }
+   ],
+   "stickers": [
+    {
+     "text": "LOST",
+     "color": "#ff5a4a",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "snow"
+   ],
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "wink",
+     "talk": true,
+     "pose": "idle"
+    }
+   }
+  }
+ ]
+}

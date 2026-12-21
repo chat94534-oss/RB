@@ -1,0 +1,524 @@
+{
+ "id": "mxb-compliment-money",
+ "format": "rule",
+ "title": "In {TOWN}, You Pay For Everything With Compliments 💬",
+ "description": "In {TOWN}, money is worthless. You pay with compliments. The bully was broke, so I taught him.",
+ "tags": [
+  "town rules",
+  "money",
+  "compliments",
+  "funny story",
+  "animation"
+ ],
+ "keys": [
+  "compliments",
+  "donut",
+  "rich",
+  "millionaire",
+  "three",
+  "ugly",
+  "enough",
+  "richest",
+  "hat",
+  "town",
+  "hall"
+ ],
+ "lines": [
+  "In {TOWN}, you don't pay with money. You pay with compliments.",
+  "A donut costs one nice thing. A bike, ten.",
+  "The baker's rich, because everyone loves her bread.",
+  "My grandma is a millionaire. She compliments everyone.",
+  "But the bully hasn't eaten in three days.",
+  "He's never said a nice thing in his life.",
+  "At lunch, he stared at a pizza and tried.",
+  "Your shoes are... less ugly than yesterday.",
+  "The cash register said, not enough.",
+  "So I taught him. Every day after school.",
+  "Day one, he made the teacher cry. Happy tears.",
+  "Day five, he bought a whole cake.",
+  "By Friday, he was the richest kid in {TOWN}.",
+  "Then he walked into the town hall and told the mayor,",
+  "your hat is the greatest hat in history.",
+  "He bought the whole town hall.",
+  "Now he's the mayor, and his first law is, no more compliments.",
+  "So what would you buy with one nice word?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "shop",
+   "cam": "two",
+   "on": "me",
+   "with": "baker",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "grin",
+     "talk": true
+    },
+    "baker": {
+     "at": "counter",
+     "expr": "smile"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NO $",
+     "color": "#ff5a4a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 7,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "expr": "smug",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "NICE",
+     "color": "#ffd21f",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "close",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "at": "counter",
+     "prop": "donut",
+     "pose": "hold",
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "1 NICE",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "w": 6,
+   "set": "street",
+   "cam": "wide",
+   "crowd": {
+    "mood": "walk"
+   },
+   "acts": {
+    "me": {
+     "at": "road",
+     "pose": "run",
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "10",
+     "color": "#ffffff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "set": "square",
+   "cam": "medium",
+   "on": "baker",
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "baker": {
+     "at": "bakery",
+     "expr": "proud",
+     "prop": "money",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "RICH",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "low",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "c",
+     "expr": "proud",
+     "prop": "money",
+     "pose": "arms_up"
+    }
+   },
+   "stickers": [
+    {
+     "text": "$$$",
+     "color": "#7cf08a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "w": 5,
+   "cam": "two",
+   "on": "grandma",
+   "with": "cop",
+   "acts": {
+    "grandma": {
+     "at": "l",
+     "expr": "smile",
+     "talk": true,
+     "pose": "point"
+    },
+    "cop": {
+     "at": "r",
+     "expr": "love"
+    }
+   }
+  },
+  {
+   "line": 4,
+   "set": "street",
+   "cam": "close",
+   "on": "bully",
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "sad",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "3 DAYS",
+     "color": "#ff5a4a",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "medium",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "expr": "angry",
+     "pose": "crossed"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ZERO",
+     "color": "#ff5a4a",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "set": "shop",
+   "cam": "medium",
+   "on": "bully",
+   "props": [
+    {
+     "name": "pizza",
+     "at": "counter"
+    }
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "suspicious",
+     "pose": "think"
+    }
+   }
+  },
+  {
+   "line": 7,
+   "cam": "close",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "expr": "nervous",
+     "talk": true,
+     "pose": "point"
+    }
+   },
+   "stickers": [
+    {
+     "text": "UGLY?",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "close",
+   "on": "baker",
+   "fx": [
+    "redalert"
+   ],
+   "acts": {
+    "baker": {
+     "at": "counter",
+     "expr": "suspicious",
+     "prop": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "NOPE",
+     "color": "#ff5a4a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "set": "school",
+   "cam": "wide",
+   "board": "NICE WORDS 101",
+   "acts": {
+    "me": {
+     "at": "board",
+     "pose": "point",
+     "talk": true,
+     "expr": "proud"
+    },
+    "bully": {
+     "at": "desk2",
+     "pose": "sit",
+     "expr": "bored"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "cam": "medium",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "c",
+     "talk": true,
+     "expr": "smile"
+    },
+    "teacher": {
+     "at": "teacher",
+     "expr": "cry"
+    }
+   },
+   "stickers": [
+    {
+     "text": "DAY 1",
+     "color": "#ffffff",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "w": 4,
+   "cam": "close",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "teacher",
+     "expr": "cry",
+     "pose": "hug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "HAPPY",
+     "color": "#7cf08a",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "set": "shop",
+   "cam": "medium",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "c",
+     "prop": "cake",
+     "pose": "hold",
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "DAY 5",
+     "color": "#ffffff",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "set": "square",
+   "cam": "low",
+   "on": "bully",
+   "fx": [
+    "confetti"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "bully": {
+     "at": "c",
+     "prop": "money",
+     "pose": "arms_up",
+     "expr": "proud"
+    }
+   },
+   "stickers": [
+    {
+     "text": "RICHEST",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "wide",
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "bully": {
+     "at": "back",
+     "pose": "walk",
+     "face": "away",
+     "prop": ""
+    },
+    "mayor": {
+     "at": [
+      0,
+      -9
+     ],
+     "expr": "suspicious"
+    }
+   }
+  },
+  {
+   "line": 14,
+   "cam": "two",
+   "on": "bully",
+   "with": "mayor",
+   "acts": {
+    "bully": {
+     "at": "l",
+     "talk": true,
+     "expr": "grin",
+     "pose": "point"
+    },
+    "mayor": {
+     "at": "r",
+     "expr": "love"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BEST HAT",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "drone",
+   "fx": [
+    "flash"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "stickers": [
+    {
+     "text": "SOLD",
+     "color": "#ff5a4a",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "cam": "low",
+   "on": "bully",
+   "fx": [
+    "redalert"
+   ],
+   "crowd": {
+    "mood": "frozen",
+    "expr": "nervous"
+   },
+   "acts": {
+    "bully": {
+     "at": "c",
+     "pose": "point",
+     "expr": "smug",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "MAYOR?!",
+     "color": "#ffffff",
+     "w": 3
+    },
+    {
+     "text": "NO NICE",
+     "color": "#ff5a4a",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 17,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "wink",
+     "talk": true,
+     "pose": "idle"
+    }
+   }
+  }
+ ]
+}

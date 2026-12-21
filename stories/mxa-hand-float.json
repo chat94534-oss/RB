@@ -1,0 +1,464 @@
+{
+ "id": "mxa-hand-float",
+ "format": "rule",
+ "title": "In {TOWN}, Raising Your Hand Makes You Float ✋",
+ "description": "In {TOWN}, every time you raise your hand in class, you float a little higher. I never have.",
+ "tags": [
+  "school",
+  "floating",
+  "funny story",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "raise",
+  "hand",
+  "float",
+  "foot",
+  "pizza",
+  "ceiling"
+ ],
+ "lines": [
+  "In {TOWN}, every time you raise your hand in class, you float one foot higher.",
+  "And it never wears off.",
+  "Pip answers every question, so he sits on the ceiling now.",
+  "The teacher has to hand him his tests on a broom.",
+  "Smart kids float. Quiet kids, like me, stay on the ground.",
+  "I've never raised my hand. Not once.",
+  "Then on Tuesday, the teacher asked one question.",
+  "Who wants free pizza?",
+  "Every hand in the room shot up.",
+  "The whole class floated right out the window.",
+  "Pip floated over the town hall.",
+  "The teacher floated over the bakery.",
+  "The mayor says they'll come back down by June.",
+  "I was the only one left on the ground.",
+  "With thirty pizzas.",
+  "Turns out the pizza was for whoever stayed.",
+  "Would you raise your hand?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "school",
+   "cam": "wide",
+   "board": "ASK = FLOAT",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "pip": {
+     "at": "desk2",
+     "pose": "arms_up",
+     "expr": "grin"
+    },
+    "teacher": {
+     "at": "teacher",
+     "pose": "point",
+     "expr": "smile"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 10,
+   "cam": "low",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "desk2",
+     "lift": 1.5,
+     "grow": true,
+     "pose": "float",
+     "expr": "awe"
+    }
+   },
+   "stickers": [
+    {
+     "text": "+1 FT",
+     "color": "#ffd21f",
+     "w": 13
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "desk2",
+     "pose": "float",
+     "expr": "smug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FOREVER",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "low",
+   "on": "pip",
+   "crowd": {
+    "mood": "watch",
+    "expr": "awe"
+   },
+   "acts": {
+    "pip": {
+     "at": "c",
+     "lift": 6,
+     "pose": "sit",
+     "expr": "proud",
+     "prop": "book"
+    }
+   },
+   "stickers": [
+    {
+     "text": "CEILING",
+     "color": "#ffd21f",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "two",
+   "on": "teacher",
+   "with": "pip",
+   "acts": {
+    "teacher": {
+     "at": "l",
+     "pose": "hold",
+     "prop": "broom",
+     "expr": "bored",
+     "face": "pip"
+    },
+    "pip": {
+     "at": "r",
+     "lift": 6,
+     "pose": "float",
+     "expr": "grin"
+    }
+   }
+  },
+  {
+   "line": 4,
+   "cam": "wide",
+   "crowd": {
+    "mood": "idle"
+   },
+   "acts": {
+    "pip": {
+     "at": "desk1",
+     "lift": 5
+    },
+    "sis": {
+     "at": "desk3",
+     "lift": 3,
+     "pose": "float",
+     "expr": "smug"
+    },
+    "me": {
+     "at": "desk5",
+     "pose": "sit",
+     "expr": "bored"
+    }
+   }
+  },
+  {
+   "line": 4,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "desk5",
+     "pose": "sit",
+     "expr": "bored",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 5,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "desk5",
+     "pose": "crossed",
+     "expr": "smug",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "0",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "medium",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "pose": "point",
+     "expr": "smug",
+     "prop": "clipboard",
+     "talk": true
+    }
+   },
+   "board": "TUESDAY"
+  },
+  {
+   "line": 7,
+   "cam": "close",
+   "on": "teacher",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "pose": "hold",
+     "prop": "pizza",
+     "expr": "wink",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "FREE",
+     "color": "#ffd21f",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "wide",
+   "fx": [
+    "flash"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "pip": {
+     "at": "desk1",
+     "lift": 7,
+     "pose": "arms_up",
+     "expr": "grin"
+    },
+    "sis": {
+     "at": "desk3",
+     "lift": 5,
+     "pose": "arms_up",
+     "expr": "grin"
+    },
+    "teacher": {
+     "at": "teacher",
+     "pose": "arms_up",
+     "expr": "grin",
+     "lift": 2
+    }
+   }
+  },
+  {
+   "line": 9,
+   "set": "street",
+   "cam": "drone",
+   "fx": [
+    "zoom"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "pip": {
+     "at": "c",
+     "lift": 12,
+     "grow": true,
+     "pose": "float",
+     "expr": "shocked"
+    },
+    "sis": {
+     "at": "l",
+     "lift": 9,
+     "grow": true,
+     "pose": "scared",
+     "expr": "worried"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BYE",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "set": "square",
+   "cam": "drone",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "hall",
+     "lift": 18,
+     "pose": "float",
+     "expr": "worried"
+    }
+   },
+   "stickers": [
+    {
+     "text": "HELP",
+     "color": "#ff5a4a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "crane",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "bakery",
+     "lift": 14,
+     "pose": "scared",
+     "expr": "shocked"
+    }
+   }
+  },
+  {
+   "line": 12,
+   "cam": "low",
+   "on": "mayor",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "pose": "shrug",
+     "expr": "nervous",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "JUNE",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "set": "school",
+   "cam": "pull",
+   "on": "me",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "idle",
+     "expr": "neutral"
+    }
+   }
+  },
+  {
+   "line": 14,
+   "cam": "wide",
+   "fx": [
+    "confetti"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "arms_up",
+     "expr": "love"
+    }
+   },
+   "props": [
+    {
+     "name": "pizza",
+     "at": [
+      -2,
+      -2
+     ],
+     "scale": 3
+    },
+    {
+     "name": "pizza",
+     "at": [
+      2,
+      -2
+     ],
+     "scale": 3
+    },
+    {
+     "name": "pizza",
+     "at": [
+      0,
+      -6
+     ],
+     "scale": 3
+    }
+   ],
+   "stickers": [
+    {
+     "text": "30",
+     "color": "#ffd21f",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "hold",
+     "prop": "pizza",
+     "expr": "smug",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 16,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "point",
+     "expr": "wink",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

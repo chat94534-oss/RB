@@ -1,0 +1,481 @@
+{
+ "id": "grandma-power",
+ "format": "powers",
+ "title": "In {TOWN}, You Get The Same Power As Your Grandma 🧶",
+ "description": "In {TOWN}, you inherit your grandma's power. Hers is knitting. Really, really fast.",
+ "tags": [
+  "superpower",
+  "aura",
+  "hero academy",
+  "funny story",
+  "animation",
+  "town rules",
+  "grandma"
+ ],
+ "keys": [
+  "grandma",
+  "knitting",
+  "sweater",
+  "pink",
+  "coziest"
+ ],
+ "lines": [
+  "In {TOWN}, you get the same power as your grandma.",
+  "The bully's grandma can bend steel. So can he.",
+  "Pip's grandma can run faster than a car. So can he.",
+  "My grandma's power? Knitting. Really, really fast.",
+  "So my power is knitting.",
+  "At the academy, they call me Sweater Boy.",
+  "On trial day, the bully's punch went wild.",
+  "He smashed the board and charged at the crowd.",
+  "Pip tried to run, but he got knocked flat.",
+  "Everyone screamed. I grabbed two pencils and a ball of yarn.",
+  "Grandma stood up in the crowd and yelled, now!",
+  "Our auras lit up at the same time, bright pink.",
+  "In one second, I knitted the bully into a giant sweater.",
+  "Only his face stuck out. He couldn't move.",
+  "The teacher gave me an A-plus.",
+  "And the bully says it's the coziest he's ever been.",
+  "What's your grandma's power?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "home",
+   "cam": "two",
+   "on": "grandma",
+   "with": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "grandma": {
+     "at": "l",
+     "expr": "love",
+     "pose": "hold",
+     "aura": "pink"
+    },
+    "me": {
+     "at": "r",
+     "expr": "smile",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 7,
+   "cam": "close",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "l",
+     "expr": "wink",
+     "pose": "power"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SAME",
+     "color": "#ff6fb5",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "set": "academy",
+   "cam": "low",
+   "on": "bully",
+   "fx": [
+    "embers"
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "fist",
+     "aura": "red"
+    }
+   },
+   "stickers": [
+    {
+     "text": "STEEL",
+     "color": "#ff4a3a",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "pip",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "run",
+     "aura": "blue"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ZOOM",
+     "color": "#5fd0ff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "set": "home",
+   "cam": "medium",
+   "on": "grandma",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "grandma": {
+     "at": "couch",
+     "expr": "proud",
+     "pose": "hold",
+     "prop": "ball",
+     "aura": ""
+    }
+   }
+  },
+  {
+   "line": 3,
+   "w": 4,
+   "cam": "close",
+   "on": "grandma",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "grandma": {
+     "at": "couch",
+     "expr": "grin",
+     "pose": "spin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FAST",
+     "color": "#ff6fb5",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "bored",
+     "pose": "hold",
+     "prop": "ball"
+    }
+   }
+  },
+  {
+   "line": 5,
+   "set": "academy",
+   "cam": "wide",
+   "crowd": {
+    "mood": "laugh"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sad",
+     "pose": "hold"
+    },
+    "bully": {
+     "at": "l",
+     "expr": "grin",
+     "pose": "point"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SWEATER",
+     "color": "#ff6fb5",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "low",
+   "on": "bully",
+   "fx": [
+    "embers",
+    "flash"
+   ],
+   "board": "TRIAL DAY",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "fist"
+    }
+   }
+  },
+  {
+   "line": 7,
+   "cam": "wide",
+   "fx": [
+    "shake",
+    "redalert"
+   ],
+   "board": "ERR|ERR",
+   "crowd": {
+    "mood": "scared"
+   },
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "run"
+    }
+   },
+   "props": [
+    {
+     "name": "rubble",
+     "at": [
+      0,
+      -7
+     ],
+     "scale": 1.2
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "medium",
+   "on": "pip",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "pip": {
+     "at": "r",
+     "expr": "dizzy",
+     "pose": "fall"
+    }
+   }
+  },
+  {
+   "line": 9,
+   "cam": "wide",
+   "fx": [
+    "redalert"
+   ],
+   "crowd": {
+    "mood": "run"
+   },
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "worried",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 9,
+   "w": 3,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "angry",
+     "pose": "hold",
+     "prop": "ball"
+    }
+   },
+   "stickers": [
+    {
+     "text": "YARN",
+     "color": "#ff6fb5",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "medium",
+   "on": "grandma",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "grandma": {
+     "at": "far_r",
+     "expr": "angry",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "NOW!",
+     "color": "#ff4a3a",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "crane",
+   "on": "me",
+   "fx": [
+    "flash",
+    "zoom",
+    "sparkle",
+    "embers"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "angry",
+     "pose": "power",
+     "aura": "pink"
+    },
+    "grandma": {
+     "at": "far_r",
+     "expr": "angry",
+     "pose": "power",
+     "aura": "pink"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PINK",
+     "color": "#ff6fb5",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "medium",
+   "on": "bully",
+   "fx": [
+    "shake",
+    "sparkle"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "idle",
+     "tint": "#ff8fc0"
+    }
+   },
+   "stickers": [
+    {
+     "text": "1 SEC",
+     "color": "#ffffff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "shiver"
+    }
+   }
+  },
+  {
+   "line": 14,
+   "cam": "medium",
+   "on": "teacher",
+   "fx": [
+    "confetti"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "proud",
+     "pose": "hold",
+     "prop": "sign:A+"
+    }
+   }
+  },
+  {
+   "line": 15,
+   "cam": "two",
+   "on": "bully",
+   "with": "me",
+   "acts": {
+    "bully": {
+     "at": "l",
+     "expr": "love",
+     "pose": "sit"
+    },
+    "me": {
+     "at": "r",
+     "expr": "proud",
+     "pose": "crossed",
+     "aura": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "COZY",
+     "color": "#ff6fb5",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "r",
+     "expr": "wink",
+     "pose": "point",
+     "prop": "",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

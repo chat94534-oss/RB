@@ -1,0 +1,481 @@
+{
+ "id": "mxb-whatif-body-swap",
+ "format": "whatif",
+ "title": "What If Everyone In {TOWN} Swapped Bodies For A Day? 🔄",
+ "description": "What if everyone in {TOWN} woke up as someone else? I became my mom. The bully became Grandma.",
+ "tags": [
+  "what if",
+  "body swap",
+  "funny story",
+  "animation",
+  "family"
+ ],
+ "keys": [
+  "swap",
+  "mom",
+  "job",
+  "hard",
+  "grandma",
+  "knitted",
+  "day",
+  "off",
+  "grammar",
+  "principal",
+  "midnight",
+  "purpose"
+ ],
+ "lines": [
+  "What if everyone in {TOWN} woke up in someone else's body?",
+  "I woke up as my mom. She woke up as me.",
+  "She had to go to my school. I had to go to her job.",
+  "Turns out her job is really hard.",
+  "Meanwhile, the bully woke up as Grandma.",
+  "He knitted a sweater, and he kind of liked it.",
+  "Pip woke up as the mayor, and gave the whole town a day off.",
+  "The teacher became the cop and ticketed everyone for bad grammar.",
+  "By lunch, my mom was the most popular kid in my class.",
+  "By dinner, she'd been sent to the principal twice.",
+  "At midnight, everyone swapped back.",
+  "My mom hugged me and said, I'm sorry I ever said school was easy.",
+  "But one person didn't swap back.",
+  "The bully stayed in Grandma's body. On purpose.",
+  "Who would you want to swap with?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "home",
+   "cam": "wide",
+   "fx": [
+    "night",
+    "flash"
+   ],
+   "acts": {
+    "me": {
+     "at": "couch",
+     "pose": "sit",
+     "expr": "sleepy"
+    },
+    "mom": {
+     "at": "r",
+     "expr": "sleepy"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SWAP",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   }
+  },
+  {
+   "line": 1,
+   "cam": "two",
+   "on": "mom",
+   "with": "me",
+   "acts": {
+    "mom": {
+     "at": "r",
+     "pose": "jump",
+     "expr": "grin",
+     "prop": "backpack"
+    },
+    "me": {
+     "at": "l",
+     "pose": "facepalm",
+     "expr": "worried"
+    }
+   },
+   "stickers": [
+    {
+     "text": "MOM?",
+     "color": "#ffffff",
+     "w": 5
+    },
+    {
+     "text": "ME?",
+     "color": "#ffffff",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "set": "school",
+   "cam": "medium",
+   "on": "mom",
+   "board": "WELCOME BACK",
+   "acts": {
+    "mom": {
+     "at": "desk2",
+     "pose": "sit",
+     "expr": "grin",
+     "prop": "backpack"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SCHOOL",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "w": 7,
+   "set": "shop",
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "counter",
+     "prop": "clipboard",
+     "pose": "hold",
+     "expr": "nervous"
+    }
+   },
+   "stickers": [
+    {
+     "text": "JOB",
+     "color": "#ffffff",
+     "w": 13
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "shake"
+   ],
+   "crowd": {
+    "mood": "run"
+   },
+   "acts": {
+    "me": {
+     "at": "counter",
+     "expr": "dizzy",
+     "pose": "shrug",
+     "prop": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "HARD",
+     "color": "#ff5a4a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "home",
+   "cam": "push",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "couch",
+     "expr": "angry",
+     "pose": "crossed"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BULLY?",
+     "color": "#ff5a4a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "medium",
+   "on": "grandma",
+   "fx": [
+    "hearts"
+   ],
+   "acts": {
+    "grandma": {
+     "at": "couch",
+     "pose": "sit",
+     "expr": "love",
+     "prop": "gift"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SWEATER",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "set": "square",
+   "cam": "low",
+   "on": "mayor",
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "pose": "cheer",
+     "expr": "grin",
+     "talk": true,
+     "prop": "megaphone"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PIP?",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "w": 6,
+   "cam": "drone",
+   "fx": [
+    "confetti"
+   ],
+   "crowd": {
+    "mood": "dance"
+   },
+   "stickers": [
+    {
+     "text": "DAY OFF",
+     "color": "#7cf08a",
+     "w": 12
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "set": "street",
+   "cam": "two",
+   "on": "cop",
+   "with": "pip",
+   "acts": {
+    "cop": {
+     "at": "l",
+     "prop": "clipboard",
+     "pose": "point",
+     "expr": "suspicious",
+     "talk": true
+    },
+    "pip": {
+     "at": "r",
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "GRAMMAR",
+     "color": "#ff5a4a",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "set": "school",
+   "cam": "wide",
+   "acts": {
+    "mom": {
+     "at": "c",
+     "pose": "dance",
+     "expr": "grin",
+     "prop": ""
+    },
+    "sis": {
+     "at": "desk1",
+     "pose": "cheer",
+     "expr": "grin"
+    },
+    "pip": {
+     "at": "desk3",
+     "pose": "cheer",
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "POPULAR",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "close",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "teacher",
+     "pose": "point",
+     "expr": "angry",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "2X",
+     "color": "#ff5a4a",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "set": "home",
+   "cam": "wide",
+   "fx": [
+    "night",
+    "flash"
+   ],
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "dizzy",
+     "pose": "spin"
+    },
+    "mom": {
+     "at": "r",
+     "expr": "dizzy",
+     "pose": "spin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SWAP",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "two",
+   "on": "mom",
+   "with": "me",
+   "fx": [
+    "hearts"
+   ],
+   "acts": {
+    "mom": {
+     "at": "r",
+     "pose": "hug",
+     "expr": "cry",
+     "talk": true
+    },
+    "me": {
+     "at": "l",
+     "pose": "hug",
+     "expr": "love"
+    }
+   }
+  },
+  {
+   "line": 11,
+   "w": 7,
+   "cam": "close",
+   "on": "mom",
+   "acts": {
+    "mom": {
+     "expr": "sad",
+     "talk": true,
+     "pose": "hug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SORRY",
+     "color": "#ff8fc0",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "push",
+   "on": "me",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "suspicious",
+     "pose": "think"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ONE",
+     "color": "#ff5a4a",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "medium",
+   "on": "grandma",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "grandma": {
+     "at": "couch",
+     "pose": "sit",
+     "expr": "smug",
+     "prop": "gift"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PURPOSE",
+     "color": "#ff5a4a",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "wink",
+     "talk": true,
+     "pose": "idle"
+    }
+   }
+  }
+ ]
+}

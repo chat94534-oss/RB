@@ -1,0 +1,529 @@
+{
+ "id": "mxb-likes-aura",
+ "format": "rule",
+ "title": "In {TOWN}, Every Like You Get Makes Your Aura Stronger 🔥",
+ "description": "In {TOWN}, likes power your aura. Mine was steam, until I posted one photo of my grandma.",
+ "tags": [
+  "superpower",
+  "aura",
+  "likes",
+  "power rank",
+  "funny story",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "like",
+  "aura",
+  "million",
+  "red",
+  "purple",
+  "three",
+  "steam",
+  "fifty",
+  "gold",
+  "grandma",
+  "ninety-one"
+ ],
+ "lines": [
+  "In {TOWN}, every like you get makes your aura stronger.",
+  "The bully has a million likes. His aura is bright red.",
+  "Pip has ten thousand. Purple.",
+  "I had three likes. One was my mom.",
+  "My aura was so weak, it looked like steam.",
+  "At the academy rank trial, the bully laughed so hard he fell over.",
+  "That night, I posted one photo.",
+  "My grandma, flexing, at ninety-one.",
+  "By morning, it had fifty million likes.",
+  "My aura turned gold. Gold has never happened before.",
+  "The whole town felt the ground shake.",
+  "The rank board couldn't even show my rank.",
+  "Then Grandma walked in.",
+  "Every like was really hers.",
+  "Her aura lit up the whole academy.",
+  "Now she's ranked number one, at ninety-one.",
+  "And the bully asked her to sign his phone.",
+  "So, whose photo would you post?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "academy",
+   "cam": "low",
+   "on": "bully",
+   "fx": [
+    "embers"
+   ],
+   "board": "LIKE RANKS|1M = RED|10K = PURPLE|3 = ???",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "bully": {
+     "at": "c",
+     "aura": "red",
+     "pose": "power",
+     "expr": "angry"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 5,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "front",
+     "aura": "white",
+     "expr": "nervous",
+     "prop": "phone",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "LIKE",
+     "color": "#ff8fc0",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "bully",
+   "fx": [
+    "embers",
+    "zoom"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "pose": "fist",
+     "expr": "smug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "1M",
+     "color": "#ff5a4a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "pip",
+   "fx": [
+    "embers"
+   ],
+   "acts": {
+    "pip": {
+     "at": "c",
+     "aura": "purple",
+     "pose": "power",
+     "expr": "proud"
+    }
+   },
+   "stickers": [
+    {
+     "text": "10K",
+     "color": "#c070ff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sad",
+     "prop": "phone",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "3",
+     "color": "#ffffff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "w": 5,
+   "set": "home",
+   "cam": "medium",
+   "on": "mom",
+   "acts": {
+    "mom": {
+     "at": "c",
+     "prop": "phone",
+     "pose": "wave",
+     "expr": "smile"
+    }
+   },
+   "stickers": [
+    {
+     "text": "MOM",
+     "color": "#ff8fc0",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "academy",
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "power",
+     "expr": "nervous",
+     "prop": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "STEAM",
+     "color": "#ffffff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "wide",
+   "crowd": {
+    "mood": "laugh"
+   },
+   "acts": {
+    "bully": {
+     "at": "back",
+     "pose": "fall",
+     "expr": "grin"
+    },
+    "me": {
+     "at": "front",
+     "expr": "sad",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "LOL",
+     "color": "#ff5a4a",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "set": "home",
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "at": "couch",
+     "pose": "sit",
+     "prop": "phone",
+     "expr": "suspicious"
+    }
+   },
+   "stickers": [
+    {
+     "text": "POST",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "low",
+   "on": "grandma",
+   "fx": [
+    "flash"
+   ],
+   "acts": {
+    "grandma": {
+     "at": "c",
+     "pose": "power",
+     "expr": "proud"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FLEX",
+     "color": "#ffd21f",
+     "w": 2
+    },
+    {
+     "text": "91",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "hold",
+     "prop": "phone",
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "50M",
+     "color": "#7cf08a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "set": "academy",
+   "cam": "push",
+   "on": "me",
+   "fx": [
+    "flash",
+    "embers",
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "aura": "gold",
+     "pose": "power",
+     "expr": "awe",
+     "prop": "",
+     "grow": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "GOLD",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "w": 4,
+   "cam": "low",
+   "on": "me",
+   "fx": [
+    "embers",
+    "shake"
+   ],
+   "acts": {
+    "me": {
+     "pose": "arms_up",
+     "expr": "proud"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NEVER",
+     "color": "#ffffff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "set": "square",
+   "cam": "drone",
+   "fx": [
+    "shake",
+    "flash"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   }
+  },
+  {
+   "line": 11,
+   "set": "academy",
+   "board": "RANK|ERROR|ERROR|ERROR",
+   "cam": "medium",
+   "on": "teacher",
+   "fx": [
+    "redalert"
+   ],
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ERROR",
+     "color": "#ff5a4a",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "wide",
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "grandma": {
+     "at": "door",
+     "pose": "walk",
+     "expr": "smug"
+    },
+    "me": {
+     "at": "c",
+     "aura": "gold",
+     "expr": "awe"
+    }
+   }
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "aura": "",
+     "pose": "facepalm",
+     "expr": "sad",
+     "grow": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "HERS",
+     "color": "#ff8fc0",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "low",
+   "on": "grandma",
+   "fx": [
+    "flash",
+    "embers",
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "grandma": {
+     "at": "c",
+     "aura": "gold",
+     "pose": "power",
+     "expr": "proud"
+    }
+   },
+   "stickers": [
+    {
+     "text": "GOLD",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "grandma",
+   "fx": [
+    "embers"
+   ],
+   "acts": {
+    "grandma": {
+     "expr": "wink",
+     "pose": "fist"
+    }
+   },
+   "stickers": [
+    {
+     "text": "#1",
+     "color": "#ffd21f",
+     "w": 4
+    },
+    {
+     "text": "91",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "cam": "two",
+   "on": "bully",
+   "with": "grandma",
+   "acts": {
+    "bully": {
+     "at": "l",
+     "aura": "red",
+     "prop": "phone",
+     "pose": "hold",
+     "expr": "nervous"
+    },
+    "grandma": {
+     "at": "r",
+     "expr": "smug",
+     "pose": "crossed"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SIGN?",
+     "color": "#ffffff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 17,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "front",
+     "expr": "wink",
+     "talk": true,
+     "pose": "idle"
+    }
+   }
+  }
+ ]
+}

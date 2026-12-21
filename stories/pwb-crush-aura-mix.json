@@ -1,0 +1,555 @@
+{
+ "id": "pwb-crush-aura-mix",
+ "format": "powers",
+ "title": "In {TOWN}, Your Aura Mixes When You Hold Your Crush's Hand 💛",
+ "description": "In {TOWN}, holding hands with your crush mixes your auras. Pip finally asked my sister to the prom.",
+ "tags": [
+  "aura",
+  "prom",
+  "crush",
+  "powers",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "aura",
+  "crush",
+  "gold",
+  "prom",
+  "fifty years"
+ ],
+ "lines": [
+  "In {TOWN}, when you hold hands with your crush, your auras mix.",
+  "Red and blue make purple, and the whole room sees it.",
+  "Pip has liked my sister since third grade.",
+  "His aura is blue. Hers is pink.",
+  "At prom, he finally asked her to dance.",
+  "But the bully stepped in front and said, she's dancing with me.",
+  "My sister didn't even look at him.",
+  "She grabbed Pip's hand.",
+  "And their auras didn't mix into purple.",
+  "They exploded into gold hearts that filled the entire hall.",
+  "Gold means it's real. That hasn't happened in {TOWN} for fifty years.",
+  "The bully just stood there, totally speechless.",
+  "Then Grandma stood up and said the last gold couple was her and Grandpa.",
+  "Pip hasn't stopped blushing since.",
+  "And me? I held the punch bowl all night. No aura at all.",
+  "So what color would your aura be with your crush?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "prom",
+   "cam": "wide",
+   "fx": [
+    "sparkle"
+   ],
+   "board": "PROM NIGHT",
+   "crowd": {
+    "mood": "dance"
+   }
+  },
+  {
+   "line": 0,
+   "w": 7,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "hearts"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "MIX",
+     "color": "#ff7ab8",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "two",
+   "on": "cop",
+   "with": "baker",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "cop": {
+     "at": "l",
+     "expr": "love",
+     "pose": "hold",
+     "aura": "red"
+    },
+    "baker": {
+     "at": "r",
+     "expr": "love",
+     "pose": "hold",
+     "aura": "blue"
+    }
+   }
+  },
+  {
+   "line": 1,
+   "w": 4,
+   "cam": "medium",
+   "on": "cop",
+   "fx": [
+    "hearts"
+   ],
+   "acts": {
+    "cop": {
+     "at": "l",
+     "expr": "nervous",
+     "pose": "hold",
+     "aura": "purple"
+    },
+    "baker": {
+     "at": "r",
+     "expr": "smile",
+     "pose": "hold",
+     "aura": "purple"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PURPLE",
+     "color": "#c070ff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "set": "school",
+   "cam": "medium",
+   "on": "pip",
+   "fx": [
+    "hearts"
+   ],
+   "acts": {
+    "pip": {
+     "at": "desk2",
+     "expr": "love",
+     "pose": "sit"
+    }
+   }
+  },
+  {
+   "line": 2,
+   "w": 4,
+   "cam": "close",
+   "on": "sis",
+   "acts": {
+    "sis": {
+     "at": "desk3",
+     "expr": "neutral",
+     "pose": "sit",
+     "prop": "book"
+    }
+   },
+   "stickers": [
+    {
+     "text": "GRADE 3",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "set": "prom",
+   "cam": "two",
+   "on": "pip",
+   "with": "sis",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "nervous",
+     "pose": "idle",
+     "aura": "blue"
+    },
+    "sis": {
+     "at": "r",
+     "expr": "smile",
+     "pose": "idle",
+     "aura": "pink",
+     "prop": ""
+    }
+   }
+  },
+  {
+   "line": 4,
+   "cam": "close",
+   "on": "pip",
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "nervous",
+     "pose": "bow",
+     "prop": "flower",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 4,
+   "w": 5,
+   "cam": "medium",
+   "on": "pip",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "worried",
+     "pose": "bow"
+    }
+   },
+   "stickers": [
+    {
+     "text": "DANCE?",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "low",
+   "on": "bully",
+   "fx": [
+    "embers"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "crossed",
+     "aura": "red"
+    }
+   }
+  },
+  {
+   "line": 5,
+   "w": 6,
+   "cam": "close",
+   "on": "bully",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "point",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 6,
+   "cam": "close",
+   "on": "sis",
+   "fx": [
+    "freeze"
+   ],
+   "acts": {
+    "sis": {
+     "at": "r",
+     "expr": "bored",
+     "pose": "crossed"
+    }
+   }
+  },
+  {
+   "line": 7,
+   "cam": "two",
+   "on": "sis",
+   "with": "pip",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "sis": {
+     "at": "r",
+     "expr": "smile",
+     "pose": "hold"
+    },
+    "pip": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "hold",
+     "prop": ""
+    }
+   }
+  },
+  {
+   "line": 8,
+   "cam": "push",
+   "on": "pip",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "awe",
+     "pose": "hold"
+    }
+   }
+  },
+  {
+   "line": 9,
+   "cam": "crane",
+   "on": "sis",
+   "fx": [
+    "flash",
+    "hearts",
+    "zoom",
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "sis": {
+     "at": "r",
+     "expr": "love",
+     "pose": "hold",
+     "aura": "gold"
+    },
+    "pip": {
+     "at": "l",
+     "expr": "love",
+     "pose": "hold",
+     "aura": "gold"
+    }
+   }
+  },
+  {
+   "line": 9,
+   "w": 5,
+   "cam": "drone",
+   "fx": [
+    "hearts",
+    "confetti"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "stickers": [
+    {
+     "text": "GOLD",
+     "color": "#ffd21f",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "close",
+   "on": "teacher",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "teacher": {
+     "at": "stage",
+     "expr": "awe",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "REAL",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "w": 6,
+   "cam": "medium",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "stage",
+     "expr": "cry",
+     "pose": "hold",
+     "prop": "clipboard"
+    }
+   },
+   "stickers": [
+    {
+     "text": "50 YEARS",
+     "color": "#ffd21f",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "close",
+   "on": "bully",
+   "fx": [
+    "freeze"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "idle",
+     "aura": ""
+    }
+   }
+  },
+  {
+   "line": 12,
+   "cam": "medium",
+   "on": "grandma",
+   "fx": [
+    "hearts"
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "grandma": {
+     "at": "front",
+     "expr": "proud",
+     "pose": "arms_up",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 12,
+   "w": 7,
+   "cam": "close",
+   "on": "grandma",
+   "fx": [
+    "hearts",
+    "sparkle"
+   ],
+   "acts": {
+    "grandma": {
+     "at": "front",
+     "expr": "love",
+     "pose": "idle",
+     "aura": "gold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "GRANDPA",
+     "color": "#ff7ab8",
+     "w": 13
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "pip",
+   "fx": [
+    "hearts"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "love",
+     "pose": "hold"
+    }
+   }
+  },
+  {
+   "line": 14,
+   "cam": "medium",
+   "on": "me",
+   "crowd": {
+    "mood": "dance"
+   },
+   "acts": {
+    "me": {
+     "at": "back",
+     "expr": "bored",
+     "pose": "hold",
+     "prop": "cup"
+    }
+   }
+  },
+  {
+   "line": 14,
+   "w": 9,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "back",
+     "expr": "sad",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NONE",
+     "color": "#ffffff",
+     "w": 12
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "hearts"
+   ],
+   "acts": {
+    "me": {
+     "at": "back",
+     "expr": "wink",
+     "pose": "point",
+     "prop": "",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

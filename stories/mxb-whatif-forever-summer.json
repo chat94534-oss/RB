@@ -1,0 +1,537 @@
+{
+ "id": "mxb-whatif-forever-summer",
+ "format": "whatif",
+ "title": "What If It Was Summer Forever In {TOWN}? ☀️",
+ "description": "What if summer never ended in {TOWN}? Pools, ice cream, no school... and then things got weird.",
+ "tags": [
+  "what if",
+  "summer",
+  "weather",
+  "funny story",
+  "animation"
+ ],
+ "keys": [
+  "summer",
+  "forever",
+  "perfect",
+  "ice",
+  "cream",
+  "dried",
+  "eggs",
+  "homework",
+  "snowman",
+  "four",
+  "snow",
+  "stopped"
+ ],
+ "lines": [
+  "What if it was summer forever in {TOWN}?",
+  "No school, no snow, no coats. Just sun.",
+  "Week one was perfect. Pools, ice cream, the beach.",
+  "Week three, the ice cream truck ran out of ice cream.",
+  "Month two, the pond dried up and the fish moved into the bathtub.",
+  "Month six, it was so hot, eggs cooked on the sidewalk.",
+  "The mayor tried to cancel summer. It didn't work.",
+  "The kids started to miss school.",
+  "Even the bully begged for homework.",
+  "So the whole town made a giant snowman out of ice cubes, just to remember winter.",
+  "It melted in four seconds.",
+  "But then, the strangest thing happened.",
+  "It started to snow.",
+  "Everyone cheered. Kids made snow angels.",
+  "Then the snow never stopped.",
+  "Would you rather have summer forever, or winter forever?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "park",
+   "cam": "wide",
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "arms_up",
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SUMMER",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 5,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "smug",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "FOREVER",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "set": "school",
+   "cam": "wide",
+   "board": "CLOSED FOREVER",
+   "acts": {
+    "teacher": {
+     "at": "teacher",
+     "expr": "sad",
+     "pose": "shrug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NO SCHOOL",
+     "color": "#7cf08a",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "set": "park",
+   "cam": "drone",
+   "crowd": {
+    "mood": "dance",
+    "prop": "icecream"
+   },
+   "stickers": [
+    {
+     "text": "WEEK 1",
+     "color": "#ffffff",
+     "w": 1
+    },
+    {
+     "text": "PERFECT",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "w": 4,
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "pond",
+     "prop": "icecream",
+     "pose": "hold",
+     "expr": "love"
+    }
+   },
+   "stickers": [
+    {
+     "text": "POOLS",
+     "color": "#5fe0ff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "set": "street",
+   "cam": "medium",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "at": "c",
+     "pose": "shrug",
+     "expr": "nervous",
+     "prop": "cup"
+    }
+   },
+   "stickers": [
+    {
+     "text": "WEEK 3",
+     "color": "#ffffff",
+     "w": 1
+    },
+    {
+     "text": "EMPTY",
+     "color": "#ff5a4a",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "park",
+   "cam": "wide",
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "idle",
+    "prop": ""
+   },
+   "acts": {
+    "me": {
+     "at": "pond",
+     "expr": "shocked",
+     "pose": "scared",
+     "prop": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "MONTH 2",
+     "color": "#ffffff",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "w": 7,
+   "set": "home",
+   "cam": "medium",
+   "on": "dad",
+   "props": [
+    {
+     "name": "tub",
+     "at": "c"
+    },
+    {
+     "name": "fish",
+     "at": [
+      0.5,
+      -1.5
+     ]
+    }
+   ],
+   "acts": {
+    "dad": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "facepalm"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BATHTUB",
+     "color": "#5fe0ff",
+     "w": 12
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "set": "street",
+   "cam": "low",
+   "on": "me",
+   "fx": [
+    "zoom"
+   ],
+   "crowd": {
+    "mood": "idle",
+    "expr": "worried"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "shiver",
+     "expr": "dizzy"
+    }
+   },
+   "stickers": [
+    {
+     "text": "MONTH 6",
+     "color": "#ffffff",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "w": 6,
+   "cam": "close",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "point"
+    }
+   },
+   "stickers": [
+    {
+     "text": "EGGS",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "set": "square",
+   "cam": "low",
+   "on": "mayor",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "prop": "megaphone",
+     "pose": "hold",
+     "talk": true,
+     "expr": "angry"
+    }
+   },
+   "stickers": [
+    {
+     "text": "CANCEL",
+     "color": "#ff5a4a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "w": 6,
+   "cam": "close",
+   "on": "mayor",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "mayor": {
+     "expr": "nervous",
+     "prop": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "NOPE",
+     "color": "#ff5a4a",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "set": "school",
+   "cam": "medium",
+   "on": "me",
+   "board": "OPEN?",
+   "acts": {
+    "me": {
+     "at": "door",
+     "expr": "sad",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "MISS",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "close",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "desk2",
+     "pose": "arms_up",
+     "expr": "cry",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "HOMEWORK",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "set": "square",
+   "cam": "wide",
+   "crowd": {
+    "mood": "cheer"
+   },
+   "props": [
+    {
+     "name": "crate",
+     "at": "c",
+     "scale": 1.6
+    }
+   ],
+   "acts": {
+    "pip": {
+     "at": "l",
+     "pose": "cheer",
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SNOWMAN",
+     "color": "#5fe0ff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "close",
+   "on": "pip",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "facepalm"
+    }
+   },
+   "stickers": [
+    {
+     "text": "4 SEC",
+     "color": "#ff5a4a",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "wide",
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "frozen",
+    "expr": "suspicious"
+   }
+  },
+  {
+   "line": 12,
+   "cam": "push",
+   "on": "me",
+   "fx": [
+    "snow",
+    "flash"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "arms_up"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SNOW",
+     "color": "#5fe0ff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "drone",
+   "fx": [
+    "snow",
+    "confetti"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   }
+  },
+  {
+   "line": 13,
+   "w": 2,
+   "set": "park",
+   "cam": "medium",
+   "on": "sis",
+   "fx": [
+    "snow"
+   ],
+   "acts": {
+    "sis": {
+     "at": "c",
+     "pose": "fall",
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ANGELS",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "set": "square",
+   "cam": "wide",
+   "fx": [
+    "snow",
+    "slowpush",
+    "freeze"
+   ],
+   "crowd": {
+    "mood": "frozen",
+    "expr": "worried"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "worried",
+     "pose": "shiver"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NEVER",
+     "color": "#ff5a4a",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "snow"
+   ],
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "wink",
+     "talk": true,
+     "pose": "shiver"
+    }
+   }
+  }
+ ]
+}

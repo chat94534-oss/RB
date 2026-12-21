@@ -1,0 +1,575 @@
+{
+ "id": "mxb-thirteenth-hour-2",
+ "format": "rule",
+ "title": "In {TOWN}, The Clock Strikes 13 And Time Stops (Part 2) ⏰",
+ "description": "Part 2 of 3. Someone else was moving in the frozen town, and they wanted to stop time forever. Then the clock struck a number it never has.",
+ "tags": [
+  "town rules",
+  "story series",
+  "part 2",
+  "animation",
+  "time stop",
+  "superpower"
+ ],
+ "keys": [
+  "bully",
+  "key",
+  "forever",
+  "three",
+  "hundred",
+  "backwards",
+  "fourteen",
+  "turn",
+  "around"
+ ],
+ "lines": [
+  "In {TOWN}, the clock stops time for one person a year, but this year, someone else was moving too.",
+  "I turned around. It was the bully.",
+  "He was holding an old silver key.",
+  "He'd stolen it from the top of the clock tower.",
+  "With this, he said, I can stop time whenever I want.",
+  "And tonight, I'm going to stop it forever.",
+  "If time stops forever, nobody else in {TOWN} ever unfreezes.",
+  "Not Pip. Not my mom. Nobody.",
+  "I tried to grab the key. He ran.",
+  "We raced up all three hundred stairs of the tower.",
+  "He got there first and jammed the key into the clock.",
+  "The hands spun backwards. The bell started ringing.",
+  "Eleven. Twelve. Thirteen.",
+  "Fourteen.",
+  "The clock has never struck fourteen.",
+  "And down in the square, the frozen people started to turn around."
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "square",
+   "cam": "wide",
+   "fx": [
+    "night",
+    "freeze"
+   ],
+   "crowd": {
+    "mood": "frozen"
+   },
+   "acts": {
+    "me": {
+     "at": "fountain",
+     "aura": "blue",
+     "pose": "sit",
+     "expr": "worried"
+    }
+   },
+   "stickers": [
+    {
+     "text": "13",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 12,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "at": "fountain",
+     "expr": "nervous"
+    }
+   },
+   "stickers": [
+    {
+     "text": "MOVING",
+     "color": "#ff5a4a",
+     "w": 18
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "push",
+   "on": "bully",
+   "fx": [
+    "night",
+    "zoom"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "crossed"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BULLY",
+     "color": "#ff5a4a",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "close",
+   "on": "bully",
+   "fx": [
+    "night",
+    "sparkle"
+   ],
+   "acts": {
+    "bully": {
+     "prop": "key",
+     "pose": "hold",
+     "expr": "smug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "KEY",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "crane",
+   "on": "mayor",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "hall",
+     "expr": "neutral"
+    }
+   },
+   "stickers": [
+    {
+     "text": "STOLEN",
+     "color": "#ff5a4a",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "w": 5,
+   "cam": "medium",
+   "on": "bully",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "prop": "key",
+     "pose": "point",
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "TOWER",
+     "color": "#ffffff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "two",
+   "on": "bully",
+   "with": "me",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "bully": {
+     "at": "r",
+     "prop": "key",
+     "pose": "hold",
+     "talk": true,
+     "expr": "smug"
+    },
+    "me": {
+     "at": "l",
+     "aura": "blue",
+     "expr": "worried"
+    }
+   }
+  },
+  {
+   "line": 5,
+   "cam": "low",
+   "on": "bully",
+   "fx": [
+    "night",
+    "redalert"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "pose": "arms_up",
+     "expr": "angry",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "FOREVER",
+     "color": "#ff5a4a",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "drone",
+   "fx": [
+    "night",
+    "freeze"
+   ],
+   "crowd": {
+    "mood": "frozen"
+   },
+   "stickers": [
+    {
+     "text": "NEVER",
+     "color": "#ff5a4a",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "close",
+   "on": "pip",
+   "fx": [
+    "freeze"
+   ],
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "dizzy",
+     "pose": "arms_up"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PIP",
+     "color": "#ffffff",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "w": 2,
+   "set": "home",
+   "cam": "medium",
+   "on": "mom",
+   "fx": [
+    "freeze"
+   ],
+   "acts": {
+    "mom": {
+     "at": "kitchen",
+     "expr": "neutral",
+     "prop": "cup",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "MOM",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "set": "square",
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "jump",
+     "expr": "angry"
+    },
+    "bully": {
+     "at": "r",
+     "pose": "run",
+     "expr": "grin",
+     "prop": "key"
+    }
+   }
+  },
+  {
+   "line": 8,
+   "w": 6,
+   "cam": "wide",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "bully": {
+     "at": "back",
+     "pose": "run",
+     "face": "away",
+     "prop": "key"
+    },
+    "me": {
+     "at": "front",
+     "pose": "run",
+     "face": "away"
+    }
+   },
+   "stickers": [
+    {
+     "text": "RUN",
+     "color": "#ffffff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "crane",
+   "on": "me",
+   "fx": [
+    "night",
+    "shake"
+   ],
+   "acts": {
+    "me": {
+     "at": "hall",
+     "lift": 6,
+     "pose": "run",
+     "expr": "worried"
+    },
+    "bully": {
+     "at": [
+      0,
+      -17
+     ],
+     "lift": 8,
+     "pose": "run",
+     "prop": "key"
+    }
+   },
+   "stickers": [
+    {
+     "text": "300",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "low",
+   "on": "bully",
+   "fx": [
+    "night",
+    "flash"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "lift": 0,
+     "prop": "key",
+     "pose": "fist",
+     "expr": "grin"
+    },
+    "me": {
+     "lift": 0
+    }
+   },
+   "stickers": [
+    {
+     "text": "CLICK",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "close",
+   "on": "mayor",
+   "fx": [
+    "night",
+    "shake",
+    "zoom"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "prop": "clock",
+     "pose": "hold",
+     "expr": "neutral"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BACK",
+     "color": "#ff5a4a",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "w": 4,
+   "cam": "drone",
+   "fx": [
+    "night",
+    "shake"
+   ],
+   "crowd": {
+    "mood": "frozen"
+   },
+   "stickers": [
+    {
+     "text": "DONG",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "11",
+     "color": "#ffffff",
+     "w": 0
+    },
+    {
+     "text": "12",
+     "color": "#ffffff",
+     "w": 1
+    },
+    {
+     "text": "13",
+     "color": "#ffd21f",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "push",
+   "on": "bully",
+   "fx": [
+    "night",
+    "flash",
+    "shake"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "scared",
+     "prop": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "14",
+     "color": "#ff5a4a",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night",
+    "redalert"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NEVER",
+     "color": "#ff5a4a",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "wide",
+   "fx": [
+    "night",
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "frozen",
+    "expr": "neutral"
+   }
+  },
+  {
+   "line": 15,
+   "w": 8,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "night",
+    "redalert",
+    "zoom"
+   ],
+   "crowd": {
+    "mood": "watch",
+    "expr": "neutral"
+   },
+   "acts": {
+    "me": {
+     "at": "front",
+     "expr": "shocked",
+     "pose": "scared",
+     "face": "away"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PART 3",
+     "color": "#ffd21f",
+     "w": 11
+    }
+   ]
+  }
+ ],
+ "series": "mxb-thirteenth-hour",
+ "part": 2
+}

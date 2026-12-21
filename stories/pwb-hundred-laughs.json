@@ -1,0 +1,576 @@
+{
+ "id": "pwb-hundred-laughs",
+ "format": "powers",
+ "title": "In {TOWN}, Get Laughed At 100 Times And You Turn Evil 😈",
+ "description": "In {TOWN}, 100 laughs turns you into a villain. The bully was at 99 when he tripped at lunch.",
+ "tags": [
+  "villain origin",
+  "superpower",
+  "powers",
+  "funny story",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "100",
+  "99",
+  "villain",
+  "laugh",
+  "counter"
+ ],
+ "lines": [
+  "In {TOWN}, if people laugh at you 100 times, you turn into a villain.",
+  "Everyone has a counter on their wrist.",
+  "Mine is at 12. Pip's is at 40, because of his haircut.",
+  "The bully is at 99.",
+  "One more laugh, and he gets the purple villain aura forever.",
+  "Today at lunch, he tripped and dropped his whole tray.",
+  "Everyone took a breath to laugh.",
+  "His counter started blinking. 99... 99...",
+  "So I did something really dumb.",
+  "I fell on purpose, right next to him, face first in the pudding.",
+  "Now everybody laughed at me instead.",
+  "My counter jumped straight to 50.",
+  "But then the bully started laughing too. With me, not at me.",
+  "And his counter went backwards. 98. 97.",
+  "Now he sits with us at lunch.",
+  "But my counter is at 50 now, so please don't laugh at this video."
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "school",
+   "cam": "wide",
+   "board": "100 LAUGHS|= VILLAIN",
+   "crowd": {
+    "mood": "laugh"
+   },
+   "acts": {
+    "me": {
+     "at": "desk2",
+     "expr": "nervous",
+     "pose": "sit"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 9,
+   "cam": "low",
+   "on": "bully",
+   "fx": [
+    "embers",
+    "redalert"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "power",
+     "aura": "purple"
+    }
+   },
+   "stickers": [
+    {
+     "text": "VILLAIN",
+     "color": "#c070ff",
+     "w": 13
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "neutral",
+     "pose": "point"
+    }
+   },
+   "stickers": [
+    {
+     "text": "0",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "smile",
+     "pose": "shrug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "12",
+     "color": "#ffd21f",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "w": 4,
+   "cam": "close",
+   "on": "pip",
+   "crowd": {
+    "mood": "laugh"
+   },
+   "acts": {
+    "pip": {
+     "at": "desk3",
+     "expr": "sad",
+     "pose": "facepalm"
+    }
+   },
+   "stickers": [
+    {
+     "text": "40",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "push",
+   "on": "bully",
+   "fx": [
+    "slowpush",
+    "redalert"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "bully": {
+     "at": "desk5",
+     "expr": "worried",
+     "pose": "crossed",
+     "aura": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "99",
+     "color": "#ff4a3a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "academy",
+   "cam": "low",
+   "on": "bully",
+   "fx": [
+    "embers",
+    "flash"
+   ],
+   "board": "VILLAIN AURA|PURPLE|FOREVER",
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "power",
+     "aura": "purple"
+    }
+   }
+  },
+  {
+   "line": 4,
+   "w": 7,
+   "cam": "close",
+   "on": "bully",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "fist"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FOREVER",
+     "color": "#c070ff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "set": "school",
+   "cam": "wide",
+   "fx": [
+    "shake"
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "fall",
+     "aura": "",
+     "prop": "pizza"
+    }
+   }
+  },
+  {
+   "line": 5,
+   "w": 6,
+   "cam": "close",
+   "on": "bully",
+   "fx": [
+    "freeze"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "fall",
+     "prop": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "OOPS",
+     "color": "#ff4a3a",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "wide",
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "laugh"
+   },
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "worried",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 7,
+   "cam": "close",
+   "on": "bully",
+   "fx": [
+    "redalert"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "worried",
+     "pose": "sit"
+    }
+   }
+  },
+  {
+   "line": 7,
+   "w": 4,
+   "cam": "push",
+   "on": "bully",
+   "fx": [
+    "redalert",
+    "zoom"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "cry",
+     "pose": "sit"
+    }
+   },
+   "stickers": [
+    {
+     "text": "99",
+     "color": "#ff4a3a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "nervous",
+     "pose": "think"
+    }
+   }
+  },
+  {
+   "line": 9,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "grin",
+     "pose": "run"
+    }
+   }
+  },
+  {
+   "line": 9,
+   "w": 7,
+   "cam": "wide",
+   "fx": [
+    "shake",
+    "flash"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "dizzy",
+     "pose": "fall",
+     "prop": "cake"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SPLAT",
+     "color": "#ffd21f",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "wide",
+   "crowd": {
+    "mood": "laugh"
+   },
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "dizzy",
+     "pose": "sit",
+     "prop": ""
+    }
+   }
+  },
+  {
+   "line": 11,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "sit"
+    }
+   },
+   "stickers": [
+    {
+     "text": "50",
+     "color": "#ff4a3a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "two",
+   "on": "bully",
+   "with": "me",
+   "acts": {
+    "bully": {
+     "at": [
+      -2.4,
+      -7
+     ],
+     "expr": "neutral",
+     "pose": "sit"
+    },
+    "me": {
+     "at": [
+      2.4,
+      -7
+     ],
+     "expr": "dizzy",
+     "pose": "sit"
+    }
+   }
+  },
+  {
+   "line": 12,
+   "w": 4,
+   "cam": "two",
+   "on": "bully",
+   "with": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "bully": {
+     "at": [
+      -2.4,
+      -7
+     ],
+     "expr": "grin",
+     "pose": "cheer",
+     "talk": true
+    },
+    "me": {
+     "at": [
+      2.4,
+      -7
+     ],
+     "expr": "grin",
+     "pose": "cheer"
+    }
+   },
+   "stickers": [
+    {
+     "text": "HAHA",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "bully",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "bully": {
+     "at": [
+      -2.4,
+      -7
+     ],
+     "expr": "awe",
+     "pose": "sit"
+    }
+   },
+   "stickers": [
+    {
+     "text": "98",
+     "color": "#4ade80",
+     "w": 5
+    },
+    {
+     "text": "97",
+     "color": "#4ade80",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "wide",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "bully": {
+     "at": "desk2",
+     "expr": "smile",
+     "pose": "sit"
+    },
+    "pip": {
+     "at": "desk1",
+     "expr": "grin",
+     "pose": "sit"
+    },
+    "me": {
+     "at": "desk3",
+     "expr": "proud",
+     "pose": "sit"
+    }
+   }
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "50",
+     "color": "#ff4a3a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "w": 8,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "worried",
+     "pose": "shrug",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "DON'T",
+     "color": "#ff4a3a",
+     "w": 9
+    }
+   ]
+  }
+ ]
+}

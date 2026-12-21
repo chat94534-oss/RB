@@ -1,0 +1,563 @@
+{
+ "id": "pwb-full-moon-creature",
+ "format": "powers",
+ "title": "In {TOWN}, Every Full Moon You Turn Into A Creature 🦄",
+ "description": "In {TOWN}, the full moon turns you into a fantasy creature. Pip is a werewolf. I'm a unicorn.",
+ "tags": [
+  "fantasy",
+  "creatures",
+  "powers",
+  "funny story",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "full moon",
+  "werewolf",
+  "vampire",
+  "fairy",
+  "unicorn"
+ ],
+ "lines": [
+  "In {TOWN}, every full moon, you turn into a fantasy creature.",
+  "Pip becomes a werewolf. He chews his own homework.",
+  "The bully turns into a vampire. He bites everyone's pizza.",
+  "My sister turns into a tiny fairy and lives in the cookie jar.",
+  "Last night was my first full moon.",
+  "I closed my eyes... and grew one golden block on my head.",
+  "A unicorn. I'm a unicorn.",
+  "Even the moon looked embarrassed.",
+  "Then the bully tried to fly like a vampire and crashed into the fountain.",
+  "He couldn't get up.",
+  "Everyone panicked. Werewolves can't heal. Vampires definitely can't.",
+  "So I walked over and touched him with my horn.",
+  "A gold light flashed across the whole square.",
+  "He jumped up, totally fine. Even his hair looked better.",
+  "Now he follows me every full moon like a bodyguard.",
+  "So which creature would you turn into?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "square",
+   "cam": "drone",
+   "fx": [
+    "night",
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "stickers": [
+    {
+     "text": "MOON",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 7,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "night"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "pip",
+   "fx": [
+    "night",
+    "shake"
+   ],
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "power",
+     "tint": "#7a5a3c"
+    }
+   },
+   "stickers": [
+    {
+     "text": "AWOO",
+     "color": "#ffffff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "w": 4,
+   "cam": "close",
+   "on": "pip",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "hold",
+     "prop": "book"
+    }
+   },
+   "stickers": [
+    {
+     "text": "CHOMP",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "low",
+   "on": "bully",
+   "fx": [
+    "night",
+    "embers"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "power",
+     "tint": "#e6e6f2",
+     "aura": "red"
+    }
+   }
+  },
+  {
+   "line": 2,
+   "w": 6,
+   "cam": "close",
+   "on": "bully",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "hold",
+     "prop": "pizza"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BITE",
+     "color": "#ff4a3a",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "set": "home",
+   "cam": "close",
+   "on": "sis",
+   "fx": [
+    "night",
+    "sparkle"
+   ],
+   "acts": {
+    "sis": {
+     "at": "kitchen",
+     "expr": "wink",
+     "pose": "float",
+     "scale": 0.3,
+     "lift": 2,
+     "aura": "pink"
+    }
+   }
+  },
+  {
+   "line": 3,
+   "w": 9,
+   "cam": "medium",
+   "on": "sis",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "sis": {
+     "at": "kitchen",
+     "expr": "smile",
+     "pose": "sit"
+    }
+   },
+   "props": [
+    {
+     "name": "donut",
+     "at": "kitchen"
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "park",
+   "cam": "wide",
+   "fx": [
+    "night"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 5,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night",
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "worried",
+     "pose": "think"
+    }
+   }
+  },
+  {
+   "line": 5,
+   "w": 6,
+   "cam": "push",
+   "on": "me",
+   "fx": [
+    "night",
+    "flash",
+    "sparkle"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "idle",
+     "stack": 1,
+     "stackColor": "#ffd21f",
+     "aura": "white",
+     "grow": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "BLINK",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "bored",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "UNICORN",
+     "color": "#ff7ab8",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "wide",
+   "fx": [
+    "night",
+    "freeze"
+   ],
+   "crowd": {
+    "mood": "laugh"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sad",
+     "pose": "facepalm"
+    }
+   }
+  },
+  {
+   "line": 8,
+   "set": "square",
+   "cam": "medium",
+   "on": "bully",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "float",
+     "lift": 5
+    }
+   }
+  },
+  {
+   "line": 8,
+   "w": 9,
+   "cam": "wide",
+   "fx": [
+    "night",
+    "shake",
+    "flash"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "bully": {
+     "at": "fountain",
+     "expr": "dizzy",
+     "pose": "fall",
+     "lift": 0
+    }
+   },
+   "stickers": [
+    {
+     "text": "CRASH",
+     "color": "#ff4a3a",
+     "w": 13
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "close",
+   "on": "bully",
+   "fx": [
+    "night",
+    "slowpush"
+   ],
+   "acts": {
+    "bully": {
+     "at": "fountain",
+     "expr": "cry",
+     "pose": "fall"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "cam": "wide",
+   "fx": [
+    "night",
+    "redalert"
+   ],
+   "crowd": {
+    "mood": "scared"
+   },
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "worried",
+     "pose": "scared"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "w": 6,
+   "cam": "close",
+   "on": "pip",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "cry",
+     "pose": "shrug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NO HEAL",
+     "color": "#ff4a3a",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "low",
+   "on": "me",
+   "fx": [
+    "night",
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "frozen"
+   },
+   "acts": {
+    "me": {
+     "at": "back",
+     "expr": "nervous",
+     "pose": "walk"
+    }
+   }
+  },
+  {
+   "line": 11,
+   "w": 6,
+   "cam": "two",
+   "on": "me",
+   "with": "bully",
+   "fx": [
+    "night",
+    "sparkle"
+   ],
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "worried",
+     "pose": "point"
+    },
+    "bully": {
+     "at": "r",
+     "expr": "dizzy",
+     "pose": "fall"
+    }
+   }
+  },
+  {
+   "line": 12,
+   "cam": "drone",
+   "fx": [
+    "flash",
+    "zoom",
+    "sparkle",
+    "shake"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "proud",
+     "pose": "arms_up",
+     "aura": "gold"
+    }
+   }
+  },
+  {
+   "line": 13,
+   "cam": "medium",
+   "on": "bully",
+   "fx": [
+    "night",
+    "sparkle"
+   ],
+   "acts": {
+    "bully": {
+     "at": "r",
+     "expr": "awe",
+     "pose": "jump",
+     "aura": ""
+    }
+   }
+  },
+  {
+   "line": 13,
+   "w": 6,
+   "cam": "close",
+   "on": "bully",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "bully": {
+     "at": "r",
+     "expr": "proud",
+     "pose": "point"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FIXED",
+     "color": "#4ade80",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "set": "street",
+   "cam": "two",
+   "on": "me",
+   "with": "bully",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "smug",
+     "pose": "walk",
+     "aura": "white"
+    },
+    "bully": {
+     "at": "r",
+     "expr": "proud",
+     "pose": "crossed"
+    }
+   }
+  },
+  {
+   "line": 15,
+   "set": "square",
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night",
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

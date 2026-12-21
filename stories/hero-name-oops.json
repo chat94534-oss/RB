@@ -1,0 +1,484 @@
+{
+ "id": "hero-name-oops",
+ "format": "powers",
+ "title": "In {TOWN}, Your Hero Name Is The First Word You Say 🦸",
+ "description": "In {TOWN}, your hero name is the first word you say at the academy. Mine was oops.",
+ "tags": [
+  "superpower",
+  "aura",
+  "hero academy",
+  "funny story",
+  "animation",
+  "town rules",
+  "hero name"
+ ],
+ "keys": [
+  "oops",
+  "smash",
+  "hello",
+  "blue",
+  "battle cry"
+ ],
+ "lines": [
+  "In {TOWN}, your hero name is the first word you say at the academy.",
+  "The bully walked in and said, smash. Now he's Captain Smash.",
+  "Pip said, hello. Now he's The Hello Kid. He hates it.",
+  "I tripped on the doorstep and said, oops.",
+  "So I'm Captain Oops.",
+  "My name is on the board. Little kids laugh when they read it.",
+  "Even my mom calls me Oops at dinner.",
+  "Then on Hero Day, the giant trophy on town hall came loose.",
+  "It was falling right toward the parade.",
+  "Captain Smash froze. The Hello Kid said hello to it.",
+  "I ran, tripped on the curb, and said it again. Oops.",
+  "But this time, my aura blasted out bright blue,",
+  "and I slid right under the trophy and caught it.",
+  "The whole parade went silent.",
+  "Then the little kids started chanting, Oops! Oops! Oops!",
+  "Now it's the town's battle cry.",
+  "What would your first word be?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "academy",
+   "cam": "wide",
+   "fx": [
+    "embers"
+   ],
+   "board": "HERO NAMES|FIRST WORD",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "proud",
+     "pose": "hold",
+     "prop": "clipboard"
+    }
+   }
+  },
+  {
+   "line": 0,
+   "w": 7,
+   "cam": "medium",
+   "on": "me",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "door",
+     "expr": "nervous",
+     "pose": "walk"
+    }
+   },
+   "stickers": [
+    {
+     "text": "1 WORD",
+     "color": "#ffd21f",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "low",
+   "on": "bully",
+   "fx": [
+    "shake",
+    "embers"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "fist",
+     "aura": "red",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "SMASH",
+     "color": "#ff4a3a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "smile",
+     "pose": "wave",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "HELLO",
+     "color": "#5fd0ff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "w": 8,
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "facepalm"
+    }
+   }
+  },
+  {
+   "line": 3,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "me": {
+     "at": "door",
+     "expr": "dizzy",
+     "pose": "fall",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "OOPS",
+     "color": "#ffffff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "at": "door",
+     "expr": "sad",
+     "pose": "sit"
+    }
+   }
+  },
+  {
+   "line": 5,
+   "cam": "low",
+   "board": "HERO NAMES|CAPTAIN SMASH|HELLO KID|CAPTAIN OOPS",
+   "crowd": {
+    "mood": "laugh"
+   }
+  },
+  {
+   "line": 5,
+   "w": 6,
+   "cam": "wide",
+   "crowd": {
+    "mood": "laugh",
+    "expr": "grin"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sad",
+     "pose": "idle",
+     "aura": "white"
+    }
+   }
+  },
+  {
+   "line": 6,
+   "set": "home",
+   "cam": "two",
+   "on": "mom",
+   "with": "me",
+   "acts": {
+    "mom": {
+     "at": "table",
+     "expr": "grin",
+     "pose": "point",
+     "talk": true
+    },
+    "me": {
+     "at": "l",
+     "expr": "bored",
+     "pose": "sit",
+     "aura": ""
+    }
+   }
+  },
+  {
+   "line": 7,
+   "set": "square",
+   "cam": "drone",
+   "fx": [
+    "confetti"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "props": [
+    {
+     "name": "trophy",
+     "at": "hall",
+     "scale": 4
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "w": 9,
+   "cam": "low",
+   "fx": [
+    "shake",
+    "redalert"
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "props": [
+    {
+     "name": "trophy",
+     "at": "hall",
+     "scale": 4
+    }
+   ],
+   "stickers": [
+    {
+     "text": "CREAK",
+     "color": "#ff4a3a",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "wide",
+   "fx": [
+    "redalert"
+   ],
+   "crowd": {
+    "mood": "scared"
+   },
+   "props": [
+    {
+     "name": "trophy",
+     "at": "back",
+     "scale": 4
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "two",
+   "on": "bully",
+   "with": "pip",
+   "fx": [
+    "redalert"
+   ],
+   "acts": {
+    "bully": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "shiver",
+     "aura": ""
+    },
+    "pip": {
+     "at": "r",
+     "expr": "nervous",
+     "pose": "wave",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "HELLO?",
+     "color": "#5fd0ff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "at": "front",
+     "expr": "angry",
+     "pose": "run"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "w": 3,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "me": {
+     "at": "front",
+     "expr": "shocked",
+     "pose": "fall",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "OOPS",
+     "color": "#ffffff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "crane",
+   "on": "me",
+   "fx": [
+    "flash",
+    "zoom",
+    "sparkle",
+    "embers"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "power",
+     "aura": "blue"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BLUE",
+     "color": "#5fd0ff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "low",
+   "on": "me",
+   "fx": [
+    "shake",
+    "sparkle"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "arms_up",
+     "prop": "trophy"
+    }
+   }
+  },
+  {
+   "line": 13,
+   "cam": "wide",
+   "fx": [
+    "freeze"
+   ],
+   "crowd": {
+    "mood": "frozen",
+    "expr": "awe"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "hold"
+    }
+   }
+  },
+  {
+   "line": 14,
+   "cam": "medium",
+   "fx": [
+    "confetti"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "arms_up",
+     "prop": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "OOPS!",
+     "color": "#ffd21f",
+     "w": 5
+    },
+    {
+     "text": "OOPS!",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "drone",
+   "fx": [
+    "confetti"
+   ],
+   "crowd": {
+    "mood": "cheer",
+    "prop": "sign:OOPS!"
+   }
+  },
+  {
+   "line": 16,
+   "set": "academy",
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true,
+     "aura": ""
+    }
+   }
+  }
+ ]
+}

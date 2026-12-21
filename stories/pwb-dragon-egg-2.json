@@ -1,0 +1,575 @@
+{
+ "id": "pwb-dragon-egg-2",
+ "format": "powers",
+ "series": "pwb-dragon-egg",
+ "part": 2,
+ "title": "In {TOWN}, Someone Is Stealing Dragons (Part 2) 🐉",
+ "description": "Part 2 of 3. Locked in the dragon cage, I followed the claw marks to the one person nobody suspected.",
+ "tags": [
+  "dragon",
+  "fantasy",
+  "story series",
+  "superpower",
+  "animation",
+  "town rules",
+  "part 2"
+ ],
+ "keys": [
+  "dragon",
+  "cage",
+  "claw marks",
+  "mayor",
+  "jars"
+ ],
+ "lines": [
+  "In {TOWN}, every kid has a dragon inside them, and the whole town thinks I stole them all.",
+  "The mayor locked me in the dragon cage in the town square.",
+  "Then Pip snuck over at midnight with the key.",
+  "Your egg wasn't empty, he whispered. Look at the shell.",
+  "There were claw marks on the outside. Someone opened it before me.",
+  "So we followed the claw marks across town.",
+  "They led straight to the town hall.",
+  "Inside, every missing dragon was glowing in glass jars.",
+  "And in the middle, brighter than all of them, stood the mayor.",
+  "He'd been stealing dragons for years. He just needed one more.",
+  "Then the doors slammed shut behind us.",
+  "The mayor smiled right at me.",
+  "Your dragon is the one I've been waiting for, he said.",
+  "Then every jar went dark, and his hand reached straight for me."
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "square",
+   "cam": "wide",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "me": {
+     "at": "back",
+     "expr": "sad",
+     "pose": "sit",
+     "aura": ""
+    }
+   },
+   "props": [
+    {
+     "name": "crate",
+     "at": "c"
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 11,
+   "cam": "close",
+   "on": "me",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "back",
+     "expr": "worried",
+     "pose": "sit"
+    }
+   },
+   "stickers": [
+    {
+     "text": "THIEF?",
+     "color": "#ff4a3a",
+     "w": 15
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "mayor",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "front",
+     "expr": "smug",
+     "pose": "point",
+     "prop": "key",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 1,
+   "w": 5,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "at": "back",
+     "expr": "cry",
+     "pose": "sit"
+    }
+   },
+   "stickers": [
+    {
+     "text": "CAGED",
+     "color": "#ff4a3a",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "wide",
+   "fx": [
+    "night"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "pip": {
+     "at": "far_l",
+     "expr": "nervous",
+     "pose": "sneak",
+     "prop": "key",
+     "aura": ""
+    }
+   }
+  },
+  {
+   "line": 2,
+   "w": 5,
+   "cam": "two",
+   "on": "pip",
+   "with": "me",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "wink",
+     "pose": "hold",
+     "talk": true
+    },
+    "me": {
+     "at": "r",
+     "expr": "awe",
+     "pose": "sit"
+    }
+   }
+  },
+  {
+   "line": 3,
+   "cam": "close",
+   "on": "pip",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "suspicious",
+     "pose": "point",
+     "prop": "ball",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "LOOK",
+     "color": "#ffd21f",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night",
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "at": "r",
+     "expr": "shocked",
+     "pose": "hold",
+     "prop": "ball"
+    }
+   },
+   "stickers": [
+    {
+     "text": "CLAWS",
+     "color": "#ff4a3a",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "w": 7,
+   "cam": "push",
+   "on": "me",
+   "fx": [
+    "night",
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "at": "r",
+     "expr": "suspicious",
+     "pose": "think"
+    }
+   }
+  },
+  {
+   "line": 5,
+   "set": "street",
+   "cam": "wide",
+   "fx": [
+    "night"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "worried",
+     "pose": "sneak",
+     "prop": ""
+    },
+    "pip": {
+     "at": "l",
+     "expr": "nervous",
+     "pose": "sneak",
+     "prop": ""
+    }
+   }
+  },
+  {
+   "line": 6,
+   "set": "square",
+   "cam": "low",
+   "on": "me",
+   "fx": [
+    "night",
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "at": "hall",
+     "expr": "worried",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 6,
+   "w": 4,
+   "cam": "drone",
+   "fx": [
+    "night"
+   ],
+   "stickers": [
+    {
+     "text": "HALL",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "set": "academy",
+   "cam": "wide",
+   "fx": [
+    "sparkle"
+   ],
+   "board": "TOP SECRET|DRAGONS: 212|NEED: 1",
+   "acts": {
+    "me": {
+     "at": "front",
+     "expr": "awe",
+     "pose": "idle"
+    },
+    "pip": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "props": [
+    {
+     "name": "lamp",
+     "at": "far_l"
+    },
+    {
+     "name": "lamp",
+     "at": "far_r"
+    },
+    {
+     "name": "lamp",
+     "at": "back"
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "w": 5,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "me": {
+     "at": "front",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "JARS",
+     "color": "#4ab8ff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "low",
+   "on": "mayor",
+   "fx": [
+    "flash",
+    "embers",
+    "zoom"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "power",
+     "aura": "purple"
+    }
+   }
+  },
+  {
+   "line": 8,
+   "w": 9,
+   "cam": "close",
+   "on": "mayor",
+   "fx": [
+    "embers"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "power"
+    }
+   },
+   "stickers": [
+    {
+     "text": "MAYOR",
+     "color": "#c070ff",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "two",
+   "on": "mayor",
+   "with": "me",
+   "fx": [
+    "embers"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "l",
+     "expr": "smug",
+     "pose": "crossed",
+     "talk": true
+    },
+    "me": {
+     "at": "r",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   }
+  },
+  {
+   "line": 9,
+   "w": 8,
+   "cam": "close",
+   "on": "mayor",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "l",
+     "expr": "suspicious",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "1 MORE",
+     "color": "#ff4a3a",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "wide",
+   "fx": [
+    "shake",
+    "flash"
+   ],
+   "acts": {
+    "pip": {
+     "at": "door",
+     "expr": "shocked",
+     "pose": "run"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "w": 4,
+   "cam": "close",
+   "on": "pip",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "pip": {
+     "at": "door",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SLAM",
+     "color": "#ff4a3a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "push",
+   "on": "mayor",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 12,
+   "cam": "ots",
+   "on": "mayor",
+   "with": "me",
+   "fx": [
+    "embers"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "point",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 12,
+   "w": 7,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "at": "front",
+     "expr": "worried",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ME?",
+     "color": "#ffffff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "wide",
+   "fx": [
+    "night",
+    "redalert",
+    "shake"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "fist"
+    },
+    "me": {
+     "at": "front",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   }
+  },
+  {
+   "line": 13,
+   "w": 6,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "redalert",
+    "shake",
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "at": "front",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PART 3",
+     "color": "#ffd21f",
+     "w": 11
+    }
+   ]
+  }
+ ]
+}

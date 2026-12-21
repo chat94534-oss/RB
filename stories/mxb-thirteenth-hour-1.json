@@ -1,0 +1,509 @@
+{
+ "id": "mxb-thirteenth-hour-1",
+ "format": "rule",
+ "title": "In {TOWN}, The Clock Strikes 13 And Time Stops (Part 1) ⏰",
+ "description": "Part 1 of 3. Once a year the clock in {TOWN} strikes 13 and freezes everyone but one person. This year it picked me, but someone else was moving.",
+ "tags": [
+  "town rules",
+  "story series",
+  "part 1",
+  "animation",
+  "time stop",
+  "superpower"
+ ],
+ "keys": [
+  "thirteen",
+  "stops",
+  "me",
+  "blue",
+  "froze",
+  "donuts",
+  "footsteps",
+  "one",
+  "person",
+  "here"
+ ],
+ "lines": [
+  "In {TOWN}, once a year the town clock strikes thirteen.",
+  "And for that one hour, time stops for everyone except one person.",
+  "The clock picks who.",
+  "Last year it picked the mayor. He ate every cake in the bakery.",
+  "This year, it picked me.",
+  "My hands glowed blue, like a clock face.",
+  "The whole town froze mid-step. Pip froze mid-sneeze.",
+  "I stacked ten donuts on the mayor's hat.",
+  "I got the bully's trophy back for Pip.",
+  "I ate ice cream in the middle of the street.",
+  "Best hour ever.",
+  "With ten minutes left, I sat on the fountain to rest.",
+  "Then I heard footsteps.",
+  "Somebody else was walking through the frozen town.",
+  "But the clock only ever picks one person.",
+  "The footsteps stopped right behind me.",
+  "And a voice said, you're not supposed to be here."
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "square",
+   "cam": "crane",
+   "on": "mayor",
+   "fx": [
+    "night"
+   ],
+   "crowd": {
+    "mood": "watch",
+    "expr": "awe"
+   },
+   "acts": {
+    "mayor": {
+     "at": "back",
+     "prop": "clock",
+     "pose": "hold",
+     "expr": "awe"
+    }
+   },
+   "stickers": [
+    {
+     "text": "13",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "drone",
+   "fx": [
+    "night",
+    "shake"
+   ],
+   "crowd": {
+    "mood": "watch",
+    "expr": "awe"
+   }
+  },
+  {
+   "line": 1,
+   "cam": "wide",
+   "fx": [
+    "night",
+    "freeze"
+   ],
+   "crowd": {
+    "mood": "frozen"
+   },
+   "stickers": [
+    {
+     "text": "STOP",
+     "color": "#5fe0ff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "w": 8,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ONE",
+     "color": "#ffd21f",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "low",
+   "on": "mayor",
+   "fx": [
+    "night",
+    "zoom"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "prop": "clock",
+     "pose": "arms_up",
+     "expr": "suspicious"
+    }
+   }
+  },
+  {
+   "line": 3,
+   "cam": "medium",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "bakery",
+     "prop": "cake",
+     "pose": "hold",
+     "expr": "grin"
+    }
+   },
+   "crowd": {
+    "mood": "frozen"
+   },
+   "stickers": [
+    {
+     "text": "LAST YEAR",
+     "color": "#ffffff",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "w": 6,
+   "cam": "close",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "bakery",
+     "prop": "cake",
+     "expr": "love"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ALL CAKE",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "push",
+   "on": "me",
+   "fx": [
+    "night",
+    "flash"
+   ],
+   "crowd": {
+    "mood": "frozen"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "arms_up"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ME?!",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night",
+    "sparkle"
+   ],
+   "acts": {
+    "me": {
+     "aura": "blue",
+     "pose": "power",
+     "expr": "awe",
+     "grow": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "BLUE",
+     "color": "#5fe0ff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "wide",
+   "fx": [
+    "freeze"
+   ],
+   "crowd": {
+    "mood": "frozen"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "walk",
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FROZEN",
+     "color": "#5fe0ff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "w": 5,
+   "cam": "close",
+   "on": "pip",
+   "fx": [
+    "freeze"
+   ],
+   "acts": {
+    "pip": {
+     "at": "r",
+     "expr": "dizzy",
+     "pose": "arms_up"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ACH-",
+     "color": "#ffffff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "medium",
+   "on": "mayor",
+   "fx": [
+    "freeze"
+   ],
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "stack": 10,
+     "stackColor": "#ff8fc0",
+     "expr": "neutral",
+     "prop": ""
+    },
+    "me": {
+     "at": "l",
+     "prop": "donut",
+     "pose": "hold",
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "+10",
+     "color": "#ffd21f",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "two",
+   "on": "me",
+   "with": "bully",
+   "fx": [
+    "freeze"
+   ],
+   "acts": {
+    "me": {
+     "at": "l",
+     "prop": "trophy",
+     "pose": "hold",
+     "expr": "smug"
+    },
+    "bully": {
+     "at": "r",
+     "expr": "angry",
+     "pose": "fist"
+    }
+   },
+   "stickers": [
+    {
+     "text": "MINE NOW",
+     "color": "#7cf08a",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "set": "street",
+   "cam": "wide",
+   "fx": [
+    "freeze"
+   ],
+   "crowd": {
+    "mood": "frozen"
+   },
+   "acts": {
+    "me": {
+     "at": "road",
+     "pose": "sit",
+     "prop": "icecream",
+     "expr": "grin"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "road",
+     "expr": "love",
+     "prop": "icecream"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BEST",
+     "color": "#ffd21f",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "set": "square",
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "night",
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "frozen"
+   },
+   "acts": {
+    "me": {
+     "at": "fountain",
+     "pose": "sit",
+     "expr": "sleepy",
+     "prop": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "10 MIN",
+     "color": "#ffffff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night",
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "at": "fountain",
+     "pose": "sit",
+     "expr": "suspicious"
+    }
+   },
+   "stickers": [
+    {
+     "text": "STEP",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "wide",
+   "fx": [
+    "night",
+    "freeze",
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "frozen"
+   }
+  },
+  {
+   "line": 14,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "at": "fountain",
+     "expr": "worried",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ONE",
+     "color": "#ff5a4a",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "push",
+   "on": "me",
+   "fx": [
+    "night",
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "at": "fountain",
+     "expr": "nervous",
+     "pose": "shiver"
+    }
+   }
+  },
+  {
+   "line": 16,
+   "cam": "medium",
+   "on": "me",
+   "fx": [
+    "night",
+    "redalert",
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "at": "fountain",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PART 2",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  }
+ ],
+ "series": "mxb-thirteenth-hour",
+ "part": 1
+}

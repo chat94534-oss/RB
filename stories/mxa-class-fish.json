@@ -1,0 +1,526 @@
+{
+ "id": "mxa-class-fish",
+ "format": "rule",
+ "title": "In {TOWN}, The Class Fish Picks The President 🐟",
+ "description": "In {TOWN}, the class goldfish picks the class president every Monday. Then the bully cheated.",
+ "tags": [
+  "school",
+  "goldfish",
+  "class president",
+  "funny story",
+  "animation"
+ ],
+ "keys": [
+  "Monday",
+  "goldfish",
+  "president",
+  "fish",
+  "mirror",
+  "three"
+ ],
+ "lines": [
+  "In {TOWN}, every Monday, the class goldfish picks the class president.",
+  "You put your name in front of the tank.",
+  "Whatever name the fish swims to first, wins.",
+  "Pip won three weeks in a row.",
+  "He made recess two hours long. And pizza every Friday.",
+  "So the bully got smart.",
+  "He hid fish food behind his name card.",
+  "The fish swam straight to him.",
+  "His first law? Homework every weekend.",
+  "His second law? Nobody sits by the window but him.",
+  "Everyone was miserable.",
+  "So the next Monday, I brought a secret weapon.",
+  "A tiny mirror.",
+  "The fish saw itself, and swam right to it.",
+  "So now the class president is the fish.",
+  "And honestly, it's the best one we've ever had. No homework, just bubbles.",
+  "Who would you vote for?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "school",
+   "cam": "wide",
+   "board": "VOTE MONDAY",
+   "crowd": {
+    "mood": "watch"
+   },
+   "acts": {
+    "teacher": {
+     "at": "teacher",
+     "pose": "hold",
+     "prop": "fish",
+     "expr": "proud"
+    }
+   },
+   "props": [
+    {
+     "name": "tub",
+     "at": [
+      0,
+      -6.5
+     ],
+     "scale": 0.8
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 4,
+   "cam": "close",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "teacher",
+     "pose": "hold",
+     "prop": "fish",
+     "expr": "smile",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "PRES?",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "pip",
+   "props": [
+    {
+     "name": "tub",
+     "at": [
+      0,
+      -6.5
+     ],
+     "scale": 0.8
+    }
+   ],
+   "acts": {
+    "pip": {
+     "at": [
+      -1.5,
+      -4.5
+     ],
+     "pose": "hold",
+     "prop": "sign:PIP",
+     "expr": "grin"
+    },
+    "bully": {
+     "at": [
+      1.5,
+      -4.5
+     ],
+     "pose": "hold",
+     "prop": "sign:ME",
+     "expr": "smug"
+    }
+   }
+  },
+  {
+   "line": 2,
+   "cam": "top",
+   "props": [
+    {
+     "name": "tub",
+     "at": [
+      0,
+      -6.5
+     ],
+     "scale": 0.8
+    }
+   ],
+   "acts": {
+    "pip": {
+     "at": [
+      -1.5,
+      -4.5
+     ]
+    },
+    "bully": {
+     "at": [
+      1.5,
+      -4.5
+     ]
+    }
+   },
+   "stickers": [
+    {
+     "text": "FIRST",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "low",
+   "on": "pip",
+   "fx": [
+    "confetti"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "pip": {
+     "at": "c",
+     "pose": "arms_up",
+     "expr": "proud",
+     "prop": "trophy"
+    }
+   },
+   "stickers": [
+    {
+     "text": "x3",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "park",
+   "cam": "wide",
+   "crowd": {
+    "mood": "run"
+   },
+   "acts": {
+    "pip": {
+     "at": "c",
+     "pose": "cheer",
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "2 HRS",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "w": 6,
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "c",
+     "pose": "hold",
+     "prop": "pizza",
+     "expr": "love"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PIZZA",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "set": "school",
+   "cam": "close",
+   "on": "bully",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "pose": "think",
+     "expr": "suspicious"
+    }
+   }
+  },
+  {
+   "line": 6,
+   "cam": "medium",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": [
+      1.5,
+      -4.5
+     ],
+     "pose": "sneak",
+     "expr": "smug",
+     "prop": "sign:ME"
+    }
+   },
+   "props": [
+    {
+     "name": "tub",
+     "at": [
+      0,
+      -6.5
+     ],
+     "scale": 0.8
+    }
+   ],
+   "stickers": [
+    {
+     "text": "FOOD",
+     "color": "#ff5a4a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "two",
+   "on": "bully",
+   "with": "pip",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "bully": {
+     "at": "l",
+     "pose": "cheer",
+     "expr": "grin"
+    },
+    "pip": {
+     "at": "r",
+     "pose": "facepalm",
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "WIN",
+     "color": "#ff5a4a",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "set": "academy",
+   "cam": "low",
+   "on": "bully",
+   "fx": [
+    "redalert"
+   ],
+   "board": "LAW 1|HOMEWORK|EVERY WEEKEND",
+   "crowd": {
+    "mood": "scared"
+   },
+   "acts": {
+    "bully": {
+     "at": "board",
+     "pose": "point",
+     "expr": "angry",
+     "talk": true,
+     "prop": "megaphone"
+    }
+   }
+  },
+  {
+   "line": 9,
+   "set": "school",
+   "cam": "medium",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "desk3",
+     "pose": "sit",
+     "expr": "smug",
+     "prop": "cup"
+    }
+   },
+   "stickers": [
+    {
+     "text": "MINE",
+     "color": "#ff5a4a",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "wide",
+   "crowd": {
+    "mood": "frozen",
+    "expr": "sad"
+   },
+   "fx": [
+    "rain"
+   ],
+   "acts": {
+    "me": {
+     "at": "desk5",
+     "pose": "sit",
+     "expr": "sad"
+    }
+   }
+  },
+  {
+   "line": 11,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "slowpush"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "crossed",
+     "expr": "smug",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "PLAN",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "hold",
+     "prop": "sign:MIRROR",
+     "expr": "wink"
+    }
+   }
+  },
+  {
+   "line": 13,
+   "cam": "top",
+   "fx": [
+    "sparkle"
+   ],
+   "props": [
+    {
+     "name": "tub",
+     "at": [
+      0,
+      -6.5
+     ],
+     "scale": 0.8
+    }
+   ],
+   "acts": {
+    "me": {
+     "at": [
+      0,
+      -4.5
+     ],
+     "pose": "point",
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ITSELF",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "low",
+   "on": "teacher",
+   "fx": [
+    "confetti"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "teacher": {
+     "at": "c",
+     "pose": "arms_up",
+     "prop": "fish",
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PREZ",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "set": "park",
+   "cam": "wide",
+   "crowd": {
+    "mood": "dance"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "dance",
+     "expr": "grin"
+    },
+    "pip": {
+     "at": "l",
+     "pose": "cheer",
+     "expr": "grin"
+    }
+   }
+  },
+  {
+   "line": 15,
+   "w": 9,
+   "cam": "close",
+   "on": "me",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "hold",
+     "prop": "fish",
+     "expr": "love"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BLUB",
+     "color": "#5fd0ff",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 16,
+   "set": "school",
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "pose": "point",
+     "expr": "wink",
+     "talk": true,
+     "prop": "fish"
+    }
+   }
+  }
+ ]
+}

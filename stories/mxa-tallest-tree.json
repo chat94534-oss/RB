@@ -1,0 +1,473 @@
+{
+ "id": "mxa-tallest-tree",
+ "format": "size",
+ "title": "How Tall Is The Tallest Tree On Earth? 🌲",
+ "description": "The tallest living tree, lined up next to the people of {TOWN}. Its location is a secret.",
+ "tags": [
+  "size comparison",
+  "tallest tree",
+  "redwood",
+  "facts",
+  "animation"
+ ],
+ "keys": [
+  "eighteen",
+  "thirty",
+  "hundred",
+  "three",
+  "eighty",
+  "Hyperion",
+  "five",
+  "thousand"
+ ],
+ "lines": [
+  "How tall is the tallest tree on Earth, next to us?",
+  "This is me. Four foot six.",
+  "My dad is six feet.",
+  "A giraffe is about eighteen feet tall.",
+  "A two story house is about thirty feet.",
+  "A ten story building is about a hundred feet.",
+  "The Statue of Liberty, from the ground to the torch, is about three hundred feet.",
+  "But the tallest tree alive is taller than all of them.",
+  "It's a coast redwood in California, named Hyperion.",
+  "It's about three hundred and eighty feet tall.",
+  "That's like a thirty-eight story building.",
+  "Its exact spot is kept secret, and hiking to it can get you a five thousand dollar fine.",
+  "Back in {TOWN}, grandma's houseplant is two feet tall.",
+  "She calls it Hyperion Junior.",
+  "Would you climb it?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "stage",
+   "cam": "crane",
+   "on": "me",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "scale": 0.82,
+     "expr": "awe",
+     "face": "cam"
+    }
+   },
+   "props": [
+    {
+     "name": "tree",
+     "at": [
+      3,
+      -6
+     ],
+     "scale": 12
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 8,
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "shocked"
+    }
+   },
+   "props": [
+    {
+     "name": "tree",
+     "at": [
+      3,
+      -6
+     ],
+     "scale": 12
+    }
+   ],
+   "stickers": [
+    {
+     "text": "???",
+     "color": "#ffd21f",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "pose": "wave",
+     "expr": "grin",
+     "face": "cam"
+    }
+   },
+   "stickers": [
+    {
+     "text": "4'6\"",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "two",
+   "on": "me",
+   "with": "dad",
+   "acts": {
+    "me": {
+     "at": "far_l"
+    },
+    "dad": {
+     "at": [
+      -9,
+      -2
+     ],
+     "scale": 1.1,
+     "expr": "smile",
+     "face": "cam"
+    }
+   },
+   "stickers": [
+    {
+     "text": "6'0\"",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "low",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": [
+      -5,
+      -2
+     ],
+     "scale": 1.2,
+     "neck": 10,
+     "tint": "#e8b84a",
+     "expr": "grin",
+     "face": "cam"
+    }
+   },
+   "stickers": [
+    {
+     "text": "18 FT",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "street",
+   "cam": "low",
+   "acts": {
+    "me": {
+     "at": "door",
+     "expr": "awe",
+     "face": "cam"
+    }
+   },
+   "stickers": [
+    {
+     "text": "30 FT",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "set": "stage",
+   "cam": "crane",
+   "props": [
+    {
+     "name": "crate",
+     "at": [
+      0,
+      -6
+     ],
+     "scale": 14
+    }
+   ],
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "awe"
+    }
+   },
+   "stickers": [
+    {
+     "text": "100 FT",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "crane",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": [
+      2,
+      -6
+     ],
+     "scale": 9,
+     "tint": "#6fb7a0",
+     "pose": "arms_up",
+     "prop": "lamp",
+     "expr": "proud",
+     "face": "cam"
+    }
+   },
+   "stickers": [
+    {
+     "text": "300 FT",
+     "color": "#ffd21f",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "drone",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "shocked"
+    },
+    "mayor": {
+     "at": [
+      -6,
+      -6
+     ]
+    },
+    "pip": {
+     "at": [
+      -5,
+      -2
+     ]
+    }
+   },
+   "props": [
+    {
+     "name": "tree",
+     "at": [
+      5,
+      -8
+     ],
+     "scale": 14
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "set": "park",
+   "cam": "low",
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "watch",
+    "expr": "awe"
+   },
+   "props": [
+    {
+     "name": "tree",
+     "at": [
+      0,
+      -10
+     ],
+     "scale": 12
+    }
+   ],
+   "stickers": [
+    {
+     "text": "HYPERION",
+     "color": "#7ce06a",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "set": "stage",
+   "cam": "crane",
+   "props": [
+    {
+     "name": "tree",
+     "at": [
+      5,
+      -8
+     ],
+     "scale": 14
+    }
+   ],
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "awe"
+    }
+   },
+   "stickers": [
+    {
+     "text": "380 FT",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "drone",
+   "props": [
+    {
+     "name": "tree",
+     "at": [
+      5,
+      -8
+     ],
+     "scale": 14
+    },
+    {
+     "name": "crate",
+     "at": [
+      -5,
+      -6
+     ],
+     "scale": 14
+    }
+   ],
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "pose": "point",
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "38 FL",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "set": "park",
+   "cam": "medium",
+   "on": "cop",
+   "acts": {
+    "cop": {
+     "at": "c",
+     "pose": "crossed",
+     "prop": "sign:SECRET",
+     "expr": "suspicious"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SECRET",
+     "color": "#ff5a4a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "w": 10,
+   "cam": "close",
+   "on": "cop",
+   "acts": {
+    "cop": {
+     "at": "c",
+     "pose": "point",
+     "prop": "clipboard",
+     "expr": "angry",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "$5,000",
+     "color": "#ff5a4a",
+     "w": 14
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "set": "home",
+   "cam": "medium",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "c",
+     "pose": "hold",
+     "prop": "flower",
+     "expr": "proud"
+    }
+   },
+   "stickers": [
+    {
+     "text": "2 FT",
+     "color": "#ffffff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "grandma",
+   "fx": [
+    "sparkle"
+   ],
+   "acts": {
+    "grandma": {
+     "at": "c",
+     "pose": "hold",
+     "prop": "flower",
+     "expr": "love",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "JR",
+     "color": "#7ce06a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "set": "stage",
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "pose": "point",
+     "expr": "wink",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,541 @@
+{
+ "id": "mxa-blue-whale",
+ "format": "size",
+ "title": "How Big Is A Blue Whale Next To You? 🐋",
+ "description": "A blue whale, lined up next to the people of {TOWN}. Even the baby is huge.",
+ "tags": [
+  "size comparison",
+  "blue whale",
+  "animals",
+  "facts",
+  "animation"
+ ],
+ "keys": [
+  "twenty-three",
+  "hundred",
+  "two",
+  "four",
+  "elephant",
+  "heaviest"
+ ],
+ "lines": [
+  "How big is a blue whale next to us?",
+  "This is me. Four foot six.",
+  "My dad is six feet.",
+  "A school bus is about forty feet long.",
+  "A baby blue whale is already about twenty-three feet long when it's born.",
+  "And it can gain about two hundred pounds a day, just from milk.",
+  "A grown blue whale can be almost a hundred feet long.",
+  "That's longer than two school buses, end to end.",
+  "Its heart weighs about four hundred pounds.",
+  "Its tongue can weigh as much as an elephant.",
+  "It's the heaviest animal that has ever lived. Heavier than any dinosaur.",
+  "And it eats tiny shrimp called krill. Up to four tons a day.",
+  "Back in {TOWN}, Pip says his goldfish is basically the same.",
+  "It's two inches long.",
+  "Would you swim next to one?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "stage",
+   "cam": "drone",
+   "crowd": {
+    "mood": "hidden"
+   },
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "scale": 0.82,
+     "expr": "awe",
+     "face": "cam"
+    }
+   },
+   "props": [
+    {
+     "name": "whale",
+     "at": [
+      4,
+      -4
+     ],
+     "scale": 8
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "low",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "shocked"
+    }
+   },
+   "props": [
+    {
+     "name": "whale",
+     "at": [
+      4,
+      -4
+     ],
+     "scale": 8
+    }
+   ],
+   "stickers": [
+    {
+     "text": "???",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "scale": 0.82,
+     "expr": "grin",
+     "pose": "wave",
+     "face": "cam"
+    }
+   },
+   "stickers": [
+    {
+     "text": "4'6\"",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "two",
+   "on": "me",
+   "with": "dad",
+   "acts": {
+    "me": {
+     "at": "far_l"
+    },
+    "dad": {
+     "at": [
+      -9,
+      -2
+     ],
+     "scale": 1.1,
+     "expr": "smile",
+     "face": "cam"
+    }
+   },
+   "stickers": [
+    {
+     "text": "6'0\"",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "set": "street",
+   "cam": "wide",
+   "crowd": {
+    "mood": "walk"
+   },
+   "props": [
+    {
+     "name": "crate",
+     "at": [
+      -6,
+      3.5
+     ],
+     "scale": 2
+    },
+    {
+     "name": "crate",
+     "at": [
+      -3,
+      3.5
+     ],
+     "scale": 2
+    },
+    {
+     "name": "crate",
+     "at": [
+      0,
+      3.5
+     ],
+     "scale": 2
+    },
+    {
+     "name": "crate",
+     "at": [
+      3,
+      3.5
+     ],
+     "scale": 2
+    }
+   ],
+   "stickers": [
+    {
+     "text": "40 FT",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "stage",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "awe"
+    },
+    "dad": {
+     "at": [
+      -9,
+      -2
+     ],
+     "expr": "awe",
+     "face": "cam"
+    }
+   },
+   "props": [
+    {
+     "name": "whale",
+     "at": [
+      2,
+      -3
+     ],
+     "scale": 3.8
+    }
+   ],
+   "stickers": [
+    {
+     "text": "BABY",
+     "color": "#5fd0ff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "w": 6,
+   "cam": "low",
+   "props": [
+    {
+     "name": "whale",
+     "at": [
+      2,
+      -3
+     ],
+     "scale": 3.8
+    }
+   ],
+   "acts": {
+    "dad": {
+     "at": [
+      -9,
+      -2
+     ]
+    }
+   },
+   "stickers": [
+    {
+     "text": "23 FT",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "medium",
+   "on": "dad",
+   "acts": {
+    "dad": {
+     "at": [
+      -9,
+      -2
+     ],
+     "pose": "hold",
+     "prop": "cup",
+     "expr": "shocked",
+     "face": "cam"
+    }
+   },
+   "stickers": [
+    {
+     "text": "+200 LB",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "drone",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "shocked"
+    },
+    "dad": {
+     "at": [
+      -9,
+      -2
+     ],
+     "prop": "",
+     "expr": "shocked",
+     "face": "cam"
+    }
+   },
+   "props": [
+    {
+     "name": "whale",
+     "at": [
+      6,
+      -8
+     ],
+     "scale": 16
+    }
+   ],
+   "stickers": [
+    {
+     "text": "100 FT",
+     "color": "#ffd21f",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "crane",
+   "on": "me",
+   "props": [
+    {
+     "name": "whale",
+     "at": [
+      6,
+      -8
+     ],
+     "scale": 16
+    }
+   ],
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "awe",
+     "face": "cam"
+    }
+   },
+   "stickers": [
+    {
+     "text": "2 BUSES",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "medium",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "at": "c",
+     "pose": "hold",
+     "prop": "heart",
+     "expr": "awe",
+     "face": "cam"
+    }
+   },
+   "stickers": [
+    {
+     "text": "400 LB",
+     "color": "#ff5a4a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "two",
+   "on": "baker",
+   "with": "pip",
+   "acts": {
+    "baker": {
+     "at": "l",
+     "pose": "shrug",
+     "prop": "",
+     "expr": "bored"
+    },
+    "pip": {
+     "at": "r",
+     "pose": "scared",
+     "expr": "shocked"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ELEPHANT",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "drone",
+   "fx": [
+    "shake"
+   ],
+   "props": [
+    {
+     "name": "whale",
+     "at": [
+      6,
+      -8
+     ],
+     "scale": 16
+    }
+   ],
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "awe"
+    }
+   },
+   "stickers": [
+    {
+     "text": "#1",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "w": 8,
+   "cam": "low",
+   "props": [
+    {
+     "name": "whale",
+     "at": [
+      6,
+      -8
+     ],
+     "scale": 16
+    }
+   ],
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "pose": "point",
+     "expr": "grin"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NO DINO",
+     "color": "#ff5a4a",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "pose": "hold",
+     "prop": "fish",
+     "expr": "suspicious"
+    }
+   },
+   "stickers": [
+    {
+     "text": "KRILL",
+     "color": "#ff8fc0",
+     "w": 6
+    },
+    {
+     "text": "4 TONS",
+     "color": "#ffd21f",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "set": "park",
+   "cam": "two",
+   "on": "pip",
+   "with": "me",
+   "acts": {
+    "pip": {
+     "at": "l",
+     "pose": "hold",
+     "prop": "fish",
+     "expr": "proud",
+     "talk": true
+    },
+    "me": {
+     "at": "r",
+     "scale": 0.82,
+     "prop": "",
+     "pose": "crossed",
+     "expr": "suspicious"
+    }
+   }
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "pip",
+   "fx": [
+    "zoom"
+   ],
+   "acts": {
+    "pip": {
+     "at": "l",
+     "pose": "hold",
+     "prop": "fish",
+     "expr": "smug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "2 IN",
+     "color": "#ffffff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "set": "stage",
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "pose": "point",
+     "expr": "wink",
+     "talk": true,
+     "prop": ""
+    }
+   }
+  }
+ ]
+}
