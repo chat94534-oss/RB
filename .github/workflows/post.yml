@@ -1,8 +1,10 @@
 name: post
 on:
   schedule:
-    # One generation run builds the day's videos and hands them to YouTube's scheduler (publishAt).
-    # Two later runs only catch up if the first one was dropped. Times are UTC.
+    # One generation run builds the day's 5 videos (~15-25 min each) and hands them to YouTube's scheduler
+    # (publishAt 11:00, 1:30, 4:00, 6:30, 9:00 PM ET). Later runs only catch up on slots that were missed.
+    # Scheduled runs often start hours late, so the first one is early. Times are UTC.
+    - cron: "0 11 * * *"
     - cron: "0 14 * * *"
     - cron: "0 17 * * *"
     - cron: "30 20 * * *"
@@ -25,7 +27,7 @@ permissions:
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

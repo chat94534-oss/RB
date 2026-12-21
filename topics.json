@@ -5373,7 +5373,7 @@
  },
  {
   "id": "aura-rank",
-  "format": "rule",
+  "format": "powers",
   "title": "In {TOWN}, Your Aura Shows How Strong You Are 🔥",
   "description": "In {TOWN}, red auras are the strongest. Mine was see-through... until the rank trial.",
   "tags": [

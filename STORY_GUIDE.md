@@ -1,5 +1,8 @@
 # Town story guide (for whoever refills topics.json)
 
+Bank size (user's call, Dec 21): keep at least 70 unposted plans (two weeks at 5 a day), at least 28 of them
+`powers`. A weekly refill tops it back up to 70.
+
 Every video is one entry in `topics.json`: the narration lines plus a shot plan. The renderer
 (`town/`) turns it into a 1080x1920 Short with the recurring cast, word-by-word captions,
 an original music bed and sound effects. Narration is edge-tts `en-US-JennyNeural` at +55% / +30Hz
@@ -8,9 +11,13 @@ an original music bed and sound effects. Narration is edge-tts `en-US-JennyNeura
 The town's name is never written in this repo: write `{TOWN}` and it is filled in at render time from the
 `TOWN_NAME` secret.
 
-## Formats (rotated by `make_video.py`: rule, whatif, rule, size, rule, science)
+## Formats
+Five videos a day (publishAt 11:00, 1:30, 4:00, 6:30, 9:00 PM ET). The 1:30 and 6:30 slots always take a
+`powers` plan; the other three rotate rule, whatif, rule, size, rule, science.
+
 | format | opener | shape |
 |---|---|---|
+| `powers` | "In {TOWN}, [power rule]." or "What if you woke up with [power]?" | superpower / fantasy story (see below): the power or rank, the narrator as underdog, a big aura reveal, twist, question |
 | `rule` | "In {TOWN}, [one visual rule]." | rule, 2-3 townsfolk living with it, "except me / my mom", it goes wrong, twist, question |
 | `whatif` | "What if [everyday thing] happened in {TOWN}?" | the change, 3 escalating consequences, a twist, "would you...?" |
 | `science` | "What happens if [real science question]?" (true science, told with the cast) | 3-4 real facts staged as scenes, a surprising last fact, a question |
@@ -32,6 +39,13 @@ Script rules (from the Dec 15 analysis of top "In this town" Shorts):
 - Superpower / power-rank rules do well (user's call, Dec 2026): use the `academy` set with its neon `board`, `aura`
   colours on the cast, `power`/`fist` poses and `embers`/`sparkle` fx. Give each video one big aura reveal
   (flash + zoom on the change) and make the narrator the underdog. Example: `aura-rank` in topics.json.
+- `powers` (2 a day, the user's favourite): superpowers, power ranks, elements, magic school, dragons and other
+  fantasy creatures, power swaps, villain/hero origins. Same plan fields as `rule`. Lean on the VFX: auras,
+  `power`/`fist` poses, `embers`/`sparkle`/`flash`, `zoom` on the reveal. Mostly `academy`, plus town sets for
+  "powers loose in town" stories. Avoid the saturated "everyone picks one power at 13".
+- Light romance is OK on Weirdville where it fits the story (user's call, Dec 21): crushes, blushing, asking
+  someone to prom, a dance, holding hands, a love-struck rival. Keep it age-appropriate and sweet: no kissing,
+  nothing suggestive, never the whole point of a video. `prom` set, `confetti`/`sparkle`, `pink` aura work well.
 - Mix sets: prom/party rules go in `prom` (use `confetti`), school rules in `school`, town-wide rules outdoors.
 - Dialogue reads best as `two` shots (tight, both faces 3/4 to camera); close-ups land the reactions.
 
@@ -39,7 +53,8 @@ Script rules (from the Dec 15 analysis of top "In this town" Shorts):
 Series give viewers a reason to subscribe: the same cast, one story told over 2-4 videos.
 - Add `"series": "kebab-name"` and `"part": 1` (2, 3...) to each plan. Ids are `<series>-<part>`
   (e.g. `golden-key-2`). Title: "In {TOWN}, [Rule] (Part N) [emoji]". Description starts "Part N of M."
-- Every part of a series uses the same `format` (normally `rule`), so the parts land in the same slots.
+- Every part of a series uses the same `format` (normally `rule`, or `powers` for a powers series), so the parts
+  land in the same kind of slot.
 - `make_video.py` holds back a part until every lower part of its series has left `topics.json`, so the parts
   always post in order. Keep them next to each other in the bank so they post a slot or two apart.
   Adding the next part of a running series to the end of the bank is safe.
