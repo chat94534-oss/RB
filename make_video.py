@@ -165,6 +165,8 @@ def upload(video, plan, publish_at=None, privacy="public"):
     if r.returncode != 0:
         # youtube_upload.py exits 3 when it cannot tell whether YouTube kept the video
         error = MaybeUploaded if r.returncode == 3 else NotUploaded
+        why = re.search(r"^REASON: (.*)", r.stdout, re.M)
+        log(f"::error::Upload failed: {why.group(1) if why else 'no reason given'}")
         raise error(f"upload failed: {safe(r.stderr[-500:])}")
     m = re.search(r"youtu\.be/(\S+)", r.stdout)
     return m.group(1) if m else ""
@@ -240,6 +242,15 @@ def produce_one(args, ledger, slot=None, day=None):
     log(f"Done. {len(ledger.topics())} topics left in the bank.")
 
 
+def upload_problem():
+    """Why YouTube would refuse an upload right now, or None. Asked before a ~25 min render; uploads nothing."""
+    r = subprocess.run([sys.executable, "youtube_upload.py", "--check"], cwd=HERE, capture_output=True, text=True)
+    if r.returncode == 0:
+        return None
+    why = re.search(r"^REASON: (.*)", r.stdout, re.M)
+    return why.group(1) if why else "the check itself failed"
+
+
 def fill_day(args, ledger):
     """Fill the rest of today's slots. Exits with an error only if nothing could be posted."""
     day = now_et().date()  # fixed for the whole run, which can cross midnight
@@ -247,6 +258,14 @@ def fill_day(args, ledger):
     if done >= len(PUBLISH_SLOTS):
         log("All slots for today are already filled.")
         return
+    problem = upload_problem()
+    if problem:
+        log(f"::warning::YouTube is not accepting uploads: {problem}. No story was used; a later run will retry.")
+        # The channel's daily upload limit clears by itself, so it is only an error once a whole day was missed.
+        recent = (day.isoformat(), (day - dt.timedelta(days=1)).isoformat())
+        if "uploadLimitExceeded" in problem and any(ledger.filled(d) for d in recent):
+            return
+        raise SystemExit("Nothing was posted in this run.")
     posted = 0
     for idx in range(done, len(PUBLISH_SLOTS)):
         if now_et().date() != day:
