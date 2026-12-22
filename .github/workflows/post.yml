@@ -42,6 +42,7 @@ jobs:
           cache: npm
           cache-dependency-path: town/package-lock.json
       - name: install ffmpeg + fonts
+        if: github.event.inputs.mode != 'check'
         run: |
           # A third-party mirror on the runner (e.g. packages.microsoft.com) sometimes returns 403.
           # We only need Ubuntu packages, so ignore update errors and retry the install.
@@ -52,9 +53,10 @@ jobs:
           done
           command -v ffmpeg
       - name: install deps
-        run: |
-          pip install -q -r requirements.txt
-          cd town && npm ci --no-audit --no-fund
+        run: pip install -q -r requirements.txt
+      - name: install renderer
+        if: github.event.inputs.mode != 'check'
+        run: cd town && npm ci --no-audit --no-fund
       - name: write secrets
         env:
           CLIENT_SECRET_JSON: ${{ secrets.CLIENT_SECRET_JSON }}
