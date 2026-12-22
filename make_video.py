@@ -10,9 +10,7 @@ Usage:
   python make_video.py --no-upload --plan stories/x.json --words words.json   # skip TTS (local test)
 """
 import argparse
-import csv
 import datetime as dt
-import json
 import os
 import re
 import shutil
@@ -21,6 +19,7 @@ import sys
 from zoneinfo import ZoneInfo
 
 import audio
+from ledger import ClaimRefused, Ledger, load_json, save_json
 
 for _s in (sys.stdout, sys.stderr):
     try:
@@ -30,14 +29,12 @@ for _s in (sys.stdout, sys.stderr):
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOWN = os.path.join(HERE, "town")
-TOPICS_FILE = os.path.join(HERE, "topics.json")
-STATE_FILE = os.path.join(HERE, "state.json")
-LOGS_DIR = os.path.join(HERE, "logs")
 OUT_DIR = os.path.join(HERE, "out")
-HISTORY_CSV = os.path.join(LOGS_DIR, "history.csv")
 TZ = ZoneInfo("America/New_York")
 PUBLISH_SLOTS = [(11, 0), (13, 30), (16, 0), (18, 30), (21, 0)]  # ET, inside the 10:30a-9:30p window
 WINDOW = ((10, 30), (21, 30))  # never publish outside this (ET)
+LEAD = dt.timedelta(minutes=45)  # narration + render + upload (renders have taken up to 33 min)
+BUILD_TRIES = 3  # stories to try for one slot before giving up, so one broken plan cannot block the channel
 # Two of the five daily slots are superpower / fantasy stories (format "powers"); the rest follow CYCLE.
 POWER_SLOTS = {1, 3}  # 1:30 PM and 6:30 PM ET
 # format rotation for the other slots: mostly rule stories, with the other formats mixed in
@@ -68,18 +65,16 @@ def log(msg):
     print(f"[{dt.datetime.now().strftime('%H:%M:%S')}] {msg}", flush=True)
 
 
-def load_json(path, default):
-    if not os.path.exists(path):
-        return default
-    with open(path, encoding="utf-8") as f:
-        return json.load(f)
+class NotUploaded(Exception):
+    """The upload certainly did not create a video."""
 
 
-def save_json(path, data):
-    tmp = path + ".tmp"
-    with open(tmp, "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=1)
-    os.replace(tmp, path)
+class MaybeUploaded(Exception):
+    """The connection died mid-upload: the video may exist."""
+
+
+def now_et():
+    return dt.datetime.now(TZ)
 
 
 def series_ready(t, topics):
@@ -88,10 +83,10 @@ def series_ready(t, topics):
     return not s or not any(o.get("series") == s and o.get("part", 0) < t.get("part", 0) for o in topics)
 
 
-def pick_topic(topics, state, powers=False):
+def pick_topic(topics, state, powers=False, skip=()):
     """Powers slots take the next "powers" plan; other slots follow CYCLE. Either falls back to whatever is left,
-    preferring the other kind of slot's plans last."""
-    ready = [t for t in topics if series_ready(t, topics)]
+    preferring the other kind of slot's plans last. Ids in skip (already posted, or just failed) are never picked."""
+    ready = [t for t in topics if t["id"] not in skip and series_ready(t, topics)]
     is_pw = [t for t in ready if t.get("format") == "powers"]
     not_pw = [t for t in ready if t.get("format") != "powers"]
     if powers:
@@ -168,76 +163,109 @@ def upload(video, plan, publish_at=None, privacy="public"):
         cmd += ["--publish-at", publish_at]
     r = subprocess.run(cmd, cwd=HERE, capture_output=True, text=True)
     if r.returncode != 0:
-        raise RuntimeError(f"upload failed: {safe(r.stderr[-500:])}")
+        # youtube_upload.py exits 3 when it cannot tell whether YouTube kept the video
+        error = MaybeUploaded if r.returncode == 3 else NotUploaded
+        raise error(f"upload failed: {safe(r.stderr[-500:])}")
     m = re.search(r"youtu\.be/(\S+)", r.stdout)
     return m.group(1) if m else ""
 
 
-def append_history(topic_id, privacy):
-    os.makedirs(LOGS_DIR, exist_ok=True)
-    with open(HISTORY_CSV, "a", newline="", encoding="utf-8") as f:
-        csv.writer(f).writerow([dt.datetime.now(TZ).date().isoformat(), topic_id, privacy])
+def _at(day, hm):
+    return dt.datetime(day.year, day.month, day.day, hm[0], hm[1], tzinfo=TZ)
 
 
-def slots_filled_today():
-    if not os.path.exists(HISTORY_CSV):
-        return 0
-    today = dt.datetime.now(TZ).date().isoformat()
-    with open(HISTORY_CSV, newline="", encoding="utf-8") as f:
-        return sum(1 for r in csv.reader(f) if len(r) >= 3 and r[0] == today and r[2] in ("public", "scheduled"))
+def in_window(lead=LEAD):
+    """True while a video whose build starts now still lands inside the posting window."""
+    now = now_et()
+    return _at(now.date(), WINDOW[0]) <= now <= _at(now.date(), WINDOW[1]) - lead
 
 
-def _at(hm):
-    today = dt.datetime.now(TZ).date()
-    return dt.datetime(today.year, today.month, today.day, hm[0], hm[1], tzinfo=TZ)
+def slot_publish_time(day, idx, lead=LEAD):
+    """The slot's time, or None if it has passed or is too close to build for."""
+    when = _at(day, PUBLISH_SLOTS[idx])
+    return when if when > now_et() + lead else None
 
 
-def in_window():
-    """True while a video posted right now (after a ~25 min render) still lands inside the window."""
-    now = dt.datetime.now(TZ)
-    return _at(WINDOW[0]) <= now <= _at(WINDOW[1]) - dt.timedelta(minutes=30)
+def build_next(args, ledger, powers=False):
+    """Pick and build a story, moving on to another one if a plan fails to build."""
+    failed = set()
+    while True:
+        ledger.sync()
+        topics, state = ledger.topics(), ledger.state()
+        if args.id:
+            topic = next((t for t in topics if t["id"] == args.id), None)
+        else:
+            topic = pick_topic(topics, state, powers, skip=ledger.posted_ids() | failed)
+        if not topic:
+            if failed:
+                raise RuntimeError("no other story left to try")
+            raise SystemExit("Topic bank is empty (or that id is not in it).")
+        advance = not powers and topic.get("format", "rule") == CYCLE[state.get("cycle_i", 0) % len(CYCLE)]
+        topic = fill(topic)
+        log(f"Topic: {topic['id']} ({topic.get('format', 'rule')}) {safe(topic.get('title', ''))}")
+        try:
+            return topic, build(topic), advance
+        except Exception as e:  # noqa: BLE001
+            log(f"::warning::building {topic['id']} failed ({safe(str(e))})")
+            failed.add(topic["id"])
+            if args.id or len(failed) >= BUILD_TRIES:
+                raise
 
 
-def slot_publish_time(idx):
-    h, m = PUBLISH_SLOTS[idx]
-    today = dt.datetime.now(TZ).date()
-    when = dt.datetime(today.year, today.month, today.day, h, m, tzinfo=TZ)
-    if when <= dt.datetime.now(TZ) + dt.timedelta(minutes=30):  # leave time for the render
-        return None
-    return when.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-
-
-def produce_one(args, publish_at, powers=False):
-    topics = load_json(TOPICS_FILE, [])
-    state = load_json(STATE_FILE, {"cycle_i": 0, "used": []})
-    topic = next((t for t in topics if t["id"] == args.id), None) if args.id else pick_topic(topics, state, powers)
-    if not topic:
-        os.makedirs(LOGS_DIR, exist_ok=True)
-        open(os.path.join(LOGS_DIR, "BANK_EMPTY.txt"), "w").write(dt.datetime.now().isoformat())
-        raise SystemExit("Topic bank is empty.")
-    topic = fill(topic)
-    log(f"Topic: {topic['id']} ({topic.get('format', 'rule')}) {safe(topic.get('title', ''))}")
-    video = build(topic)
+def produce_one(args, ledger, slot=None, day=None):
+    """Build one story and post it. slot/day: the slot of the day to schedule it for; without them, post now."""
+    topic, video, advance = build_next(args, ledger, powers=slot in POWER_SLOTS)
     if args.no_upload:
         log(f"--no-upload: kept {video}")
         return
-    if publish_at:
-        log(f"Uploading, scheduled for {publish_at}...")
-        upload(video, topic, publish_at=publish_at)
-        privacy = "scheduled"
+    # Decide when it goes out after the render, because a slow render can run past the slot.
+    when = slot_publish_time(day, slot, dt.timedelta(minutes=2)) if slot is not None else None
+    if when is None and not in_window(dt.timedelta(0)):
+        raise RuntimeError("the build finished outside the posting window, so it was not posted")
+    privacy = "scheduled" if when else args.privacy
+    row_day = (day or now_et().date()).isoformat()
+    claim = ledger.claim(topic["id"], row_day, privacy, slot=slot, advance_cycle=advance)
+    publish_at = when.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") if when else None
+    log(f"Uploading, scheduled for {publish_at}..." if publish_at else "Uploading, public now...")
+    try:
+        upload(video, topic, publish_at=publish_at, privacy=args.privacy)
+    except NotUploaded:
+        ledger.release(claim)
+        raise
+    except MaybeUploaded as e:
+        log(f"::warning::{topic['id']} may or may not be on the channel ({e}). It will not be posted again.")
     else:
-        upload(video, topic, privacy=args.privacy)
-        privacy = args.privacy
-    log("Uploaded.")
-    topics = [t for t in load_json(TOPICS_FILE, []) if t["id"] != topic["id"]]
-    save_json(TOPICS_FILE, topics)
-    if not powers and topic.get("format", "rule") == CYCLE[state.get("cycle_i", 0) % len(CYCLE)]:
-        state["cycle_i"] = state.get("cycle_i", 0) + 1
-    state.setdefault("used", []).append(topic["id"])
-    save_json(STATE_FILE, state)
-    append_history(topic["id"], privacy)
+        log("Uploaded.")
     os.remove(video)
-    log(f"Done. {len(topics)} topics left in the bank.")
+    log(f"Done. {len(ledger.topics())} topics left in the bank.")
+
+
+def fill_day(args, ledger):
+    """Fill the rest of today's slots. Exits with an error only if nothing could be posted."""
+    day = now_et().date()  # fixed for the whole run, which can cross midnight
+    done = ledger.filled(day.isoformat())
+    if done >= len(PUBLISH_SLOTS):
+        log("All slots for today are already filled.")
+        return
+    posted = 0
+    for idx in range(done, len(PUBLISH_SLOTS)):
+        if now_et().date() != day:
+            log("The day is over; the next run starts on the new one.")
+            break
+        if slot_publish_time(day, idx) is None and not in_window():
+            log(f"slot {idx + 1} has passed and it is outside the posting window; skipping it.")
+            continue
+        try:
+            produce_one(args, ledger, slot=idx, day=day)
+            posted += 1
+        except ClaimRefused as e:
+            log(f"slot {idx + 1}: not uploaded, {e}.")
+            break
+        except Exception as e:  # noqa: BLE001
+            log(f"::warning::slot {idx + 1} failed ({safe(str(e))}); a later run will retry.")
+            if not posted:
+                raise SystemExit("Nothing was posted in this run.")
+            break
 
 
 def main():
@@ -255,28 +283,14 @@ def main():
         words = load_json(args.words, None) if args.words else None
         log(f"Built {build(plan, words)}")
         return
-    if not args.fill_day:
-        if not args.no_upload and not in_window():
-            raise SystemExit("Refusing to post now: outside the 10:30 AM - 9:30 PM ET posting window.")
-        for _ in range(max(1, args.count)):
-            produce_one(args, None)
+    ledger = Ledger()
+    if args.fill_day:
+        fill_day(args, ledger)
         return
-    done = slots_filled_today()
-    if done >= len(PUBLISH_SLOTS):
-        log("All slots for today are already filled.")
-        return
-    for idx in range(done, len(PUBLISH_SLOTS)):
-        publish_at = slot_publish_time(idx)
-        if publish_at is None and not in_window():
-            log(f"slot {idx + 1} has passed and it is outside the posting window; skipping it.")
-            continue
-        try:
-            produce_one(args, publish_at, powers=idx in POWER_SLOTS)
-        except SystemExit:
-            raise
-        except Exception as e:  # noqa: BLE001
-            log(f"slot {idx + 1} failed ({safe(str(e))}); a later run will retry.")
-            break
+    if not args.no_upload and not in_window():
+        raise SystemExit("Refusing to post now: outside the 10:30 AM - 9:30 PM ET posting window.")
+    for _ in range(max(1, args.count)):
+        produce_one(args, ledger)
 
 
 if __name__ == "__main__":

@@ -29,6 +29,10 @@ SCOPES = [
 TOKEN_FILE = "token.json"
 
 
+class UploadUnclear(Exception):
+    """The connection failed mid-upload, so the video may or may not exist."""
+
+
 def get_service():
     if not os.path.exists(TOKEN_FILE):
         raise SystemExit(
@@ -80,7 +84,15 @@ def upload(args):
     print(f"Uploading {args.video} ...")
     response = None
     while response is None:
-        status, response = request.next_chunk()
+        try:
+            # retries resume the same upload session, so they cannot create a second video
+            status, response = request.next_chunk(num_retries=3)
+        except HttpError as e:
+            if e.resp.status < 500:
+                raise  # YouTube refused it: no video was created
+            raise UploadUnclear(str(e)) from e
+        except Exception as e:  # noqa: BLE001
+            raise UploadUnclear(str(e)) from e
         if status:
             print(f"  {int(status.progress() * 100)}%")
 
@@ -113,6 +125,9 @@ def main():
     except HttpError as e:
         print(f"YouTube API error: {e}", file=sys.stderr)
         sys.exit(1)
+    except UploadUnclear as e:
+        print(f"Upload result unknown: {e}", file=sys.stderr)
+        sys.exit(3)
 
 
 if __name__ == "__main__":
