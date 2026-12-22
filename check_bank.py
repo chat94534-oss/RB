@@ -35,7 +35,7 @@ def vocabulary():
     spots = [set(re.findall(r"(\w+): \[", s)) for s in re.findall(r"spots: \{(.*?)\} as", world)]
     return {"cam": union(plan, "type CamType ="), "fx": union(plan, "type Fx ="),
             "mood": union(plan, "mood?:"), "expr": union(chars, "type Expr ="), "pose": union(chars, "type Pose ="),
-            "sets": set(sets), "spots": set().union(*spots)}
+            "sets": set(sets) - {"at"}, "spots": set().union(*spots)}
 
 
 def norm(text):
