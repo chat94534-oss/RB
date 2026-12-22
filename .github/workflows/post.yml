@@ -1,13 +1,13 @@
 name: post
 on:
   schedule:
-    # One generation run builds the day's 5 videos (~15-25 min each) and hands them to YouTube's scheduler
+    # One run builds the day's 5 videos (~25 min each, ~2 h in all) and hands them to YouTube's scheduler
     # (publishAt 11:00, 1:30, 4:00, 6:30, 9:00 PM ET). Later runs only catch up on slots that were missed.
-    # Scheduled runs often start hours late, so the first one is early. Times are UTC.
-    - cron: "0 11 * * *"
-    - cron: "0 14 * * *"
-    - cron: "0 17 * * *"
-    - cron: "30 20 * * *"
+    # GitHub starts these 4-9 hours late, so the first ones are set just after midnight ET. Times are UTC.
+    - cron: "10 5 * * *"
+    - cron: "10 8 * * *"
+    - cron: "0 13 * * *"
+    - cron: "0 18 * * *"
   workflow_dispatch:
     inputs:
       mode:
@@ -30,6 +30,9 @@ jobs:
     timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
+        with:
+          # The latest main, not the commit this run was triggered on: a run can wait hours behind another one.
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -65,6 +68,7 @@ jobs:
           X264_PRESET: veryfast
           PYTHONIOENCODING: utf-8
           REDACT_LOGS: "1"
+          STATE_BRANCH: main
         run: |
           MODE="${{ github.event.inputs.mode || 'fill-day' }}"
           if [ "$MODE" = "test" ]; then python make_video.py --no-upload
@@ -80,14 +84,3 @@ jobs:
       - name: remove secrets
         if: always()
         run: rm -f client_secret.json token.json
-      - name: persist bank/state
-        if: always() && github.event.inputs.mode != 'test'
-        run: |
-          git config user.name "autopost"
-          git config user.email "autopost@users.noreply.github.com"
-          git add topics.json state.json logs/history.csv 2>/dev/null || true
-          if ! git diff --cached --quiet; then
-            git commit -m "state: $(date -u +%Y-%m-%d\ %H:%M) UTC [skip ci]"
-            git pull --rebase
-            git push
-          fi

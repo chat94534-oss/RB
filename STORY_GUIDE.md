@@ -123,4 +123,7 @@ Series give viewers a reason to subscribe: the same cast, one story told over 2-
 - Look (Dec 2026): rounded blocks, soft warm lighting, depth of field on the shot's subject, anime-style faces with
   blush, white sentence-case captions. `two` is a tight dialogue framing with both characters turned 3/4 to camera.
 
+Before pushing any change to `topics.json`, run `python check_bank.py`: it fails on repeated stories (in the bank or
+already posted), series parts out of order, and names the renderer does not know. Never put a posted story back.
+
 Check a plan locally without TTS: `python make_video.py --no-upload --plan p.json --words w.json`.

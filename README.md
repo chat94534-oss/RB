@@ -6,6 +6,9 @@ edge-tts narrates it with word timings for one-word captions; the music bed and 
 Videos are uploaded on a schedule from GitHub Actions.
 
 - `make_video.py`: picks the next topic (formats rotate), narrates, mixes, renders, uploads.
+- `ledger.py`: what has been posted. A story is taken out of the bank and pushed to main before it is uploaded, so
+  it can never go up twice. Use the Actions "Run workflow" button to retry, not "Re-run" on an old run.
+- `check_bank.py`: checks the bank for repeats and plans that cannot render. Tests: `python -m unittest discover -s tests`.
 - `audio.py`: narration, original music bed, sound effects, mix.
 - `town/`: the renderer (sets, cast, camera director). See `STORY_GUIDE.md` for the plan format.
 
