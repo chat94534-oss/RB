@@ -48,9 +48,10 @@ class NoRepeats(unittest.TestCase):
         self.clock = dt.datetime(2026, 12, 21, 8, 0, tzinfo=M.TZ)
         self.uploads = []
         self.upload_error = None
+        self.problem = None
         self.build_errors = set()
         for name, fake in (("now_et", lambda: self.clock), ("build", self.build), ("upload", self.upload),
-                           ("log", lambda m: None), ("check_sign_in", lambda: None)):
+                           ("log", lambda m: None), ("upload_problem", lambda: self.problem)):
             p = mock.patch.object(M, name, fake)
             p.start()
             self.addCleanup(p.stop)
@@ -155,6 +156,22 @@ class NoRepeats(unittest.TestCase):
             self.fill(self.runner("a"))
         self.assertEqual((json.loads(self.remote("topics.json")), json.loads(self.remote("state.json"))), before)
         self.assertEqual(self.remote("logs/history.csv"), "")
+
+    def test_daily_upload_limit(self):
+        """Dec 22: the channel was over its daily limit, so runs rendered for nothing and failed."""
+        repo = self.runner("a")
+        self.fill(repo)
+        self.clock = dt.datetime(2026, 12, 22, 8, 0, tzinfo=M.TZ)
+        self.problem = "HTTP 400 uploadLimitExceeded"
+        with mock.patch.object(M, "build", side_effect=AssertionError("must not render")):
+            self.fill(repo)  # quiet: it clears by itself
+            self.clock += dt.timedelta(days=1)
+            with self.assertRaises(SystemExit):
+                self.fill(repo)
+        self.assertEqual(len(self.uploads), 5)
+        self.problem = None
+        self.fill(repo)
+        self.assertEqual(len(set(self.ids())), 10)
 
     def test_unclear_upload_is_never_retried(self):
         self.upload_error = M.MaybeUploaded("connection lost")
