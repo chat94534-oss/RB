@@ -50,7 +50,7 @@ class NoRepeats(unittest.TestCase):
         self.upload_error = None
         self.build_errors = set()
         for name, fake in (("now_et", lambda: self.clock), ("build", self.build), ("upload", self.upload),
-                           ("log", lambda m: None)):
+                           ("log", lambda m: None), ("check_sign_in", lambda: None)):
             p = mock.patch.object(M, name, fake)
             p.start()
             self.addCleanup(p.stop)

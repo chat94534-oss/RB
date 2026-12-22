@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "fill-day (schedule today), test (build one, no upload) or now (post now)"
+        description: "fill-day (schedule today), test (build one, no upload), check (only test the YouTube sign-in) or now (post now)"
         default: "fill-day"
       count:
         description: "how many to post when mode=now"
@@ -32,7 +32,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           # The latest main, not the commit this run was triggered on: a run can wait hours behind another one.
-          ref: main
+          ref: ${{ github.event.inputs.mode == 'check' && github.ref_name || 'main' }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -71,7 +71,8 @@ jobs:
           STATE_BRANCH: main
         run: |
           MODE="${{ github.event.inputs.mode || 'fill-day' }}"
-          if [ "$MODE" = "test" ]; then python make_video.py --no-upload
+          if [ "$MODE" = "check" ]; then python youtube_upload.py --check
+          elif [ "$MODE" = "test" ]; then python make_video.py --no-upload
           elif [ "$MODE" = "now" ]; then python make_video.py --count "${{ github.event.inputs.count || 1 }}"
           else python make_video.py --fill-day; fi
       - name: keep test video (test mode only, private to the repo's Actions page for 3 days)

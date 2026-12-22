@@ -165,6 +165,8 @@ def upload(video, plan, publish_at=None, privacy="public"):
     if r.returncode != 0:
         # youtube_upload.py exits 3 when it cannot tell whether YouTube kept the video
         error = MaybeUploaded if r.returncode == 3 else NotUploaded
+        why = re.search(r"^REASON: (.*)", r.stdout, re.M)
+        log(f"::error::Upload failed: {why.group(1) if why else 'no reason given'}")
         raise error(f"upload failed: {safe(r.stderr[-500:])}")
     m = re.search(r"youtu\.be/(\S+)", r.stdout)
     return m.group(1) if m else ""
@@ -240,6 +242,16 @@ def produce_one(args, ledger, slot=None, day=None):
     log(f"Done. {len(ledger.topics())} topics left in the bank.")
 
 
+def check_sign_in():
+    """Stop before a ~25 min render if YouTube will not accept the upload anyway."""
+    r = subprocess.run([sys.executable, "youtube_upload.py", "--check"], cwd=HERE, capture_output=True, text=True)
+    why = re.search(r"^REASON: (.*)", r.stdout, re.M)
+    log(f"YouTube: {why.group(1) if why else 'check failed'}")
+    if r.returncode:
+        raise SystemExit("Cannot post: the YouTube sign-in needs renewing (youtube_authorize.py, then the "
+                         "TOKEN_JSON secret). No story was used.")
+
+
 def fill_day(args, ledger):
     """Fill the rest of today's slots. Exits with an error only if nothing could be posted."""
     day = now_et().date()  # fixed for the whole run, which can cross midnight
@@ -247,6 +259,7 @@ def fill_day(args, ledger):
     if done >= len(PUBLISH_SLOTS):
         log("All slots for today are already filled.")
         return
+    check_sign_in()
     posted = 0
     for idx in range(done, len(PUBLISH_SLOTS)):
         if now_et().date() != day:

@@ -13,9 +13,11 @@ Re-run youtube_authorize.py if the token has expired (7-day limit while the
 OAuth app is in Testing mode).
 """
 import argparse
+import json
 import os
 import sys
 
+from google.auth.exceptions import RefreshError
 from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
@@ -49,6 +51,31 @@ def get_service():
             "python youtube_authorize.py"
         )
     return build("youtube", "v3", credentials=creds)
+
+
+def reason_for(error):
+    """Why YouTube said no, in words that are safe for a public log (no names, titles or ids)."""
+    if isinstance(error, RefreshError):
+        detail = error.args[1] if len(error.args) > 1 and isinstance(error.args[1], dict) else {}
+        return f"sign-in expired or revoked ({detail.get('error', 'refresh failed')})"
+    if isinstance(error, HttpError):
+        try:
+            reason = json.loads(error.content)["error"]["errors"][0]["reason"]
+        except (ValueError, KeyError, IndexError, TypeError):
+            reason = "unknown reason"
+        return f"HTTP {error.resp.status} {reason}"
+    return type(error).__name__
+
+
+def check_sign_in():
+    """Refresh the stored sign-in without touching the channel."""
+    try:
+        get_service()
+    except (RefreshError, SystemExit) as e:
+        print(f"REASON: {reason_for(e) if isinstance(e, RefreshError) else 'sign-in missing or invalid'}")
+        return 1
+    print("REASON: sign-in works")
+    return 0
 
 
 def upload(args):
@@ -102,6 +129,8 @@ def upload(args):
 
 
 def main():
+    if sys.argv[1:] == ["--check"]:
+        sys.exit(check_sign_in())
     p = argparse.ArgumentParser(description="Upload a video to YouTube.")
     p.add_argument("video", help="Path to the .mp4 file")
     p.add_argument("--title", required=True)
@@ -122,10 +151,12 @@ def main():
 
     try:
         upload(args)
-    except HttpError as e:
+    except (HttpError, RefreshError) as e:
+        print(f"REASON: {reason_for(e)}")
         print(f"YouTube API error: {e}", file=sys.stderr)
         sys.exit(1)
     except UploadUnclear as e:
+        print(f"REASON: {reason_for(e.__cause__)}, upload may have gone through")
         print(f"Upload result unknown: {e}", file=sys.stderr)
         sys.exit(3)
 
