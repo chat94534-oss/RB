@@ -18,7 +18,7 @@ import os
 import sys
 
 from google.auth.exceptions import RefreshError
-from google.auth.transport.requests import Request
+from google.auth.transport.requests import AuthorizedSession, Request
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
@@ -35,7 +35,7 @@ class UploadUnclear(Exception):
     """The connection failed mid-upload, so the video may or may not exist."""
 
 
-def get_service():
+def get_credentials():
     if not os.path.exists(TOKEN_FILE):
         raise SystemExit(
             f"Missing {TOKEN_FILE}. Run: python youtube_authorize.py"
@@ -50,7 +50,18 @@ def get_service():
             "Stored credentials are invalid/expired. Re-run: "
             "python youtube_authorize.py"
         )
-    return build("youtube", "v3", credentials=creds)
+    return creds
+
+
+def get_service():
+    return build("youtube", "v3", credentials=get_credentials())
+
+
+def api_reason(content):
+    try:
+        return json.loads(content)["error"]["errors"][0]["reason"]
+    except (ValueError, KeyError, IndexError, TypeError):
+        return "unknown reason"
 
 
 def reason_for(error):
@@ -59,22 +70,33 @@ def reason_for(error):
         detail = error.args[1] if len(error.args) > 1 and isinstance(error.args[1], dict) else {}
         return f"sign-in expired or revoked ({detail.get('error', 'refresh failed')})"
     if isinstance(error, HttpError):
-        try:
-            reason = json.loads(error.content)["error"]["errors"][0]["reason"]
-        except (ValueError, KeyError, IndexError, TypeError):
-            reason = "unknown reason"
-        return f"HTTP {error.resp.status} {reason}"
+        return f"HTTP {error.resp.status} {api_reason(error.content)}"
     return type(error).__name__
 
 
-def check_sign_in():
-    """Refresh the stored sign-in without touching the channel."""
+def check():
+    """Ask YouTube whether it would accept an upload right now, without uploading anything.
+
+    Opens a resumable upload session and cancels it. No video data is sent, so no video is created.
+    """
     try:
-        get_service()
-    except (RefreshError, SystemExit) as e:
-        print(f"REASON: {reason_for(e) if isinstance(e, RefreshError) else 'sign-in missing or invalid'}")
+        session = AuthorizedSession(get_credentials())
+        r = session.post(
+            "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+            json={"snippet": {"title": "check", "categoryId": "1"}, "status": {"privacyStatus": "private"}},
+            headers={"X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": "1000000"}, timeout=60)
+    except RefreshError as e:
+        print(f"REASON: {reason_for(e)}")
         return 1
-    print("REASON: sign-in works")
+    except SystemExit:
+        print("REASON: sign-in missing or invalid")
+        return 1
+    if r.status_code >= 400:
+        print(f"REASON: HTTP {r.status_code} {api_reason(r.content)}")
+        return 1
+    if r.headers.get("Location"):
+        session.delete(r.headers["Location"], timeout=60)
+    print("REASON: ready to accept uploads")
     return 0
 
 
@@ -130,7 +152,7 @@ def upload(args):
 
 def main():
     if sys.argv[1:] == ["--check"]:
-        sys.exit(check_sign_in())
+        sys.exit(check())
     p = argparse.ArgumentParser(description="Upload a video to YouTube.")
     p.add_argument("video", help="Path to the .mp4 file")
     p.add_argument("--title", required=True)
