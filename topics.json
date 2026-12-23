@@ -18426,6 +18426,523 @@
   ]
  },
  {
+  "id": "one-minute-power",
+  "format": "powers",
+  "title": "In {TOWN}, Your Power Only Works For One Minute A Day ⏰",
+  "description": "In {TOWN}, your power works for one minute a day. Mine is at 3:07 in the morning... which came in handy.",
+  "tags": [
+   "superpower",
+   "aura",
+   "hero academy",
+   "funny story",
+   "animation",
+   "town rules",
+   "blackout"
+  ],
+  "keys": [
+   "one minute",
+   "three oh seven",
+   "dark",
+   "mine",
+   "bright"
+  ],
+  "lines": [
+   "In {TOWN}, your power only works for one minute a day.",
+   "You find out which minute when you turn twelve.",
+   "The bully's minute is during gym class. Of course.",
+   "Pip's minute is during lunch. He eats forty burgers.",
+   "Mine? Three oh seven. In the morning.",
+   "Every night, I set an alarm, wake up, and glow alone in my room.",
+   "Then I go back to sleep.",
+   "Last Tuesday, at three oh six, every light in town went out.",
+   "The mayor's voice came through a megaphone.",
+   "The power plant was down, and the hospital was dark.",
+   "Nobody's power worked. Nobody's except mine.",
+   "I ran down the street in my pajamas.",
+   "At three oh seven, I lit up like the sun.",
+   "For one minute, the whole town was bright again.",
+   "Long enough for the backup lights to come on.",
+   "Now everyone sets an alarm for three oh seven.",
+   "What minute would you want?"
+  ],
+  "shots": [
+   {
+    "line": 0,
+    "set": "academy",
+    "cam": "wide",
+    "fx": [
+     "embers"
+    ],
+    "board": "YOUR MINUTE|1 PER DAY|USE IT WELL",
+    "crowd": {
+     "mood": "watch"
+    },
+    "acts": {
+     "teacher": {
+      "at": "board",
+      "expr": "proud",
+      "pose": "point",
+      "prop": "clock"
+     }
+    }
+   },
+   {
+    "line": 0,
+    "w": 6,
+    "cam": "close",
+    "on": "teacher",
+    "crowd": {
+     "mood": "hidden"
+    },
+    "acts": {
+     "teacher": {
+      "at": "board",
+      "expr": "smug",
+      "pose": "hold"
+     }
+    },
+    "stickers": [
+     {
+      "text": "1 MIN",
+      "color": "#ffd21f",
+      "w": 9
+     }
+    ]
+   },
+   {
+    "line": 1,
+    "cam": "medium",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "nervous",
+      "pose": "idle"
+     }
+    },
+    "stickers": [
+     {
+      "text": "12",
+      "color": "#ffffff",
+      "w": 6
+     }
+    ]
+   },
+   {
+    "line": 2,
+    "set": "school",
+    "cam": "low",
+    "on": "bully",
+    "fx": [
+     "embers",
+     "shake"
+    ],
+    "crowd": {
+     "mood": "scared"
+    },
+    "acts": {
+     "bully": {
+      "at": "c",
+      "expr": "angry",
+      "pose": "fist",
+      "aura": "red"
+     }
+    }
+   },
+   {
+    "line": 2,
+    "w": 7,
+    "cam": "close",
+    "on": "me",
+    "acts": {
+     "me": {
+      "at": "l",
+      "expr": "bored",
+      "pose": "facepalm"
+     }
+    }
+   },
+   {
+    "line": 3,
+    "cam": "medium",
+    "on": "pip",
+    "fx": [
+     "sparkle"
+    ],
+    "acts": {
+     "pip": {
+      "at": "desk2",
+      "expr": "grin",
+      "pose": "hold",
+      "prop": "burger",
+      "aura": "green"
+     }
+    },
+    "stickers": [
+     {
+      "text": "x40",
+      "color": "#ffd21f",
+      "w": 7
+     }
+    ]
+   },
+   {
+    "line": 4,
+    "set": "home",
+    "cam": "close",
+    "on": "me",
+    "fx": [
+     "night"
+    ],
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "bored",
+      "pose": "shrug"
+     }
+    },
+    "stickers": [
+     {
+      "text": "3:07",
+      "color": "#ffffff",
+      "w": 1
+     },
+     {
+      "text": "AM",
+      "color": "#ffffff",
+      "w": 4
+     }
+    ]
+   },
+   {
+    "line": 5,
+    "cam": "medium",
+    "on": "me",
+    "fx": [
+     "night"
+    ],
+    "acts": {
+     "me": {
+      "at": "couch",
+      "expr": "sleepy",
+      "pose": "sit",
+      "prop": "clock"
+     }
+    }
+   },
+   {
+    "line": 5,
+    "w": 7,
+    "cam": "wide",
+    "fx": [
+     "night",
+     "sparkle"
+    ],
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "sleepy",
+      "pose": "power",
+      "prop": "",
+      "aura": "white"
+     }
+    },
+    "stickers": [
+     {
+      "text": "ALONE",
+      "color": "#ffffff",
+      "w": 11
+     }
+    ]
+   },
+   {
+    "line": 6,
+    "cam": "medium",
+    "on": "me",
+    "fx": [
+     "night"
+    ],
+    "acts": {
+     "me": {
+      "at": "couch",
+      "expr": "sleepy",
+      "pose": "sit",
+      "aura": ""
+     }
+    },
+    "stickers": [
+     {
+      "text": "ZZZ",
+      "color": "#ffffff",
+      "w": 4
+     }
+    ]
+   },
+   {
+    "line": 7,
+    "set": "square",
+    "cam": "drone",
+    "fx": [
+     "night"
+    ],
+    "crowd": {
+     "mood": "sleep"
+    }
+   },
+   {
+    "line": 7,
+    "w": 6,
+    "cam": "wide",
+    "fx": [
+     "night",
+     "redalert",
+     "shake"
+    ],
+    "crowd": {
+     "mood": "scared"
+    },
+    "stickers": [
+     {
+      "text": "3:06",
+      "color": "#ff4a3a",
+      "w": 7
+     }
+    ]
+   },
+   {
+    "line": 8,
+    "cam": "medium",
+    "on": "mayor",
+    "fx": [
+     "night",
+     "redalert"
+    ],
+    "crowd": {
+     "mood": "hidden"
+    },
+    "acts": {
+     "mayor": {
+      "at": "front",
+      "expr": "worried",
+      "pose": "hold",
+      "prop": "megaphone",
+      "talk": true
+     }
+    }
+   },
+   {
+    "line": 9,
+    "cam": "close",
+    "on": "mayor",
+    "fx": [
+     "night",
+     "redalert"
+    ],
+    "acts": {
+     "mayor": {
+      "at": "front",
+      "expr": "cry",
+      "pose": "hold",
+      "talk": true
+     }
+    },
+    "stickers": [
+     {
+      "text": "DARK",
+      "color": "#ff4a3a",
+      "w": 9
+     }
+    ]
+   },
+   {
+    "line": 10,
+    "cam": "wide",
+    "fx": [
+     "night"
+    ],
+    "crowd": {
+     "mood": "frozen"
+    },
+    "acts": {
+     "bully": {
+      "at": "l",
+      "expr": "shocked",
+      "pose": "fist"
+     },
+     "pip": {
+      "at": "r",
+      "expr": "worried",
+      "pose": "power"
+     }
+    }
+   },
+   {
+    "line": 10,
+    "w": 4,
+    "cam": "close",
+    "on": "me",
+    "fx": [
+     "night",
+     "slowpush"
+    ],
+    "crowd": {
+     "mood": "hidden"
+    },
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "suspicious",
+      "pose": "idle"
+     }
+    }
+   },
+   {
+    "line": 11,
+    "set": "street",
+    "cam": "medium",
+    "on": "me",
+    "fx": [
+     "night"
+    ],
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "angry",
+      "pose": "run"
+     }
+    }
+   },
+   {
+    "line": 12,
+    "set": "square",
+    "cam": "low",
+    "on": "me",
+    "fx": [
+     "night",
+     "flash",
+     "zoom",
+     "sparkle"
+    ],
+    "crowd": {
+     "mood": "shocked"
+    },
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "angry",
+      "pose": "power",
+      "aura": "gold"
+     }
+    },
+    "stickers": [
+     {
+      "text": "3:07",
+      "color": "#ffd21f",
+      "w": 3
+     }
+    ]
+   },
+   {
+    "line": 12,
+    "w": 6,
+    "cam": "crane",
+    "on": "me",
+    "fx": [
+     "sparkle",
+     "embers"
+    ],
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "proud",
+      "pose": "arms_up"
+     }
+    }
+   },
+   {
+    "line": 13,
+    "cam": "drone",
+    "fx": [
+     "sparkle"
+    ],
+    "crowd": {
+     "mood": "cheer",
+     "expr": "awe"
+    },
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "proud",
+      "pose": "arms_up"
+     }
+    }
+   },
+   {
+    "line": 14,
+    "cam": "medium",
+    "on": "mayor",
+    "crowd": {
+     "mood": "cheer"
+    },
+    "acts": {
+     "mayor": {
+      "at": "front",
+      "expr": "grin",
+      "pose": "cheer",
+      "prop": ""
+     }
+    },
+    "stickers": [
+     {
+      "text": "ON",
+      "color": "#5fe08a",
+      "w": 8
+     }
+    ]
+   },
+   {
+    "line": 15,
+    "set": "home",
+    "cam": "wide",
+    "fx": [
+     "night"
+    ],
+    "acts": {
+     "mom": {
+      "at": "l",
+      "expr": "sleepy",
+      "pose": "hold",
+      "prop": "clock"
+     },
+     "dad": {
+      "at": "r",
+      "expr": "sleepy",
+      "pose": "hold",
+      "prop": "clock"
+     }
+    }
+   },
+   {
+    "line": 16,
+    "cam": "close",
+    "on": "me",
+    "fx": [
+     "night",
+     "sparkle"
+    ],
+    "acts": {
+     "me": {
+      "at": "c",
+      "expr": "wink",
+      "pose": "point",
+      "aura": "gold",
+      "talk": true
+     }
+    }
+   }
+  ]
+ },
+ {
   "id": "bully-sidekick",
   "format": "powers",
   "title": "In {TOWN}, You Don't Get To Choose Who You're Sidekick To 🦸",
