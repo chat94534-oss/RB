@@ -1,5 +1,5 @@
 {
- "cycle_i": 26,
+ "cycle_i": 27,
  "used": [
   "sorry-shrink",
   "midnight-school",
@@ -32,6 +32,7 @@
   "homework-ghost",
   "float-happy",
   "gravity-double",
-  "one-minute-power"
+  "one-minute-power",
+  "birthday-age"
  ]
 }
