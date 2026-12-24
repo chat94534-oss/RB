@@ -1,5 +1,5 @@
 {
- "cycle_i": 27,
+ "cycle_i": 28,
  "used": [
   "sorry-shrink",
   "midnight-school",
@@ -33,6 +33,7 @@
   "float-happy",
   "gravity-double",
   "one-minute-power",
-  "birthday-age"
+  "birthday-age",
+  "mxa-tallest-tree"
  ]
 }
