@@ -1,5 +1,5 @@
 {
- "cycle_i": 32,
+ "cycle_i": 33,
  "used": [
   "sorry-shrink",
   "midnight-school",
@@ -42,6 +42,7 @@
   "golden-key-2",
   "academy-door",
   "fly-one-day",
-  "power-shrinks-you"
+  "power-shrinks-you",
+  "golden-key-3"
  ]
 }
