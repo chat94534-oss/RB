@@ -1,0 +1,423 @@
+{
+ "id": "pwc-sneeze-power",
+ "format": "powers",
+ "title": "In {TOWN}, Your Power Comes Out When You Sneeze 🤧",
+ "description": "In {TOWN}, every sneeze sets off your power. Mine waited for the worst possible moment.",
+ "tags": [
+  "superpower",
+  "fantasy",
+  "aura",
+  "hero academy",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "sneeze",
+  "fire",
+  "snow",
+  "nothing",
+  "gravity"
+ ],
+ "lines": [
+  "In {TOWN}, your power only comes out when you sneeze.",
+  "So allergy season is chaos.",
+  "When the bully sneezes, the curtains catch fire.",
+  "Pip sneezes, and it snows indoors for an hour.",
+  "Grandma sneezed once and turned the cat invisible. It's still missing.",
+  "At the academy, they test you with a feather under your nose.",
+  "Every kid in my class blasted something.",
+  "Except me. Ten sneezes, and nothing happened.",
+  "They put me on the bench for the rank trial.",
+  "Then the trial went wrong.",
+  "The bully sneezed so hard the roof cracked and started to fall.",
+  "Everyone ran. I was right under it.",
+  "And the dust went straight up my nose.",
+  "I sneezed, and the roof stopped in midair.",
+  "Then so did the bully, the teacher and the whole crowd, floating.",
+  "My power is gravity. Would you ever sneeze near me?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "academy",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "idle"
+    },
+    "pip": {
+     "at": "l",
+     "expr": "sleepy",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "embers"
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "board": "SNEEZE TEST|TODAY"
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "suspicious",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ACHOO",
+     "color": "#ffd21f",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "drone",
+   "crowd": {
+    "mood": "run"
+   },
+   "fx": [
+    "shake",
+    "embers"
+   ],
+   "stickers": [
+    {
+     "text": "CHAOS",
+     "color": "#ff5a4a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "set": "home",
+   "cam": "medium",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "couch",
+     "expr": "shocked",
+     "pose": "scared",
+     "aura": "red"
+    }
+   },
+   "fx": [
+    "embers",
+    "shake"
+   ],
+   "stickers": [
+    {
+     "text": "FIRE",
+     "color": "#ff5a4a",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "set": "school",
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "desk2",
+     "expr": "dizzy",
+     "pose": "shrug",
+     "aura": "blue"
+    }
+   },
+   "fx": [
+    "snow"
+   ],
+   "stickers": [
+    {
+     "text": "SNOW",
+     "color": "#5fe0ff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "home",
+   "cam": "close",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "couch",
+     "expr": "shocked",
+     "pose": "think"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "POOF",
+     "color": "#ffffff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "w": 8,
+   "cam": "medium",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "couch",
+     "expr": "worried",
+     "pose": "shrug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "MISSING",
+     "color": "#ffd21f",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "set": "academy",
+   "cam": "medium",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "smug",
+     "pose": "hold",
+     "prop": "flower"
+    }
+   },
+   "board": "FEATHER TEST",
+   "fx": [
+    "sparkle"
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "wide",
+   "crowd": {
+    "mood": "cheer"
+   },
+   "fx": [
+    "flash",
+    "embers",
+    "snow"
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sad",
+     "pose": "idle",
+     "prop": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "10x",
+     "color": "#ffffff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "w": 4,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "bored",
+     "pose": "shrug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NOTHING",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "low",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "angry",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "board": "BENCH|ME"
+  },
+  {
+   "line": 9,
+   "cam": "wide",
+   "fx": [
+    "redalert"
+   ],
+   "crowd": {
+    "mood": "scared"
+   }
+  },
+  {
+   "line": 10,
+   "cam": "close",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "r",
+     "expr": "shocked",
+     "pose": "scared",
+     "aura": "red"
+    }
+   },
+   "fx": [
+    "shake",
+    "flash"
+   ],
+   "props": [
+    {
+     "name": "rubble",
+     "at": "c"
+    }
+   ],
+   "stickers": [
+    {
+     "text": "CRACK",
+     "color": "#ffffff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "crowd": {
+    "mood": "run"
+   },
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "dizzy",
+     "pose": "scared"
+    }
+   },
+   "fx": [
+    "slowpush"
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "power",
+     "aura": "purple"
+    }
+   },
+   "fx": [
+    "flash",
+    "zoom",
+    "freeze"
+   ],
+   "stickers": [
+    {
+     "text": "STOP",
+     "color": "#c070ff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "drone",
+   "crowd": {
+    "mood": "frozen"
+   },
+   "fx": [
+    "sparkle",
+    "freeze"
+   ],
+   "acts": {
+    "bully": {
+     "at": "r",
+     "expr": "shocked",
+     "pose": "float"
+    },
+    "teacher": {
+     "at": "board",
+     "expr": "shocked",
+     "pose": "float"
+    }
+   }
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true,
+     "aura": "purple"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "GRAVITY",
+     "color": "#c070ff",
+     "w": 3
+    }
+   ]
+  }
+ ]
+}

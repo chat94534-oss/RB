@@ -1,0 +1,447 @@
+{
+ "id": "rbc-monday-doors",
+ "format": "rule",
+ "title": "In {TOWN}, Every Door Takes You Somewhere Random On Mondays 🚪",
+ "description": "In {TOWN}, on Mondays you never know where a door goes. I got stuck behind the wrong one.",
+ "tags": [
+  "town rules",
+  "animation",
+  "story",
+  "funny",
+  "what would you do"
+ ],
+ "keys": [
+  "door",
+  "monday",
+  "random",
+  "kitchen",
+  "prom"
+ ],
+ "lines": [
+  "In {TOWN}, on Mondays every door takes you somewhere random.",
+  "You open your bedroom door and walk into the bakery.",
+  "Dad opened the bathroom door and ended up on the school stage.",
+  "In his towel.",
+  "Grandma loves Mondays. She hasn't paid for a bus in ten years.",
+  "So most people just stay inside and use the window.",
+  "Except me. I had a math test I really wanted to miss.",
+  "So I opened every door I could find.",
+  "The candy shop. The park pond. The mayor's bathtub.",
+  "Never the school.",
+  "Then I opened the last door in town.",
+  "And I walked straight into my classroom, five minutes late.",
+  "The teacher smiled and handed me the test.",
+  "Then she opened the classroom door, and we all fell into the prom.",
+  "Test cancelled.",
+  "So which door would you open first?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "home",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "door",
+     "expr": "suspicious",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "slowpush"
+   ]
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "door",
+     "expr": "grin",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "MONDAY",
+     "color": "#ffd21f",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "set": "square",
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "bakery",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "flash"
+   ],
+   "stickers": [
+    {
+     "text": "BAKERY",
+     "color": "#ff9f1c",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "set": "school",
+   "cam": "wide",
+   "on": "dad",
+   "acts": {
+    "dad": {
+     "at": "board",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "fx": [
+    "flash"
+   ],
+   "crowd": {
+    "mood": "laugh"
+   },
+   "stickers": [
+    {
+     "text": "STAGE",
+     "color": "#ffd21f",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "close",
+   "on": "dad",
+   "acts": {
+    "dad": {
+     "at": "board",
+     "expr": "bored",
+     "pose": "facepalm"
+    }
+   },
+   "crowd": {
+    "mood": "laugh"
+   },
+   "stickers": [
+    {
+     "text": "TOWEL",
+     "color": "#ffffff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "street",
+   "cam": "medium",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "door",
+     "expr": "grin",
+     "pose": "walk"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FREE",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "set": "home",
+   "cam": "medium",
+   "on": "mom",
+   "acts": {
+    "mom": {
+     "at": "l",
+     "expr": "neutral",
+     "pose": "sneak"
+    }
+   },
+   "fx": [
+    "slowpush"
+   ],
+   "stickers": [
+    {
+     "text": "WINDOW",
+     "color": "#ffffff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "hold",
+     "prop": "book"
+    }
+   },
+   "stickers": [
+    {
+     "text": "TEST",
+     "color": "#ff5a4a",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "door",
+     "expr": "grin",
+     "pose": "run",
+     "prop": ""
+    }
+   },
+   "fx": [
+    "slowpush"
+   ]
+  },
+  {
+   "line": 8,
+   "set": "square",
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "candy",
+     "expr": "smile",
+     "pose": "hold",
+     "prop": "candy"
+    }
+   },
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "line": 8,
+   "w": 3,
+   "set": "park",
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "pond",
+     "expr": "shocked",
+     "pose": "shiver",
+     "prop": ""
+    }
+   },
+   "fx": [
+    "flash"
+   ],
+   "stickers": [
+    {
+     "text": "SPLASH",
+     "color": "#5fe0ff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "w": 6,
+   "set": "home",
+   "cam": "close",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "props": [
+    {
+     "name": "tub",
+     "at": "c"
+    }
+   ],
+   "fx": [
+    "flash"
+   ],
+   "stickers": [
+    {
+     "text": "OOPS",
+     "color": "#ffffff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "set": "street",
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "door",
+     "expr": "sad",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NEVER",
+     "color": "#ffffff",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "push",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "door",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "slowpush",
+    "night"
+   ]
+  },
+  {
+   "line": 11,
+   "set": "school",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "door",
+     "expr": "shocked",
+     "pose": "idle"
+    },
+    "teacher": {
+     "at": "teacher",
+     "expr": "smile",
+     "pose": "hold",
+     "prop": "book"
+    }
+   },
+   "crowd": {
+    "mood": "watch"
+   },
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "two",
+   "on": "teacher",
+   "with": "me",
+   "acts": {
+    "teacher": {
+     "at": "teacher",
+     "expr": "smile",
+     "pose": "hold"
+    },
+    "me": {
+     "at": "door",
+     "expr": "cry",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "TEST",
+     "color": "#ff5a4a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "set": "prom",
+   "cam": "wide",
+   "crowd": {
+    "mood": "dance"
+   },
+   "fx": [
+    "confetti",
+    "flash"
+   ],
+   "acts": {
+    "teacher": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "fall"
+    }
+   },
+   "board": "MONDAY PROM",
+   "stickers": [
+    {
+     "text": "PROM",
+     "color": "#ff7ab8",
+     "w": 12
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "cheer"
+    }
+   },
+   "fx": [
+    "confetti"
+   ],
+   "stickers": [
+    {
+     "text": "CANCELLED",
+     "color": "#ffd21f",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "fx": [
+    "confetti"
+   ]
+  }
+ ]
+}

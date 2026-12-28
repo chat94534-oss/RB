@@ -1,0 +1,458 @@
+{
+ "id": "rbc-lost-found-3",
+ "format": "rule",
+ "series": "rbc-lost-found",
+ "part": 3,
+ "title": "In {TOWN}, I Climbed Inside The Lost And Found (Part 3) 📦",
+ "description": "Part 3 of 3. When even Pip forgot me, I went looking for myself inside the lost and found box.",
+ "tags": [
+  "story series",
+  "town rules",
+  "animation",
+  "mystery",
+  "story",
+  "part 3"
+ ],
+ "keys": [
+  "box",
+  "inside",
+  "teddy",
+  "mayor",
+  "remember"
+ ],
+ "lines": [
+  "In {TOWN}, everyone forgot me after the lost and found gave me my own name tag.",
+  "Even Pip.",
+  "So I went to the only place lost things end up.",
+  "I climbed inside the lost and found box.",
+  "It was huge in there. Bigger than the town.",
+  "Every lost sock in {TOWN} history. Every key. Every glove.",
+  "And at the very back, a raggedy teddy bear with a tag.",
+  "The tag said: the mayor, age six.",
+  "I climbed out and gave it to the mayor.",
+  "He held it, and started crying in front of everybody.",
+  "He'd been looking for it for sixty years.",
+  "That's when the box burped out a hundred photos of me.",
+  "Mom remembered. Then Dad. Then my sister.",
+  "Pip ran in and hugged me so hard my tag ripped.",
+  "The box just wanted someone to bring the old stuff home.",
+  "So what would you want the lost and found to give back?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "school",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sad",
+     "pose": "idle"
+    }
+   },
+   "props": [
+    {
+     "name": "crate",
+     "at": "c"
+    }
+   ],
+   "crowd": {
+    "mood": "walk"
+   },
+   "fx": [
+    "slowpush"
+   ]
+  },
+  {
+   "line": 0,
+   "w": 10,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "cry",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FORGOTTEN",
+     "color": "#ffffff",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "door",
+     "expr": "bored",
+     "pose": "walk"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PIP",
+     "color": "#ffffff",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "fist"
+    }
+   },
+   "stickers": [
+    {
+     "text": "GO",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "push",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "sneak"
+    }
+   },
+   "props": [
+    {
+     "name": "crate",
+     "at": "c"
+    }
+   ],
+   "fx": [
+    "slowpush"
+   ],
+   "stickers": [
+    {
+     "text": "INSIDE",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "stage",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ],
+   "props": [
+    {
+     "name": "crate",
+     "at": "l"
+    },
+    {
+     "name": "crate",
+     "at": "r"
+    },
+    {
+     "name": "crate",
+     "at": "far_l"
+    },
+    {
+     "name": "crate",
+     "at": "far_r"
+    }
+   ],
+   "stickers": [
+    {
+     "text": "HUGE",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "drone",
+   "fx": [
+    "sparkle"
+   ],
+   "props": [
+    {
+     "name": "ball",
+     "at": "c"
+    },
+    {
+     "name": "key",
+     "at": "l"
+    },
+    {
+     "name": "gift",
+     "at": "r"
+    }
+   ],
+   "crowd": {
+    "mood": "hidden"
+   }
+  },
+  {
+   "line": 6,
+   "cam": "push",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "back",
+     "expr": "suspicious",
+     "pose": "walk"
+    }
+   },
+   "fx": [
+    "slowpush"
+   ]
+  },
+  {
+   "line": 6,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "back",
+     "expr": "awe",
+     "pose": "hold",
+     "prop": "heart"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "TEDDY",
+     "color": "#ff7ab8",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "back",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "MAYOR, 6",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "set": "square",
+   "cam": "two",
+   "on": "me",
+   "with": "mayor",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "smile",
+     "pose": "hold"
+    },
+    "mayor": {
+     "at": "r",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   },
+   "crowd": {
+    "mood": "watch"
+   }
+  },
+  {
+   "line": 9,
+   "cam": "close",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "r",
+     "expr": "cry",
+     "pose": "hug",
+     "prop": "heart"
+    }
+   },
+   "crowd": {
+    "mood": "watch"
+   },
+   "fx": [
+    "hearts"
+   ],
+   "stickers": [
+    {
+     "text": "TEARS",
+     "color": "#5fe0ff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "medium",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "r",
+     "expr": "love",
+     "pose": "hug"
+    }
+   },
+   "fx": [
+    "hearts"
+   ],
+   "stickers": [
+    {
+     "text": "60 YRS",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "set": "school",
+   "cam": "wide",
+   "props": [
+    {
+     "name": "crate",
+     "at": "c"
+    }
+   ],
+   "fx": [
+    "flash",
+    "confetti"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "stickers": [
+    {
+     "text": "PHOTOS",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "two",
+   "on": "mom",
+   "with": "dad",
+   "acts": {
+    "mom": {
+     "at": "door",
+     "expr": "cry",
+     "pose": "hug"
+    },
+    "dad": {
+     "at": "l",
+     "expr": "smile",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "hearts"
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "crane",
+   "on": "pip",
+   "with": "me",
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "cry",
+     "pose": "hug"
+    },
+    "me": {
+     "at": "c",
+     "expr": "cry",
+     "pose": "hug"
+    }
+   },
+   "fx": [
+    "hearts",
+    "sparkle",
+    "zoom"
+   ],
+   "stickers": [
+    {
+     "text": "RIP",
+     "color": "#ffffff",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "smile",
+     "pose": "idle"
+    }
+   },
+   "props": [
+    {
+     "name": "crate",
+     "at": "r"
+    }
+   ],
+   "fx": [
+    "sparkle"
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "fx": [
+    "sparkle"
+   ]
+  }
+ ]
+}

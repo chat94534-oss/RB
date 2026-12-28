@@ -1,0 +1,400 @@
+{
+ "id": "pwc-night-power",
+ "format": "powers",
+ "title": "In {TOWN}, My Power Only Works While Everyone Sleeps 🌙",
+ "description": "In {TOWN}, my power only switches on when the whole town is asleep. So I'm the only hero at 3 AM.",
+ "tags": [
+  "superpower",
+  "fantasy",
+  "aura",
+  "hero academy",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "asleep",
+  "night",
+  "3",
+  "villain",
+  "awake"
+ ],
+ "lines": [
+  "In {TOWN}, everyone's power works during the day. Except mine.",
+  "Mine only works while every other person in town is asleep.",
+  "So at the academy, I'm ranked last.",
+  "In class, I can't even lift a pencil.",
+  "But at 3 AM, I can lift a car.",
+  "Nobody believes me, because nobody's awake to see it.",
+  "Every night, I patrol the town alone.",
+  "I've caught twelve robbers and one lost cow.",
+  "Then one night, I heard footsteps in the academy.",
+  "Somebody else was awake.",
+  "A shadow in a top hat was stealing the hero trophies.",
+  "If he was awake, my power should've switched off.",
+  "But it didn't. It got stronger.",
+  "Because the mayor wasn't awake. He was sleepwalking.",
+  "I carried him home and put him to bed. He never found out.",
+  "So would you trade your days for that power?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "academy",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sad",
+     "pose": "idle"
+    },
+    "pip": {
+     "at": "l",
+     "expr": "proud",
+     "pose": "power",
+     "aura": "blue"
+    }
+   },
+   "crowd": {
+    "mood": "cheer"
+   },
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "line": 0,
+   "w": 9,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sad",
+     "pose": "shrug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "EXCEPT",
+     "color": "#ffffff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "set": "home",
+   "cam": "medium",
+   "on": "dad",
+   "acts": {
+    "dad": {
+     "at": "couch",
+     "expr": "sleepy",
+     "pose": "sit"
+    }
+   },
+   "fx": [
+    "night"
+   ],
+   "crowd": {
+    "mood": "sleep"
+   },
+   "stickers": [
+    {
+     "text": "ZZZ",
+     "color": "#ffffff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "set": "academy",
+   "cam": "medium",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "bored",
+     "pose": "point"
+    }
+   },
+   "board": "RANKS|...|LAST: ME"
+  },
+  {
+   "line": 3,
+   "set": "school",
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "desk2",
+     "expr": "nervous",
+     "pose": "hold",
+     "prop": "book"
+    }
+   },
+   "stickers": [
+    {
+     "text": "TOO HEAVY",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "street",
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "car",
+     "expr": "grin",
+     "pose": "power",
+     "aura": "gold"
+    }
+   },
+   "fx": [
+    "night",
+    "embers",
+    "zoom"
+   ],
+   "stickers": [
+    {
+     "text": "3 AM",
+     "color": "#ffd21f",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "wide",
+   "fx": [
+    "night"
+   ],
+   "crowd": {
+    "mood": "sleep"
+   },
+   "acts": {
+    "me": {
+     "at": "car",
+     "expr": "bored",
+     "pose": "shrug"
+    }
+   }
+  },
+  {
+   "line": 6,
+   "cam": "drone",
+   "fx": [
+    "night"
+   ],
+   "acts": {
+    "me": {
+     "at": "road",
+     "expr": "proud",
+     "pose": "walk",
+     "aura": "gold"
+    }
+   }
+  },
+  {
+   "line": 7,
+   "cam": "medium",
+   "on": "cop",
+   "acts": {
+    "cop": {
+     "at": "car",
+     "expr": "sleepy",
+     "pose": "sit"
+    }
+   },
+   "fx": [
+    "night"
+   ],
+   "stickers": [
+    {
+     "text": "12",
+     "color": "#ffd21f",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "set": "academy",
+   "cam": "push",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "door",
+     "expr": "suspicious",
+     "pose": "sneak"
+    }
+   },
+   "fx": [
+    "night",
+    "slowpush"
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "door",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "fx": [
+    "night",
+    "redalert"
+   ],
+   "stickers": [
+    {
+     "text": "AWAKE?",
+     "color": "#ff5a4a",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "wide",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "back",
+     "expr": "smug",
+     "pose": "sneak",
+     "prop": "trophy"
+    }
+   },
+   "fx": [
+    "night"
+   ],
+   "stickers": [
+    {
+     "text": "THIEF",
+     "color": "#ff5a4a",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "worried",
+     "pose": "think"
+    }
+   },
+   "fx": [
+    "night"
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "power",
+     "aura": "gold",
+     "scale": 1.4,
+     "grow": true
+    }
+   },
+   "fx": [
+    "night",
+    "flash",
+    "zoom",
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "STRONGER",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "two",
+   "on": "mayor",
+   "with": "me",
+   "acts": {
+    "mayor": {
+     "at": "back",
+     "expr": "sleepy",
+     "pose": "walk"
+    },
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "night"
+   ],
+   "stickers": [
+    {
+     "text": "SLEEPWALKING",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "set": "home",
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "door",
+     "expr": "smile",
+     "pose": "hold"
+    },
+    "mayor": {
+     "at": "c",
+     "expr": "sleepy",
+     "pose": "sit"
+    }
+   },
+   "fx": [
+    "night"
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true,
+     "aura": "",
+     "scale": 1
+    }
+   },
+   "fx": [
+    "night",
+    "sparkle"
+   ]
+  }
+ ]
+}

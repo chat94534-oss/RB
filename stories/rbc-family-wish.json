@@ -1,0 +1,420 @@
+{
+ "id": "rbc-family-wish",
+ "format": "rule",
+ "title": "In {TOWN}, Every Family Gets One Wish A Year 🌠",
+ "description": "In {TOWN}, each family gets a single wish every New Year. Mine has argued about it for months.",
+ "tags": [
+  "town rules",
+  "animation",
+  "story",
+  "funny",
+  "what would you do"
+ ],
+ "keys": [
+  "wish",
+  "one",
+  "family",
+  "grandma",
+  "pony"
+ ],
+ "lines": [
+  "In {TOWN}, every family gets one wish a year.",
+  "Just one. And the whole family has to agree on it.",
+  "So every December, every house in town is yelling.",
+  "Dad wants a new car. He's wanted one for nine years.",
+  "My sister wants a pony. She wants a pony every year.",
+  "Mom wants everybody to stop arguing.",
+  "Grandma won't say what she wants. She just smiles.",
+  "This year, they gave the wish to me, because I'm the tiebreaker.",
+  "Car, pony, or peace and quiet.",
+  "At midnight, a shooting star stopped right above our roof.",
+  "Everyone stared at me.",
+  "And I wished for whatever Grandma wanted.",
+  "The star flew straight into her teacup.",
+  "Grandma laughed, took a sip, and stood up without her walking stick.",
+  "She was eighty, and she danced all night.",
+  "So what would your family wish for?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "home",
+   "cam": "wide",
+   "acts": {
+    "dad": {
+     "at": "couch",
+     "expr": "angry",
+     "pose": "point",
+     "talk": true
+    },
+    "sis": {
+     "at": "l",
+     "expr": "angry",
+     "pose": "crossed"
+    },
+    "mom": {
+     "at": "kitchen",
+     "expr": "bored",
+     "pose": "facepalm"
+    }
+   },
+   "fx": [
+    "night",
+    "sparkle"
+   ]
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "night"
+   ],
+   "stickers": [
+    {
+     "text": "1 WISH",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "mom",
+   "acts": {
+    "mom": {
+     "at": "kitchen",
+     "expr": "neutral",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "fx": [
+    "night"
+   ],
+   "stickers": [
+    {
+     "text": "AGREE",
+     "color": "#ffffff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "set": "street",
+   "cam": "wide",
+   "crowd": {
+    "mood": "shocked"
+   },
+   "fx": [
+    "night",
+    "shake"
+   ],
+   "stickers": [
+    {
+     "text": "YELLING",
+     "color": "#ff5a4a",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "set": "home",
+   "cam": "close",
+   "on": "dad",
+   "acts": {
+    "dad": {
+     "at": "couch",
+     "expr": "love",
+     "pose": "hold",
+     "prop": "sign:CAR"
+    }
+   },
+   "fx": [
+    "night"
+   ],
+   "stickers": [
+    {
+     "text": "CAR",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "close",
+   "on": "sis",
+   "acts": {
+    "sis": {
+     "at": "l",
+     "expr": "angry",
+     "pose": "fist",
+     "prop": "sign:PONY"
+    }
+   },
+   "fx": [
+    "night"
+   ],
+   "stickers": [
+    {
+     "text": "PONY",
+     "color": "#ff7ab8",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "medium",
+   "on": "mom",
+   "acts": {
+    "mom": {
+     "at": "kitchen",
+     "expr": "sad",
+     "pose": "shrug"
+    }
+   },
+   "fx": [
+    "night"
+   ],
+   "stickers": [
+    {
+     "text": "QUIET",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "close",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "couch",
+     "expr": "smile",
+     "pose": "sit",
+     "prop": "cup"
+    }
+   },
+   "fx": [
+    "night",
+    "sparkle"
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "push",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "night",
+    "slowpush"
+   ],
+   "stickers": [
+    {
+     "text": "TIEBREAKER",
+     "color": "#ffd21f",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "two",
+   "on": "dad",
+   "with": "sis",
+   "acts": {
+    "dad": {
+     "at": "couch",
+     "expr": "grin",
+     "pose": "point"
+    },
+    "sis": {
+     "at": "l",
+     "expr": "angry",
+     "pose": "point"
+    }
+   },
+   "fx": [
+    "night"
+   ]
+  },
+  {
+   "line": 9,
+   "set": "square",
+   "cam": "wide",
+   "fx": [
+    "night",
+    "sparkle",
+    "flash"
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "stickers": [
+    {
+     "text": "12:00",
+     "color": "#ffd21f",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "set": "home",
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   },
+   "crowd": {
+    "mood": "watch"
+   },
+   "fx": [
+    "night"
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "arms_up",
+     "talk": true
+    }
+   },
+   "fx": [
+    "night",
+    "flash",
+    "zoom",
+    "sparkle"
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "close",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "couch",
+     "expr": "awe",
+     "pose": "hold",
+     "prop": "cup"
+    }
+   },
+   "fx": [
+    "night",
+    "sparkle",
+    "flash"
+   ],
+   "stickers": [
+    {
+     "text": "SPLASH",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "low",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "dance",
+     "prop": ""
+    }
+   },
+   "fx": [
+    "night",
+    "sparkle",
+    "confetti"
+   ],
+   "stickers": [
+    {
+     "text": "STANDING",
+     "color": "#4ade80",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "wide",
+   "acts": {
+    "grandma": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "dance"
+    },
+    "dad": {
+     "at": "l",
+     "expr": "grin",
+     "pose": "dance"
+    },
+    "sis": {
+     "at": "r",
+     "expr": "smile",
+     "pose": "dance"
+    }
+   },
+   "fx": [
+    "night",
+    "confetti",
+    "hearts"
+   ],
+   "stickers": [
+    {
+     "text": "80",
+     "color": "#ffd21f",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "fx": [
+    "night",
+    "sparkle"
+   ]
+  }
+ ]
+}

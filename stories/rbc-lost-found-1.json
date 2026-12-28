@@ -1,0 +1,393 @@
+{
+ "id": "rbc-lost-found-1",
+ "format": "rule",
+ "series": "rbc-lost-found",
+ "part": 1,
+ "title": "In {TOWN}, The Lost And Found Returns Things Before You Lose Them (Part 1) 📦",
+ "description": "Part 1 of 3. The school's lost and found box gives back things people haven't lost yet. Then it gave me a tag with my own name.",
+ "tags": [
+  "story series",
+  "town rules",
+  "animation",
+  "mystery",
+  "story",
+  "part 1"
+ ],
+ "keys": [
+  "lost",
+  "found",
+  "before",
+  "tomorrow",
+  "name"
+ ],
+ "lines": [
+  "In {TOWN}, the lost and found box returns things before you lose them.",
+  "If it gives you something, you're going to lose it tomorrow.",
+  "On Monday, it handed my dad his car keys.",
+  "Tuesday morning, he dropped them down a drain.",
+  "Grandma got her glasses back on Wednesday. Thursday, she sat on them.",
+  "So everyone in town checks the box before school.",
+  "The bully got his lunch money back every single day.",
+  "Turns out, he loses it to Pip at cards.",
+  "I'd never gotten anything. Not once.",
+  "Then on Friday, the box rattled when I walked past.",
+  "The teacher reached in and pulled out a paper tag.",
+  "No keys. No glasses. Just a tag.",
+  "With my name on it.",
+  "The teacher went pale.",
+  "Because the box only gives you a name tag when the thing that's going to get lost is you."
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "school",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "door",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   },
+   "props": [
+    {
+     "name": "crate",
+     "at": "c"
+    }
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "board": "LOST + FOUND"
+  },
+  {
+   "line": 0,
+   "w": 7,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "door",
+     "expr": "suspicious",
+     "pose": "idle"
+    }
+   },
+   "props": [
+    {
+     "name": "crate",
+     "at": "c"
+    }
+   ],
+   "stickers": [
+    {
+     "text": "BEFORE",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "c",
+     "expr": "neutral",
+     "pose": "point",
+     "prop": "clipboard"
+    }
+   },
+   "stickers": [
+    {
+     "text": "TOMORROW",
+     "color": "#ff5a4a",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "set": "home",
+   "cam": "medium",
+   "on": "dad",
+   "acts": {
+    "dad": {
+     "at": "door",
+     "expr": "smile",
+     "pose": "hold",
+     "prop": "key"
+    }
+   },
+   "stickers": [
+    {
+     "text": "KEYS",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "set": "street",
+   "cam": "close",
+   "on": "dad",
+   "acts": {
+    "dad": {
+     "at": "road",
+     "expr": "shocked",
+     "pose": "scared",
+     "prop": ""
+    }
+   },
+   "fx": [
+    "shake"
+   ],
+   "stickers": [
+    {
+     "text": "PLOP",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "home",
+   "cam": "medium",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "couch",
+     "expr": "smile",
+     "pose": "hold",
+     "prop": "book"
+    }
+   }
+  },
+  {
+   "line": 4,
+   "w": 6,
+   "cam": "close",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "couch",
+     "expr": "shocked",
+     "pose": "sit"
+    }
+   },
+   "fx": [
+    "shake"
+   ],
+   "stickers": [
+    {
+     "text": "CRUNCH",
+     "color": "#ffffff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "set": "school",
+   "cam": "wide",
+   "crowd": {
+    "mood": "walk"
+   },
+   "props": [
+    {
+     "name": "crate",
+     "at": "c"
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "medium",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "hold",
+     "prop": "money"
+    }
+   },
+   "stickers": [
+    {
+     "text": "$$",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "two",
+   "on": "pip",
+   "with": "bully",
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "smug",
+     "pose": "hold",
+     "prop": "money"
+    },
+    "bully": {
+     "at": "r",
+     "expr": "angry",
+     "pose": "crossed",
+     "prop": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "CARDS",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "door",
+     "expr": "sad",
+     "pose": "shrug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NOTHING",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "wide",
+   "props": [
+    {
+     "name": "crate",
+     "at": "c"
+    }
+   ],
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "me": {
+     "at": "door",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "RATTLE",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "medium",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "c",
+     "expr": "suspicious",
+     "pose": "hold",
+     "prop": "sign:TAG"
+    }
+   }
+  },
+  {
+   "line": 11,
+   "cam": "close",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "c",
+     "expr": "worried",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "TAG",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "push",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "door",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "fx": [
+    "zoom",
+    "redalert"
+   ],
+   "stickers": [
+    {
+     "text": "MY NAME",
+     "color": "#ff5a4a",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "fx": [
+    "redalert"
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "door",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "fx": [
+    "redalert",
+    "zoom",
+    "shake"
+   ],
+   "stickers": [
+    {
+     "text": "PART 2",
+     "color": "#ffd21f",
+     "w": 18
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,385 @@
+{
+ "id": "pwc-believers-power",
+ "format": "powers",
+ "title": "In {TOWN}, Your Power Fades If Nobody Believes In You ✨",
+ "description": "In {TOWN}, a hero's power is only as strong as the number of people who believe in them. I had one.",
+ "tags": [
+  "superpower",
+  "fantasy",
+  "aura",
+  "hero academy",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "believe",
+  "two",
+  "percent",
+  "grandma",
+  "everyone"
+ ],
+ "lines": [
+  "In {TOWN}, your power is only as strong as the number of people who believe in you.",
+  "The academy board shows it live.",
+  "The bully is at ninety percent. Mostly because people are scared of him.",
+  "Pip is at sixty. Everyone loves Pip.",
+  "I was at two percent.",
+  "And one of those was me.",
+  "The other was my grandma.",
+  "With two percent, I could barely float a pencil.",
+  "Then the bully knocked the academy flag into the river.",
+  "It's been there two hundred years.",
+  "He laughed and said nobody could get it back.",
+  "So I jumped in.",
+  "The current pulled me under, and the board dropped to one percent.",
+  "Then Grandma started shouting my name from the bridge.",
+  "Then Pip. Then the baker. Then the whole town.",
+  "My power hit one hundred, and I flew out holding the flag. Would you have believed in me?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "academy",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   },
+   "crowd": {
+    "mood": "watch"
+   },
+   "fx": [
+    "embers"
+   ],
+   "board": "BELIEVERS|LIVE"
+  },
+  {
+   "line": 0,
+   "w": 8,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "worried",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BELIEVE",
+     "color": "#ffd21f",
+     "w": 15
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "low",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "neutral",
+     "pose": "point"
+    }
+   },
+   "board": "BULLY 90%|PIP 60%|ME 2%"
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "r",
+     "expr": "smug",
+     "pose": "power",
+     "aura": "red"
+    }
+   },
+   "fx": [
+    "embers"
+   ],
+   "stickers": [
+    {
+     "text": "90%",
+     "color": "#ff5a4a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "smile",
+     "pose": "wave",
+     "aura": "blue"
+    }
+   },
+   "stickers": [
+    {
+     "text": "60%",
+     "color": "#5fe0ff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sad",
+     "pose": "shrug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "2%",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "smile",
+     "pose": "point",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 6,
+   "set": "home",
+   "cam": "close",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "couch",
+     "expr": "smile",
+     "pose": "wave"
+    }
+   },
+   "fx": [
+    "hearts"
+   ],
+   "stickers": [
+    {
+     "text": "GRANDMA",
+     "color": "#ff7ab8",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "set": "academy",
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "dizzy",
+     "pose": "power",
+     "prop": "book"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ]
+  },
+  {
+   "line": 8,
+   "set": "park",
+   "cam": "wide",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "pond",
+     "expr": "grin",
+     "pose": "point"
+    }
+   },
+   "crowd": {
+    "mood": "shocked"
+   },
+   "fx": [
+    "shake"
+   ],
+   "stickers": [
+    {
+     "text": "FLAG",
+     "color": "#ff5a4a",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "medium",
+   "crowd": {
+    "mood": "watch"
+   },
+   "fx": [
+    "slowpush"
+   ],
+   "stickers": [
+    {
+     "text": "200 YRS",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "close",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "pond",
+     "expr": "grin",
+     "pose": "crossed",
+     "talk": true
+    }
+   },
+   "crowd": {
+    "mood": "laugh"
+   }
+  },
+  {
+   "line": 11,
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "pond",
+     "expr": "angry",
+     "pose": "jump"
+    }
+   },
+   "fx": [
+    "shake",
+    "flash"
+   ],
+   "stickers": [
+    {
+     "text": "JUMP",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "push",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "pond",
+     "expr": "shocked",
+     "pose": "shiver"
+    }
+   },
+   "fx": [
+    "rain",
+    "redalert"
+   ],
+   "stickers": [
+    {
+     "text": "1%",
+     "color": "#ff5a4a",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "bench",
+     "expr": "angry",
+     "pose": "cheer",
+     "talk": true
+    }
+   },
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "drone",
+   "crowd": {
+    "mood": "cheer"
+   },
+   "fx": [
+    "rain",
+    "sparkle"
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "pond",
+     "expr": "proud",
+     "pose": "float",
+     "aura": "gold",
+     "prop": "sign:FLAG",
+     "grow": true
+    }
+   },
+   "fx": [
+    "flash",
+    "zoom",
+    "sparkle",
+    "embers"
+   ],
+   "stickers": [
+    {
+     "text": "100%",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "w": 10,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "pond",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "fx": [
+    "sparkle"
+   ]
+  }
+ ]
+}

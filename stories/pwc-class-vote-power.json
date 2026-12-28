@@ -1,0 +1,377 @@
+{
+ "id": "pwc-class-vote-power",
+ "format": "powers",
+ "title": "In {TOWN}, Your Class Votes On Your Power 🗳️",
+ "description": "In {TOWN}, your classmates pick your power. Mine voted me 'nothing' as a joke.",
+ "tags": [
+  "superpower",
+  "fantasy",
+  "aura",
+  "hero academy",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "vote",
+  "nothing",
+  "erase",
+  "powers",
+  "class"
+ ],
+ "lines": [
+  "In {TOWN}, your class votes on what your power will be.",
+  "Be nice, and they might vote you flight.",
+  "Be mean to people, and you get something useless, like super sneezing.",
+  "Pip got invisibility. He cried happy tears.",
+  "The bully got stinky feet. He deserved it.",
+  "Then it was my turn, and the whole class grinned.",
+  "As a joke, the whole class voted for nothing.",
+  "Everybody laughed. Even me, a little, because what else could I do?",
+  "But the vote is the vote.",
+  "At the rank trial, the bully blasted me with stink.",
+  "And it vanished.",
+  "So did Pip. Well, his invisibility did.",
+  "Every power near me just switched off.",
+  "My power is nothing. And nothing cancels everything.",
+  "Now the academy wants me on the hero team.",
+  "So what would your class vote for you?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "school",
+   "cam": "wide",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "smile",
+     "pose": "point",
+     "prop": "clipboard",
+     "talk": true
+    }
+   },
+   "crowd": {
+    "mood": "watch"
+   },
+   "board": "VOTE|YOUR|POWER"
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "desk3",
+     "expr": "nervous",
+     "pose": "sit"
+    }
+   },
+   "stickers": [
+    {
+     "text": "VOTE",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "desk1",
+     "expr": "smile",
+     "pose": "sit",
+     "aura": "blue"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FLIGHT",
+     "color": "#5fe0ff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "desk5",
+     "expr": "dizzy",
+     "pose": "shrug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ACHOO",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "desk1",
+     "expr": "cry",
+     "pose": "cheer",
+     "aura": "white"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "INVISIBLE",
+     "color": "#ffffff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "medium",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "desk5",
+     "expr": "angry",
+     "pose": "crossed",
+     "aura": "green"
+    }
+   },
+   "stickers": [
+    {
+     "text": "STINK",
+     "color": "#4ade80",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "push",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "desk3",
+     "expr": "nervous",
+     "pose": "sit"
+    }
+   },
+   "fx": [
+    "slowpush"
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "wide",
+   "crowd": {
+    "mood": "laugh"
+   },
+   "board": "RESULT|NOTHING",
+   "stickers": [
+    {
+     "text": "NOTHING",
+     "color": "#ffffff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "desk3",
+     "expr": "smile",
+     "pose": "shrug"
+    }
+   },
+   "crowd": {
+    "mood": "laugh"
+   }
+  },
+  {
+   "line": 8,
+   "cam": "low",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "neutral",
+     "pose": "point",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 9,
+   "set": "academy",
+   "cam": "two",
+   "on": "bully",
+   "with": "me",
+   "acts": {
+    "bully": {
+     "at": "l",
+     "expr": "grin",
+     "pose": "fist",
+     "aura": "green"
+    },
+    "me": {
+     "at": "r",
+     "expr": "worried",
+     "pose": "scared"
+    }
+   },
+   "fx": [
+    "embers"
+   ],
+   "stickers": [
+    {
+     "text": "STINK",
+     "color": "#4ade80",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "r",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "flash"
+   ],
+   "stickers": [
+    {
+     "text": "GONE",
+     "color": "#ffffff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "far_l",
+     "expr": "shocked",
+     "pose": "scared",
+     "aura": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "POOF",
+     "color": "#ffffff",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "arms_up",
+     "aura": "white",
+     "grow": true
+    }
+   },
+   "fx": [
+    "flash",
+    "zoom",
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "stickers": [
+    {
+     "text": "OFF",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "power"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "CANCEL",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "wide",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "awe",
+     "pose": "point"
+    }
+   },
+   "board": "HERO TEAM|NEW: ME",
+   "crowd": {
+    "mood": "cheer"
+   },
+   "fx": [
+    "confetti"
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "fx": [
+    "sparkle"
+   ]
+  }
+ ]
+}

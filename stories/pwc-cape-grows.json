@@ -1,0 +1,387 @@
+{
+ "id": "pwc-cape-grows",
+ "format": "powers",
+ "title": "In {TOWN}, Your Cape Grows Every Time You Help Someone 🦸",
+ "description": "In {TOWN}, a hero's cape grows with every good deed. Mine was a scrap, until the trial.",
+ "tags": [
+  "superpower",
+  "fantasy",
+  "aura",
+  "hero academy",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "cape",
+  "longer",
+  "help",
+  "shortest",
+  "longest"
+ ],
+ "lines": [
+  "In {TOWN}, your hero cape grows a little longer every time you help someone.",
+  "The bully has the longest cape at the academy.",
+  "Mostly because he films himself helping.",
+  "Mine is the shortest cape in {TOWN}. It barely covers my neck.",
+  "Every time I helped someone, nobody was looking.",
+  "I carried Grandma's shopping. My cape didn't grow.",
+  "I found the baker's lost cat. Still nothing.",
+  "I thought my cape was broken.",
+  "Then the bully challenged me at the rank trial.",
+  "Longest cape wins.",
+  "He spun around, and his cape filled half the hall.",
+  "Everyone laughed at my scrap.",
+  "But then the doors opened.",
+  "Grandma, the baker, the cop, and everyone I had ever helped walked in.",
+  "And my cape started growing, and growing, until it covered the whole academy.",
+  "Turns out it counts the people who remember. Who would yours count?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "academy",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "idle"
+    },
+    "bully": {
+     "at": "r",
+     "expr": "smug",
+     "pose": "crossed"
+    }
+   },
+   "crowd": {
+    "mood": "watch"
+   },
+   "fx": [
+    "embers"
+   ],
+   "board": "CAPE RANK|LONGEST WINS"
+  },
+  {
+   "line": 0,
+   "w": 8,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "suspicious",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "CAPE",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "low",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "r",
+     "expr": "proud",
+     "pose": "power",
+     "aura": "red"
+    }
+   },
+   "fx": [
+    "embers"
+   ],
+   "stickers": [
+    {
+     "text": "LONGEST",
+     "color": "#ffd21f",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "r",
+     "expr": "grin",
+     "pose": "point",
+     "prop": "phone"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FILMING",
+     "color": "#ff5a4a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sad",
+     "pose": "shrug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SHORTEST",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "street",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "smile",
+     "pose": "walk"
+    }
+   },
+   "crowd": {
+    "mood": "hidden"
+   }
+  },
+  {
+   "line": 5,
+   "cam": "medium",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "door",
+     "expr": "smile",
+     "pose": "wave"
+    },
+    "me": {
+     "at": "l",
+     "expr": "smile",
+     "pose": "hold",
+     "prop": "gift"
+    }
+   }
+  },
+  {
+   "line": 6,
+   "set": "square",
+   "cam": "medium",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "at": "bakery",
+     "expr": "love",
+     "pose": "hug"
+    },
+    "me": {
+     "at": "l",
+     "expr": "proud",
+     "pose": "idle",
+     "prop": ""
+    }
+   }
+  },
+  {
+   "line": 7,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "bakery",
+     "expr": "sad",
+     "pose": "think"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BROKEN?",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "set": "academy",
+   "cam": "two",
+   "on": "bully",
+   "with": "me",
+   "acts": {
+    "bully": {
+     "at": "l",
+     "expr": "smug",
+     "pose": "point",
+     "talk": true
+    },
+    "me": {
+     "at": "r",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 9,
+   "cam": "medium",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "neutral",
+     "pose": "point"
+    }
+   },
+   "board": "LONGEST|CAPE|WINS",
+   "stickers": [
+    {
+     "text": "WINS",
+     "color": "#ffd21f",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "crane",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "r",
+     "expr": "grin",
+     "pose": "spin",
+     "aura": "red",
+     "scale": 1.5,
+     "grow": true
+    }
+   },
+   "fx": [
+    "embers",
+    "zoom"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   }
+  },
+  {
+   "line": 11,
+   "cam": "wide",
+   "crowd": {
+    "mood": "laugh"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sad",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 12,
+   "cam": "medium",
+   "fx": [
+    "flash"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "DOORS",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "wide",
+   "acts": {
+    "grandma": {
+     "at": "door",
+     "expr": "smile",
+     "pose": "walk"
+    },
+    "baker": {
+     "at": "l",
+     "expr": "smile",
+     "pose": "walk"
+    },
+    "cop": {
+     "at": "far_l",
+     "expr": "proud",
+     "pose": "walk"
+    }
+   },
+   "crowd": {
+    "mood": "cheer"
+   },
+   "fx": [
+    "sparkle"
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "arms_up",
+     "aura": "gold",
+     "scale": 1.6,
+     "grow": true
+    }
+   },
+   "fx": [
+    "flash",
+    "zoom",
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "GROWING",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true,
+     "aura": "gold",
+     "scale": 1
+    }
+   },
+   "fx": [
+    "sparkle"
+   ]
+  }
+ ]
+}

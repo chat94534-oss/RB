@@ -1,0 +1,441 @@
+{
+ "id": "pwc-ghost-teacher",
+ "format": "powers",
+ "title": "In {TOWN}, The Best Teacher At The Academy Is A Ghost 👻",
+ "description": "In {TOWN}, only one kid a year can see the academy's ghost teacher. This year it was me.",
+ "tags": [
+  "superpower",
+  "fantasy",
+  "aura",
+  "hero academy",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "ghost",
+  "see",
+  "glow",
+  "teacher",
+  "grandpa"
+ ],
+ "lines": [
+  "In {TOWN}, the best teacher at the academy is a ghost.",
+  "Only one kid a year can see him.",
+  "Whoever can see him gets trained in secret.",
+  "This year, it was me.",
+  "Everyone else thought I was talking to an empty chair.",
+  "The bully called me Ghost Boy. Pip moved his desk away.",
+  "But every night, the ghost taught me something new.",
+  "How to glow in the dark. How to walk through walls.",
+  "How to make the lights flicker when someone is mean.",
+  "At the rank trial, the bully pushed me into a locked closet.",
+  "So I walked through the wall and came out glowing.",
+  "The whole academy screamed.",
+  "Then the ghost walked out behind me, and this time everyone saw him.",
+  "Grandma dropped her cup.",
+  "Because the ghost teacher was Grandpa.",
+  "So would you want a ghost for a teacher?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "academy",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "idle"
+    },
+    "teacher": {
+     "at": "back",
+     "expr": "smile",
+     "pose": "float",
+     "tint": "#e8f4ff"
+    }
+   },
+   "crowd": {
+    "mood": "watch"
+   },
+   "fx": [
+    "night",
+    "sparkle"
+   ]
+  },
+  {
+   "line": 0,
+   "w": 7,
+   "cam": "close",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "back",
+     "expr": "wink",
+     "pose": "float"
+    }
+   },
+   "fx": [
+    "night",
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "GHOST",
+     "color": "#ffffff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "suspicious",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "night"
+   ],
+   "stickers": [
+    {
+     "text": "1 KID",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "two",
+   "on": "teacher",
+   "with": "me",
+   "acts": {
+    "teacher": {
+     "at": "l",
+     "expr": "smile",
+     "pose": "point",
+     "talk": true
+    },
+    "me": {
+     "at": "r",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "night"
+   ],
+   "stickers": [
+    {
+     "text": "SECRET",
+     "color": "#c070ff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "r",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "zoom"
+   ],
+   "stickers": [
+    {
+     "text": "ME",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "school",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "desk3",
+     "expr": "smile",
+     "talk": true
+    }
+   },
+   "crowd": {
+    "mood": "laugh"
+   },
+   "props": [
+    {
+     "name": "crate",
+     "at": "desk4"
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "medium",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "desk5",
+     "expr": "grin",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "crowd": {
+    "mood": "laugh"
+   },
+   "stickers": [
+    {
+     "text": "GHOST BOY",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "w": 6,
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "desk1",
+     "expr": "nervous",
+     "pose": "walk"
+    }
+   }
+  },
+  {
+   "line": 6,
+   "set": "academy",
+   "cam": "two",
+   "on": "teacher",
+   "with": "me",
+   "acts": {
+    "teacher": {
+     "at": "l",
+     "expr": "smile",
+     "pose": "float"
+    },
+    "me": {
+     "at": "r",
+     "expr": "awe",
+     "pose": "power"
+    }
+   },
+   "fx": [
+    "night",
+    "sparkle"
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "arms_up",
+     "aura": "white"
+    }
+   },
+   "fx": [
+    "night",
+    "flash"
+   ],
+   "stickers": [
+    {
+     "text": "GLOW",
+     "color": "#ffffff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "point"
+    }
+   },
+   "fx": [
+    "night",
+    "flash"
+   ],
+   "stickers": [
+    {
+     "text": "FLICKER",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "wide",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "door",
+     "expr": "smug",
+     "pose": "fist"
+    },
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "fall"
+    }
+   },
+   "fx": [
+    "shake"
+   ],
+   "stickers": [
+    {
+     "text": "LOCKED",
+     "color": "#ff5a4a",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "door",
+     "expr": "awe",
+     "pose": "arms_up",
+     "aura": "white",
+     "grow": true
+    }
+   },
+   "fx": [
+    "flash",
+    "zoom",
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "THROUGH",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "drone",
+   "crowd": {
+    "mood": "scared"
+   },
+   "fx": [
+    "shake",
+    "flash"
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "push",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "door",
+     "expr": "proud",
+     "pose": "walk"
+    }
+   },
+   "fx": [
+    "sparkle",
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   }
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "front",
+     "expr": "shocked",
+     "pose": "scared",
+     "prop": "cup"
+    }
+   },
+   "fx": [
+    "shake"
+   ],
+   "stickers": [
+    {
+     "text": "CRASH",
+     "color": "#ffffff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "two",
+   "on": "grandma",
+   "with": "teacher",
+   "acts": {
+    "grandma": {
+     "at": "front",
+     "expr": "cry",
+     "pose": "hug"
+    },
+    "teacher": {
+     "at": "door",
+     "expr": "love",
+     "pose": "hug"
+    }
+   },
+   "fx": [
+    "hearts",
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "GRANDPA",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "smile",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "fx": [
+    "sparkle"
+   ]
+  }
+ ]
+}

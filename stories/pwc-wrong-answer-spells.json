@@ -1,0 +1,391 @@
+{
+ "id": "pwc-wrong-answer-spells",
+ "format": "powers",
+ "title": "In {TOWN}, Every Wrong Answer Casts A Spell 📝",
+ "description": "In {TOWN}, getting a test question wrong sets off magic. I've never gotten one right.",
+ "tags": [
+  "superpower",
+  "fantasy",
+  "aura",
+  "hero academy",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "wrong",
+  "spell",
+  "test",
+  "frogs",
+  "zero"
+ ],
+ "lines": [
+  "In {TOWN}, every wrong answer on a test casts a spell.",
+  "So the smartest kids have no magic at all.",
+  "Pip got one question wrong and his desk turned into a frog.",
+  "The bully guessed on three and set the curtains on fire.",
+  "Teachers wear helmets on test day.",
+  "Me? I've never gotten a single answer right.",
+  "On my first test, I got all twenty wrong.",
+  "Twenty spells went off at once.",
+  "The ceiling rained candy. The board started singing.",
+  "The teacher floated out the window.",
+  "Everyone screamed at me. Even Pip.",
+  "They called the principal of the magic academy.",
+  "She stared at my test for a long time.",
+  "Then she gave me a zero and a gold badge.",
+  "Twenty wrong answers, twenty perfect spells. The most anyone ever cast.",
+  "So would you rather be smart or magic?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "school",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "desk3",
+     "expr": "nervous",
+     "pose": "sit"
+    },
+    "pip": {
+     "at": "desk1",
+     "expr": "smile",
+     "pose": "sit"
+    }
+   },
+   "crowd": {
+    "mood": "watch"
+   },
+   "board": "TEST DAY|NO MAGIC"
+  },
+  {
+   "line": 0,
+   "w": 7,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "desk3",
+     "expr": "suspicious",
+     "pose": "sit"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SPELL",
+     "color": "#c070ff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "desk1",
+     "expr": "smug",
+     "pose": "hold",
+     "prop": "book"
+    }
+   },
+   "stickers": [
+    {
+     "text": "100%",
+     "color": "#4ade80",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "desk1",
+     "expr": "shocked",
+     "pose": "scared",
+     "prop": ""
+    }
+   },
+   "fx": [
+    "flash",
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "FROG",
+     "color": "#4ade80",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "close",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "desk5",
+     "expr": "dizzy",
+     "pose": "shrug",
+     "aura": "red"
+    }
+   },
+   "fx": [
+    "embers",
+    "shake"
+   ],
+   "stickers": [
+    {
+     "text": "FIRE",
+     "color": "#ff5a4a",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "low",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "teacher",
+     "expr": "nervous",
+     "pose": "idle",
+     "prop": "clipboard"
+    }
+   },
+   "stickers": [
+    {
+     "text": "HELMET",
+     "color": "#ffd21f",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "desk3",
+     "expr": "bored",
+     "pose": "sit"
+    }
+   },
+   "stickers": [
+    {
+     "text": "0 RIGHT",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "desk3",
+     "expr": "worried",
+     "pose": "sit",
+     "prop": "book"
+    }
+   },
+   "board": "TEST|20 QUESTIONS"
+  },
+  {
+   "line": 7,
+   "cam": "wide",
+   "fx": [
+    "flash",
+    "shake",
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "stickers": [
+    {
+     "text": "20",
+     "color": "#c070ff",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "drone",
+   "fx": [
+    "confetti",
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "stickers": [
+    {
+     "text": "CANDY",
+     "color": "#ff7ab8",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "low",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "shocked",
+     "pose": "float",
+     "prop": ""
+    }
+   },
+   "fx": [
+    "sparkle"
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "wide",
+   "crowd": {
+    "mood": "shocked"
+   },
+   "acts": {
+    "me": {
+     "at": "desk3",
+     "expr": "nervous",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "OOPS",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "set": "academy",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   },
+   "crowd": {
+    "mood": "watch"
+   },
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "medium",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "suspicious",
+     "pose": "hold",
+     "prop": "clipboard"
+    }
+   }
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "smile",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "0",
+     "color": "#ff5a4a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "w": 5,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "arms_up",
+     "aura": "gold",
+     "grow": true
+    }
+   },
+   "fx": [
+    "flash",
+    "zoom",
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "GOLD",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "power",
+     "aura": "gold"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "board": "RECORD|20 SPELLS"
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "fx": [
+    "sparkle"
+   ]
+  }
+ ]
+}

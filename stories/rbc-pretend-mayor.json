@@ -1,0 +1,388 @@
+{
+ "id": "rbc-pretend-mayor",
+ "format": "rule",
+ "title": "In {TOWN}, Everyone Pretends The Mayor Is Invisible 🎩",
+ "description": "In {TOWN}, the whole town ignores the mayor on purpose. Except me.",
+ "tags": [
+  "town rules",
+  "animation",
+  "story",
+  "funny",
+  "what would you do"
+ ],
+ "keys": [
+  "pretend",
+  "invisible",
+  "mayor",
+  "hello",
+  "birthday"
+ ],
+ "lines": [
+  "In {TOWN}, everyone pretends the mayor is invisible.",
+  "Nobody knows why. It's just always been the rule.",
+  "When he waves, people wave at the person behind him.",
+  "When he gives a speech, the crowd talks about the weather.",
+  "My mom walked right into him at the bakery and said sorry to a chair.",
+  "Except me. I said hello to him once.",
+  "Everyone in the square gasped.",
+  "The mayor dropped his top hat.",
+  "Then he started following me around town.",
+  "To school. To the park. Even to the dentist.",
+  "Pip said I'd ruined everything.",
+  "But on Friday, the mayor finally told me why.",
+  "Fifty years ago, he asked the town for one thing on his birthday.",
+  "A surprise. And nobody ever stopped pretending.",
+  "So I yelled surprise, and the whole town jumped out with a cake.",
+  "Would you have said hello?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "square",
+   "cam": "wide",
+   "acts": {
+    "mayor": {
+     "at": "hall",
+     "expr": "smile",
+     "pose": "wave"
+    }
+   },
+   "crowd": {
+    "mood": "walk"
+   },
+   "fx": [
+    "slowpush"
+   ]
+  },
+  {
+   "line": 0,
+   "w": 5,
+   "cam": "close",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "hall",
+     "expr": "sad",
+     "pose": "wave"
+    }
+   },
+   "stickers": [
+    {
+     "text": "INVISIBLE",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "suspicious",
+     "pose": "think"
+    }
+   }
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "c",
+     "expr": "smile",
+     "pose": "wave"
+    },
+    "baker": {
+     "at": "l",
+     "expr": "smile",
+     "pose": "wave"
+    }
+   },
+   "stickers": [
+    {
+     "text": "WAVE",
+     "color": "#ffffff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "wide",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "hall",
+     "expr": "proud",
+     "pose": "point",
+     "prop": "megaphone",
+     "talk": true
+    }
+   },
+   "crowd": {
+    "mood": "idle"
+   },
+   "fx": [
+    "rain"
+   ],
+   "stickers": [
+    {
+     "text": "WEATHER",
+     "color": "#5fe0ff",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "two",
+   "on": "mom",
+   "with": "mayor",
+   "acts": {
+    "mom": {
+     "at": "bakery",
+     "expr": "neutral",
+     "pose": "walk"
+    },
+    "mayor": {
+     "at": "bakery",
+     "expr": "shocked",
+     "pose": "fall"
+    }
+   },
+   "fx": [
+    "shake"
+   ],
+   "stickers": [
+    {
+     "text": "SORRY",
+     "color": "#ffffff",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "smile",
+     "pose": "wave",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "HELLO",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "wide",
+   "crowd": {
+    "mood": "shocked"
+   },
+   "fx": [
+    "flash",
+    "shake"
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "close",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "hall",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "fx": [
+    "zoom"
+   ],
+   "stickers": [
+    {
+     "text": "HAT",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "set": "street",
+   "cam": "medium",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "l",
+     "expr": "smile",
+     "pose": "sneak"
+    },
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "walk"
+    }
+   }
+  },
+  {
+   "line": 9,
+   "set": "park",
+   "cam": "wide",
+   "acts": {
+    "mayor": {
+     "at": "bench",
+     "expr": "smile",
+     "pose": "sit"
+    },
+    "me": {
+     "at": "slide",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "cam": "two",
+   "on": "pip",
+   "with": "me",
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "angry",
+     "pose": "point",
+     "talk": true
+    },
+    "me": {
+     "at": "r",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 11,
+   "set": "square",
+   "cam": "two",
+   "on": "mayor",
+   "with": "me",
+   "acts": {
+    "mayor": {
+     "at": "fountain",
+     "expr": "sad",
+     "pose": "sit",
+     "talk": true
+    },
+    "me": {
+     "at": "c",
+     "expr": "worried",
+     "pose": "sit"
+    }
+   }
+  },
+  {
+   "line": 12,
+   "cam": "close",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "fountain",
+     "expr": "sad",
+     "pose": "sit",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "50 YRS",
+     "color": "#ffd21f",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "push",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "fountain",
+     "expr": "cry",
+     "pose": "sit"
+    }
+   },
+   "fx": [
+    "slowpush"
+   ],
+   "stickers": [
+    {
+     "text": "SURPRISE",
+     "color": "#ff7ab8",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "arms_up",
+     "talk": true
+    }
+   },
+   "fx": [
+    "confetti",
+    "sparkle",
+    "zoom"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "props": [
+    {
+     "name": "cake",
+     "at": "fountain"
+    }
+   ],
+   "stickers": [
+    {
+     "text": "SURPRISE!",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "fx": [
+    "confetti"
+   ]
+  }
+ ]
+}

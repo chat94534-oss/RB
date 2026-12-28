@@ -1,0 +1,363 @@
+{
+ "id": "rbc-size-biggest-snake",
+ "format": "size",
+ "title": "How Big Was The Biggest Snake Ever, Next To You? 🐍",
+ "description": "From a garden snake to a prehistoric giant longer than a bus: snakes next to the people of {TOWN}.",
+ "tags": [
+  "size comparison",
+  "facts",
+  "animation",
+  "how big",
+  "science",
+  "snakes"
+ ],
+ "keys": [
+  "garden",
+  "cobra",
+  "python",
+  "titanoboa",
+  "bus"
+ ],
+ "lines": [
+  "How big was the biggest snake ever, next to you?",
+  "A garden snake is about as long as my arm.",
+  "A king cobra can grow longer than five metres. The longest venomous snake alive.",
+  "When it rears up, it can look you in the eye.",
+  "The reticulated python is the longest snake alive today.",
+  "The longest ones grow past six metres. Longer than a car.",
+  "The green anaconda is the heaviest. Some weigh more than a grown man.",
+  "But sixty million years ago, there was Titanoboa.",
+  "Thirteen metres long. Longer than a school bus.",
+  "And it weighed more than a ton.",
+  "It hunted in steaming swamps full of giant fish.",
+  "Back in {TOWN}, the mayor says his garden hose is longer.",
+  "It's not.",
+  "So would you go swimming in Titanoboa's swamp?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "stage",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   },
+   "crowd": {
+    "mood": "hidden"
+   },
+   "stickers": [
+    {
+     "text": "SNAKES",
+     "color": "#4ade80",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "worried",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "???",
+     "color": "#ffffff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "smile",
+     "pose": "point"
+    }
+   },
+   "props": [
+    {
+     "name": "broom",
+     "at": "r",
+     "scale": 1
+    }
+   ],
+   "stickers": [
+    {
+     "text": "ARM",
+     "color": "#ffffff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "props": [
+    {
+     "name": "sign:5 M",
+     "at": "r",
+     "scale": 1.5
+    }
+   ],
+   "fx": [
+    "slowpush"
+   ],
+   "stickers": [
+    {
+     "text": "COBRA",
+     "color": "#ffd21f",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "worried",
+     "pose": "shiver"
+    }
+   },
+   "stickers": [
+    {
+     "text": "EYE",
+     "color": "#ff5a4a",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "awe",
+     "pose": "point"
+    }
+   },
+   "props": [
+    {
+     "name": "crate",
+     "at": "r",
+     "scale": 1
+    }
+   ],
+   "stickers": [
+    {
+     "text": "PYTHON",
+     "color": "#ffd21f",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "point"
+    }
+   },
+   "stickers": [
+    {
+     "text": "6+ M",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "awe",
+     "pose": "hold"
+    },
+    "dad": {
+     "at": "r",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   },
+   "with": "dad",
+   "stickers": [
+    {
+     "text": "HEAVIEST",
+     "color": "#4ade80",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "slowpush"
+   ],
+   "stickers": [
+    {
+     "text": "60M YRS",
+     "color": "#ffd21f",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "shocked",
+     "pose": "arms_up"
+    }
+   },
+   "props": [
+    {
+     "name": "crate",
+     "at": "c",
+     "scale": 3
+    }
+   ],
+   "fx": [
+    "zoom"
+   ],
+   "stickers": [
+    {
+     "text": "13 M",
+     "color": "#ffd21f",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "awe",
+     "pose": "point"
+    }
+   },
+   "stickers": [
+    {
+     "text": "1 TON",
+     "color": "#ff5a4a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "set": "park",
+   "cam": "wide",
+   "fx": [
+    "rain"
+   ],
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "pond",
+     "expr": "worried",
+     "pose": "run"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SWAMP",
+     "color": "#4ade80",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "set": "square",
+   "cam": "medium",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "fountain",
+     "expr": "smug",
+     "pose": "hold",
+     "prop": "sign:HOSE",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 12,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "bored",
+     "pose": "shrug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NOPE",
+     "color": "#ffffff",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

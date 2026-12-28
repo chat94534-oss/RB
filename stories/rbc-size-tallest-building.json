@@ -1,0 +1,360 @@
+{
+ "id": "rbc-size-tallest-building",
+ "format": "size",
+ "title": "How Tall Is The Tallest Building, Next To You? 🏙️",
+ "description": "From a house to the Burj Khalifa: the tallest buildings on Earth next to the people of {TOWN}.",
+ "tags": [
+  "size comparison",
+  "facts",
+  "animation",
+  "how big",
+  "science",
+  "buildings"
+ ],
+ "keys": [
+  "house",
+  "statue",
+  "eiffel",
+  "burj",
+  "828"
+ ],
+ "lines": [
+  "How tall is the tallest building on Earth, next to you?",
+  "I'm about one and a half metres tall.",
+  "My house is about ten metres. Six of me stacked up.",
+  "The Statue of Liberty is ninety-three metres, from the ground to her torch.",
+  "Her nose alone is almost as tall as me.",
+  "The Eiffel Tower is about three hundred and thirty metres.",
+  "In summer, the metal heats up and it grows about fifteen centimetres.",
+  "But the tallest building in the world is the Burj Khalifa in Dubai.",
+  "Eight hundred and twenty-eight metres tall.",
+  "That's more than five hundred of me, standing on each other's heads.",
+  "It has over a hundred and sixty floors.",
+  "From the top, you can watch the sunset, take the fast lift down, and watch it again.",
+  "Back in {TOWN}, the tallest building is the town hall.",
+  "So would you climb all the stairs to the top?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "stage",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "idle"
+    }
+   },
+   "crowd": {
+    "mood": "hidden"
+   },
+   "stickers": [
+    {
+     "text": "TALLEST",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "suspicious",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "???",
+     "color": "#ffffff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "1.5 M",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "smile",
+     "pose": "point"
+    }
+   },
+   "props": [
+    {
+     "name": "crate",
+     "at": "r",
+     "scale": 2
+    }
+   ],
+   "stickers": [
+    {
+     "text": "10 M",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "awe",
+     "pose": "point"
+    }
+   },
+   "props": [
+    {
+     "name": "sign:93 M",
+     "at": "r",
+     "scale": 3
+    }
+   ],
+   "fx": [
+    "slowpush"
+   ],
+   "stickers": [
+    {
+     "text": "LIBERTY",
+     "color": "#4ade80",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NOSE",
+     "color": "#ffffff",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "awe",
+     "pose": "idle"
+    }
+   },
+   "props": [
+    {
+     "name": "sign:330 M",
+     "at": "c",
+     "scale": 4
+    }
+   ],
+   "fx": [
+    "slowpush"
+   ],
+   "stickers": [
+    {
+     "text": "EIFFEL",
+     "color": "#ffd21f",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "shocked",
+     "pose": "point"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "+15 CM",
+     "color": "#ffd21f",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "slowpush"
+   ],
+   "stickers": [
+    {
+     "text": "BURJ",
+     "color": "#ffd21f",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "shocked",
+     "pose": "arms_up"
+    }
+   },
+   "props": [
+    {
+     "name": "sign:828 M",
+     "at": "c",
+     "scale": 5
+    }
+   ],
+   "fx": [
+    "zoom"
+   ],
+   "stickers": [
+    {
+     "text": "828 M",
+     "color": "#ffd21f",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "drone",
+   "crowd": {
+    "mood": "idle"
+   },
+   "fx": [
+    "zoom"
+   ],
+   "stickers": [
+    {
+     "text": "500x",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "point"
+    }
+   },
+   "stickers": [
+    {
+     "text": "160+",
+     "color": "#ffd21f",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "point"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "2 SUNSETS",
+     "color": "#ff9f1c",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "set": "square",
+   "cam": "wide",
+   "acts": {
+    "mayor": {
+     "at": "hall",
+     "expr": "proud",
+     "pose": "point"
+    }
+   },
+   "crowd": {
+    "mood": "watch"
+   }
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

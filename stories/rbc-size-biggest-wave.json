@@ -1,0 +1,405 @@
+{
+ "id": "rbc-size-biggest-wave",
+ "format": "size",
+ "title": "How Big Is The Biggest Wave Ever, Next To You? 🌊",
+ "description": "From a pool wave to a wave taller than a skyscraper: the biggest waves on record next to the people of {TOWN}.",
+ "tags": [
+  "size comparison",
+  "facts",
+  "animation",
+  "how big",
+  "science",
+  "ocean",
+  "waves"
+ ],
+ "keys": [
+  "wave",
+  "surfed",
+  "26",
+  "lituya",
+  "524"
+ ],
+ "lines": [
+  "How big is the biggest wave ever, next to you?",
+  "A wave in a pool is about as tall as my knee.",
+  "A good beach wave is taller than Dad.",
+  "Surfers in Portugal ride waves taller than a house.",
+  "The biggest wave ever surfed was about twenty-six metres.",
+  "That's like surfing down an eight-floor building.",
+  "But the biggest wave ever recorded wasn't surfed.",
+  "In 1958, a huge earthquake shook Lituya Bay in Alaska.",
+  "A whole mountainside crashed into the water.",
+  "The wave washed five hundred and twenty-four metres up a mountain.",
+  "Taller than the Empire State Building.",
+  "It ripped trees off the hills and left the slopes bare.",
+  "Back in {TOWN}, Pip says he can surf anything.",
+  "He fell off in the bathtub.",
+  "So would you surf a wave that big?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "stage",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "idle"
+    }
+   },
+   "crowd": {
+    "mood": "hidden"
+   },
+   "fx": [
+    "rain"
+   ],
+   "stickers": [
+    {
+     "text": "WAVES",
+     "color": "#5fe0ff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "suspicious",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "???",
+     "color": "#ffffff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "smile",
+     "pose": "point"
+    }
+   },
+   "props": [
+    {
+     "name": "tub",
+     "at": "r",
+     "scale": 0.5
+    }
+   ],
+   "stickers": [
+    {
+     "text": "KNEE",
+     "color": "#ffffff",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "low",
+   "on": "dad",
+   "acts": {
+    "dad": {
+     "at": "r",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "fx": [
+    "rain"
+   ],
+   "stickers": [
+    {
+     "text": "DAD",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "awe",
+     "pose": "point"
+    }
+   },
+   "props": [
+    {
+     "name": "crate",
+     "at": "r",
+     "scale": 2
+    }
+   ],
+   "fx": [
+    "rain"
+   ],
+   "stickers": [
+    {
+     "text": "HOUSE",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "arms_up"
+    }
+   },
+   "props": [
+    {
+     "name": "sign:26 M",
+     "at": "r",
+     "scale": 3
+    }
+   ],
+   "fx": [
+    "slowpush",
+    "rain"
+   ],
+   "stickers": [
+    {
+     "text": "26 M",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "dizzy",
+     "pose": "point"
+    }
+   },
+   "stickers": [
+    {
+     "text": "8 FLOORS",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BUT",
+     "color": "#ffffff",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "worried",
+     "pose": "shiver"
+    }
+   },
+   "fx": [
+    "shake",
+    "rain"
+   ],
+   "stickers": [
+    {
+     "text": "1958",
+     "color": "#ffd21f",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "drone",
+   "fx": [
+    "shake",
+    "rain"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "props": [
+    {
+     "name": "rubble",
+     "at": "c"
+    }
+   ],
+   "stickers": [
+    {
+     "text": "CRASH",
+     "color": "#ff5a4a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "shocked",
+     "pose": "arms_up"
+    }
+   },
+   "props": [
+    {
+     "name": "sign:524 M",
+     "at": "c",
+     "scale": 5
+    }
+   ],
+   "fx": [
+    "zoom",
+    "rain"
+   ],
+   "stickers": [
+    {
+     "text": "524 M",
+     "color": "#5fe0ff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "awe",
+     "pose": "point"
+    }
+   },
+   "fx": [
+    "rain"
+   ],
+   "stickers": [
+    {
+     "text": "TALLER",
+     "color": "#ffd21f",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "sad",
+     "pose": "idle"
+    }
+   },
+   "props": [
+    {
+     "name": "tree",
+     "at": "c"
+    }
+   ],
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "line": 12,
+   "set": "park",
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "pond",
+     "expr": "smug",
+     "pose": "crossed",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 13,
+   "set": "home",
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "dizzy",
+     "pose": "fall"
+    }
+   },
+   "props": [
+    {
+     "name": "tub",
+     "at": "c"
+    }
+   ],
+   "fx": [
+    "shake"
+   ],
+   "stickers": [
+    {
+     "text": "SPLASH",
+     "color": "#5fe0ff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

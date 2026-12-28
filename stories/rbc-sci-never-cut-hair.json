@@ -1,0 +1,357 @@
+{
+ "id": "rbc-sci-never-cut-hair",
+ "format": "science",
+ "title": "What Happens If You Never Cut Your Hair? 💇",
+ "description": "How fast hair grows, why most people's hair stops getting longer, and the record of more than five metres.",
+ "tags": [
+  "science",
+  "facts",
+  "animation",
+  "what happens if",
+  "body",
+  "hair"
+ ],
+ "keys": [
+  "hair",
+  "month",
+  "years",
+  "stops",
+  "record"
+ ],
+ "lines": [
+  "What happens if you never cut your hair?",
+  "Your hair grows about one centimetre every month.",
+  "That's around fifteen centimetres a year.",
+  "But it doesn't grow forever.",
+  "Each hair grows for a few years, then it stops and falls out.",
+  "A new hair starts in the same spot.",
+  "So most people's hair stops at waist length, even if they never cut it.",
+  "Some people's hairs just keep growing for longer.",
+  "The longest hair ever measured belonged to a woman in China.",
+  "She started growing it at thirteen.",
+  "Thirty-one years later, it was more than five and a half metres long.",
+  "That's about as long as a giraffe is tall.",
+  "Back in {TOWN}, Grandma says she's growing hers to beat it.",
+  "She's at her shoulders.",
+  "So would you never cut your hair?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "home",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "suspicious",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "slowpush"
+   ],
+   "stickers": [
+    {
+     "text": "HAIR",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 5,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "???",
+     "color": "#ffffff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "smile",
+     "pose": "point",
+     "stack": 1,
+     "stackColor": "#6b4a2b"
+    }
+   },
+   "stickers": [
+    {
+     "text": "1 CM",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "idle",
+     "stack": 2,
+     "grow": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "15 CM",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "suspicious",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BUT",
+     "color": "#ffffff",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "suspicious",
+     "pose": "shrug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "STOP",
+     "color": "#ff5a4a",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "smile",
+     "pose": "point"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "NEW",
+     "color": "#4ade80",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "medium",
+   "on": "sis",
+   "acts": {
+    "sis": {
+     "at": "c",
+     "expr": "neutral",
+     "pose": "idle",
+     "stack": 4,
+     "stackColor": "#6b4a2b"
+    }
+   },
+   "stickers": [
+    {
+     "text": "WAIST",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "low",
+   "on": "sis",
+   "acts": {
+    "sis": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "idle",
+     "stack": 6,
+     "grow": true
+    }
+   }
+  },
+  {
+   "line": 8,
+   "set": "stage",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "slowpush"
+   ],
+   "stickers": [
+    {
+     "text": "RECORD",
+     "color": "#ffd21f",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "point"
+    }
+   },
+   "stickers": [
+    {
+     "text": "AGE 13",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "arms_up"
+    }
+   },
+   "props": [
+    {
+     "name": "sign:5.6 M",
+     "at": "r",
+     "scale": 3
+    }
+   ],
+   "fx": [
+    "zoom"
+   ],
+   "stickers": [
+    {
+     "text": "5.5 M",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "point"
+    }
+   },
+   "stickers": [
+    {
+     "text": "GIRAFFE",
+     "color": "#4ade80",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "set": "home",
+   "cam": "medium",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "couch",
+     "expr": "proud",
+     "pose": "hold",
+     "prop": "book",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "couch",
+     "expr": "smug",
+     "pose": "idle",
+     "stack": 1,
+     "stackColor": "#e8e8e8"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SHOULDERS",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

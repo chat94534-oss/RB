@@ -1,0 +1,387 @@
+{
+ "id": "rbc-parents-pick-voice",
+ "format": "rule",
+ "title": "In {TOWN}, Your Parents Pick Your Voice When You're Born 🎤",
+ "description": "In {TOWN}, parents choose their baby's voice from a catalogue. My dad picked the worst one.",
+ "tags": [
+  "town rules",
+  "animation",
+  "story",
+  "funny",
+  "what would you do"
+ ],
+ "keys": [
+  "voice",
+  "parents",
+  "opera",
+  "whisper",
+  "dad"
+ ],
+ "lines": [
+  "In {TOWN}, your parents pick your voice when you're born.",
+  "There's a whole catalogue at the hospital.",
+  "Pip's mom picked a cartoon voice. Every word he says sounds like a squeaky toy.",
+  "The bully's dad picked a deep movie trailer voice.",
+  "In a world, where homework is due today.",
+  "My mom wanted a nice normal voice for me.",
+  "But my dad got to the catalogue first.",
+  "He picked opera.",
+  "So every word I say comes out as a high note.",
+  "At school, I broke three windows asking for a pencil.",
+  "Nobody would sit near me at lunch.",
+  "Then at the talent show, the microphone broke.",
+  "Every other kid sounded like a mouse.",
+  "Except me. The whole town heard me from the square.",
+  "Now Dad says it was the plan all along.",
+  "So what voice would your parents pick?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "home",
+   "cam": "wide",
+   "acts": {
+    "mom": {
+     "at": "couch",
+     "expr": "smile",
+     "pose": "hold",
+     "prop": "book"
+    },
+    "dad": {
+     "at": "r",
+     "expr": "grin",
+     "pose": "point"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ]
+  },
+  {
+   "line": 0,
+   "w": 7,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "VOICE",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "mom",
+   "acts": {
+    "mom": {
+     "at": "couch",
+     "expr": "suspicious",
+     "pose": "hold",
+     "prop": "book"
+    }
+   },
+   "stickers": [
+    {
+     "text": "CATALOGUE",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "set": "school",
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "desk1",
+     "expr": "grin",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "SQUEAK",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "low",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "desk5",
+     "expr": "smug",
+     "pose": "crossed",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "DEEP",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "close",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "desk5",
+     "expr": "grin",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "fx": [
+    "slowpush"
+   ]
+  },
+  {
+   "line": 5,
+   "set": "home",
+   "cam": "two",
+   "on": "mom",
+   "with": "dad",
+   "acts": {
+    "mom": {
+     "at": "l",
+     "expr": "smile",
+     "talk": true
+    },
+    "dad": {
+     "at": "r",
+     "expr": "smug",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 6,
+   "cam": "medium",
+   "on": "dad",
+   "acts": {
+    "dad": {
+     "at": "r",
+     "expr": "grin",
+     "pose": "run",
+     "prop": "book"
+    }
+   }
+  },
+  {
+   "line": 7,
+   "cam": "close",
+   "on": "dad",
+   "acts": {
+    "dad": {
+     "at": "r",
+     "expr": "proud",
+     "pose": "arms_up",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "OPERA",
+     "color": "#ffd21f",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "set": "street",
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "prop": "",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "LA!",
+     "color": "#ff7ab8",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "set": "school",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "desk3",
+     "expr": "nervous",
+     "talk": true
+    }
+   },
+   "fx": [
+    "shake",
+    "flash"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "stickers": [
+    {
+     "text": "CRASH",
+     "color": "#ff5a4a",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "desk3",
+     "expr": "sad",
+     "pose": "sit"
+    }
+   },
+   "crowd": {
+    "mood": "hidden"
+   },
+   "stickers": [
+    {
+     "text": "ALONE",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "set": "square",
+   "cam": "wide",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "hall",
+     "expr": "shocked",
+     "pose": "hold",
+     "prop": "megaphone"
+    }
+   },
+   "fx": [
+    "shake"
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "stickers": [
+    {
+     "text": "BROKEN",
+     "color": "#ff5a4a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "nervous",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "TINY",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "arms_up",
+     "talk": true
+    }
+   },
+   "fx": [
+    "flash",
+    "zoom",
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "stickers": [
+    {
+     "text": "LOUD",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "two",
+   "on": "dad",
+   "with": "mom",
+   "acts": {
+    "dad": {
+     "at": "l",
+     "expr": "smug",
+     "pose": "crossed",
+     "talk": true
+    },
+    "mom": {
+     "at": "r",
+     "expr": "bored",
+     "pose": "facepalm"
+    }
+   }
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "fx": [
+    "sparkle"
+   ]
+  }
+ ]
+}

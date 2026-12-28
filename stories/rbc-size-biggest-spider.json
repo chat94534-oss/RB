@@ -1,0 +1,396 @@
+{
+ "id": "rbc-size-biggest-spider",
+ "format": "size",
+ "title": "How Big Is The Biggest Spider, Next To You? 🕷️",
+ "description": "From a spider smaller than a pinhead to one as wide as a dinner plate, next to the people of {TOWN}.",
+ "tags": [
+  "size comparison",
+  "facts",
+  "animation",
+  "how big",
+  "science",
+  "spiders"
+ ],
+ "keys": [
+  "smallest",
+  "tarantula",
+  "goliath",
+  "huntsman",
+  "plate"
+ ],
+ "lines": [
+  "How big is the biggest spider, next to you?",
+  "The smallest spider ever found is smaller than the head of a pin.",
+  "Several of them could fit on the tip of a pencil.",
+  "A house spider is about the size of a coin.",
+  "A tarantula is as big as my hand.",
+  "But the goliath birdeater is the heaviest spider on Earth.",
+  "It weighs about as much as a hamster.",
+  "Its fangs can grow over two centimetres long.",
+  "And when it's scared, it hisses.",
+  "But the giant huntsman has the longest legs of all.",
+  "About thirty centimetres across. As wide as a dinner plate.",
+  "It lives in caves in Laos.",
+  "Back in {TOWN}, Pip says he's not scared of spiders.",
+  "Then one crawled onto his pizza.",
+  "Would you share your pizza with one?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "stage",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   },
+   "crowd": {
+    "mood": "hidden"
+   },
+   "stickers": [
+    {
+     "text": "SPIDERS",
+     "color": "#c070ff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "worried",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "???",
+     "color": "#ffffff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "suspicious",
+     "pose": "point"
+    }
+   },
+   "props": [
+    {
+     "name": "ball",
+     "at": "r",
+     "scale": 0.02
+    }
+   ],
+   "stickers": [
+    {
+     "text": "PIN",
+     "color": "#ffffff",
+     "w": 12
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "awe",
+     "pose": "hold",
+     "prop": "book"
+    }
+   },
+   "stickers": [
+    {
+     "text": "TINY",
+     "color": "#ffd21f",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "smile",
+     "pose": "point"
+    }
+   },
+   "props": [
+    {
+     "name": "ball",
+     "at": "r",
+     "scale": 0.1
+    }
+   ],
+   "stickers": [
+    {
+     "text": "COIN",
+     "color": "#ffd21f",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "nervous",
+     "pose": "hold"
+    }
+   },
+   "props": [
+    {
+     "name": "ball",
+     "at": "r",
+     "scale": 0.25
+    }
+   ],
+   "stickers": [
+    {
+     "text": "HAND",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "props": [
+    {
+     "name": "ball",
+     "at": "r",
+     "scale": 0.4
+    }
+   ],
+   "fx": [
+    "slowpush"
+   ],
+   "stickers": [
+    {
+     "text": "GOLIATH",
+     "color": "#c070ff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "awe",
+     "pose": "point"
+    }
+   },
+   "stickers": [
+    {
+     "text": "HAMSTER",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FANGS",
+     "color": "#ff5a4a",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "push",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "worried",
+     "pose": "shiver"
+    }
+   },
+   "fx": [
+    "shake"
+   ],
+   "stickers": [
+    {
+     "text": "HISS",
+     "color": "#ff5a4a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "props": [
+    {
+     "name": "ball",
+     "at": "c",
+     "scale": 0.6
+    }
+   ],
+   "fx": [
+    "slowpush"
+   ],
+   "stickers": [
+    {
+     "text": "HUNTSMAN",
+     "color": "#ffd21f",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "awe",
+     "pose": "arms_up"
+    }
+   },
+   "props": [
+    {
+     "name": "pizza",
+     "at": "c",
+     "scale": 2
+    }
+   ],
+   "fx": [
+    "zoom"
+   ],
+   "stickers": [
+    {
+     "text": "30 CM",
+     "color": "#ffd21f",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "nervous",
+     "pose": "point"
+    }
+   },
+   "stickers": [
+    {
+     "text": "LAOS",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "set": "park",
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "bench",
+     "expr": "smug",
+     "pose": "crossed",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "bench",
+     "expr": "shocked",
+     "pose": "scared",
+     "prop": "pizza"
+    }
+   },
+   "fx": [
+    "shake",
+    "flash"
+   ],
+   "stickers": [
+    {
+     "text": "AAAH",
+     "color": "#ff5a4a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

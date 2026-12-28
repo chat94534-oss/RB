@@ -1,0 +1,381 @@
+{
+ "id": "pwc-healing-tears",
+ "format": "powers",
+ "title": "In {TOWN}, Your Tears Can Heal Anyone, But Only Once 💧",
+ "description": "In {TOWN}, everyone gets one healing tear in their whole life. Everyone wanted mine.",
+ "tags": [
+  "superpower",
+  "fantasy",
+  "aura",
+  "hero academy",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "tear",
+  "once",
+  "heal",
+  "grandma",
+  "dragon"
+ ],
+ "lines": [
+  "In {TOWN}, your tears can heal anyone, but only once in your whole life.",
+  "So nobody cries. Ever.",
+  "Not at sad movies. Not when they lose. Not even when they stub a toe.",
+  "My dad saved his for twenty years. He used it on the dog.",
+  "The bully used his on his own haircut.",
+  "I still had mine. And everyone knew.",
+  "The mayor wanted it. The bully wanted it.",
+  "Even Pip asked, very politely.",
+  "I said no to all of them.",
+  "Then at the academy fair, a baby dragon fell from the roof.",
+  "It lay on the ground, barely breathing.",
+  "Everyone looked at me.",
+  "And I didn't even have to try. I was already crying.",
+  "One tear hit the dragon's wing, and it glowed.",
+  "It flew straight up and set the sky on fire with fireworks.",
+  "Would you have saved your tear, or used it?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "academy",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sad",
+     "pose": "idle"
+    },
+    "pip": {
+     "at": "l",
+     "expr": "neutral",
+     "pose": "idle"
+    }
+   },
+   "crowd": {
+    "mood": "watch"
+   },
+   "fx": [
+    "sparkle"
+   ]
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "cry",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "1 TEAR",
+     "color": "#5fe0ff",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "wide",
+   "crowd": {
+    "mood": "idle"
+   },
+   "fx": [
+    "slowpush"
+   ],
+   "stickers": [
+    {
+     "text": "NEVER",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "set": "home",
+   "cam": "medium",
+   "on": "dad",
+   "acts": {
+    "dad": {
+     "at": "couch",
+     "expr": "neutral",
+     "pose": "sit",
+     "prop": "cup"
+    }
+   },
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "two",
+   "on": "dad",
+   "with": "mom",
+   "acts": {
+    "dad": {
+     "at": "couch",
+     "expr": "proud",
+     "pose": "hold"
+    },
+    "mom": {
+     "at": "r",
+     "expr": "bored",
+     "pose": "facepalm"
+    }
+   },
+   "stickers": [
+    {
+     "text": "THE DOG",
+     "color": "#ffd21f",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "street",
+   "cam": "close",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "point"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "HAIR",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "STILL HAVE",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "set": "square",
+   "cam": "two",
+   "on": "mayor",
+   "with": "bully",
+   "acts": {
+    "mayor": {
+     "at": "hall",
+     "expr": "grin",
+     "pose": "point",
+     "talk": true
+    },
+    "bully": {
+     "at": "r",
+     "expr": "smug",
+     "pose": "crossed"
+    }
+   }
+  },
+  {
+   "line": 7,
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "love",
+     "pose": "bow",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "PLEASE",
+     "color": "#ff7ab8",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "crossed"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NO",
+     "color": "#ff5a4a",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "set": "academy",
+   "cam": "wide",
+   "fx": [
+    "confetti",
+    "shake"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "props": [
+    {
+     "name": "balloon",
+     "at": "far_l"
+    }
+   ],
+   "stickers": [
+    {
+     "text": "FALLING",
+     "color": "#ff5a4a",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "worried",
+     "pose": "scared"
+    }
+   },
+   "fx": [
+    "slowpush"
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "wide",
+   "crowd": {
+    "mood": "watch"
+   },
+   "fx": [
+    "freeze"
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "cry",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "rain"
+   ],
+   "stickers": [
+    {
+     "text": "CRYING",
+     "color": "#5fe0ff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "arms_up",
+     "aura": "blue",
+     "grow": true
+    }
+   },
+   "fx": [
+    "flash",
+    "zoom",
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "GLOW",
+     "color": "#5fe0ff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "drone",
+   "crowd": {
+    "mood": "cheer"
+   },
+   "fx": [
+    "confetti",
+    "sparkle",
+    "embers"
+   ],
+   "stickers": [
+    {
+     "text": "FIREWORKS",
+     "color": "#ff9f1c",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "smile",
+     "pose": "point",
+     "talk": true,
+     "aura": "blue"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ]
+  }
+ ]
+}

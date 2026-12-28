@@ -1,0 +1,424 @@
+{
+ "id": "rbc-whatif-stolen-sun",
+ "format": "whatif",
+ "title": "What If Someone Stole The Sun From {TOWN}? ☀️",
+ "description": "One morning the sun just isn't there. Who took it, and why?",
+ "tags": [
+  "what if",
+  "animation",
+  "story",
+  "funny",
+  "town rules"
+ ],
+ "keys": [
+  "sun",
+  "stolen",
+  "dark",
+  "cold",
+  "grandma"
+ ],
+ "lines": [
+  "What if someone stole the sun from {TOWN}?",
+  "One morning, everyone woke up, and it was still night.",
+  "The roosters were confused. The baker's bread wouldn't rise.",
+  "By lunch, the fountain had frozen solid.",
+  "Flowers closed. The ice cream shop had its best day ever.",
+  "The mayor offered a reward. A million dollars and his top hat.",
+  "The cop searched every house. Pip searched the moon with a telescope.",
+  "I followed the warm footprints in the snow.",
+  "They went straight to Grandma's house.",
+  "Her whole living room was glowing.",
+  "The sun was in her teacup, the size of a lemon.",
+  "Her tea had gone cold one too many times.",
+  "So she borrowed the sun to keep it warm.",
+  "I made her a deal. A new teapot, and the sun goes back.",
+  "She agreed, but only if she can borrow it again on Sundays.",
+  "Would you give Grandma the sun?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "square",
+   "cam": "wide",
+   "fx": [
+    "night",
+    "snow"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   }
+  },
+  {
+   "line": 0,
+   "w": 4,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "night"
+   ],
+   "stickers": [
+    {
+     "text": "STOLEN",
+     "color": "#ff5a4a",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "set": "home",
+   "cam": "medium",
+   "on": "dad",
+   "acts": {
+    "dad": {
+     "at": "couch",
+     "expr": "sleepy",
+     "pose": "sit"
+    }
+   },
+   "fx": [
+    "night"
+   ],
+   "stickers": [
+    {
+     "text": "NIGHT?",
+     "color": "#ffffff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "set": "square",
+   "cam": "medium",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "at": "bakery",
+     "expr": "worried",
+     "pose": "hold",
+     "prop": "cake"
+    }
+   },
+   "fx": [
+    "night"
+   ],
+   "stickers": [
+    {
+     "text": "FLAT",
+     "color": "#ffffff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "fountain",
+     "expr": "shocked",
+     "pose": "shiver"
+    }
+   },
+   "fx": [
+    "night",
+    "snow"
+   ],
+   "stickers": [
+    {
+     "text": "ICE",
+     "color": "#5fe0ff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "medium",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "at": "candy",
+     "expr": "grin",
+     "pose": "hold",
+     "prop": "icecream"
+    }
+   },
+   "fx": [
+    "night",
+    "snow"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "stickers": [
+    {
+     "text": "SALE",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "low",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "hall",
+     "expr": "worried",
+     "pose": "hold",
+     "prop": "money",
+     "talk": true
+    }
+   },
+   "fx": [
+    "night"
+   ],
+   "stickers": [
+    {
+     "text": "$1M",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "set": "street",
+   "cam": "medium",
+   "on": "cop",
+   "acts": {
+    "cop": {
+     "at": "door",
+     "expr": "suspicious",
+     "pose": "hold",
+     "prop": "lamp"
+    }
+   },
+   "fx": [
+    "night",
+    "snow"
+   ]
+  },
+  {
+   "line": 6,
+   "w": 7,
+   "set": "park",
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "suspicious",
+     "pose": "hold",
+     "prop": "clipboard"
+    }
+   },
+   "fx": [
+    "night"
+   ],
+   "stickers": [
+    {
+     "text": "MOON",
+     "color": "#ffffff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "set": "street",
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "road",
+     "expr": "suspicious",
+     "pose": "sneak"
+    }
+   },
+   "fx": [
+    "night",
+    "snow",
+    "slowpush"
+   ],
+   "stickers": [
+    {
+     "text": "FOOTPRINTS",
+     "color": "#ff9f1c",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "door",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "night",
+    "snow"
+   ]
+  },
+  {
+   "line": 9,
+   "set": "home",
+   "cam": "push",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "door",
+     "expr": "awe",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "sparkle",
+    "slowpush"
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "close",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "couch",
+     "expr": "smug",
+     "pose": "hold",
+     "prop": "cup"
+    }
+   },
+   "fx": [
+    "sparkle",
+    "flash"
+   ],
+   "stickers": [
+    {
+     "text": "SUN",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "medium",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "couch",
+     "expr": "sad",
+     "pose": "hold",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "COLD TEA",
+     "color": "#5fe0ff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "close",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "couch",
+     "expr": "wink",
+     "pose": "hold",
+     "talk": true
+    }
+   },
+   "fx": [
+    "sparkle"
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "two",
+   "on": "me",
+   "with": "grandma",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "smile",
+     "pose": "point",
+     "talk": true
+    },
+    "grandma": {
+     "at": "couch",
+     "expr": "suspicious",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "DEAL",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "set": "square",
+   "cam": "wide",
+   "fx": [
+    "sparkle",
+    "confetti"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "grandma": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "wave"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SUNDAYS",
+     "color": "#ffd21f",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "fx": [
+    "sparkle"
+   ]
+  }
+ ]
+}

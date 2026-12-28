@@ -1,0 +1,358 @@
+{
+ "id": "rbc-baker-future-cake",
+ "format": "rule",
+ "title": "In {TOWN}, Your Birthday Cake Shows Your Future 🎂",
+ "description": "In {TOWN}, the baker bakes your future into your birthday cake. Mine was blank.",
+ "tags": [
+  "town rules",
+  "animation",
+  "story",
+  "funny",
+  "what would you do"
+ ],
+ "keys": [
+  "cake",
+  "future",
+  "baker",
+  "blank",
+  "frosting"
+ ],
+ "lines": [
+  "In {TOWN}, the baker bakes your future into your birthday cake.",
+  "Cut it open, and the layers show who you'll grow up to be.",
+  "Pip's cake had a rocket inside. He wants to be an astronaut.",
+  "The bully's cake was full of jail bars. He cried for a week.",
+  "My sister's showed a crown. She's been unbearable ever since.",
+  "On my birthday, the whole family watched me cut mine.",
+  "It was blank. Just plain white cake.",
+  "No job. No crown. Nothing.",
+  "Mom said maybe the oven broke.",
+  "So I went to the bakery and asked the baker why.",
+  "She looked at my cake for a long time.",
+  "Then she said, it's blank because you haven't decided yet.",
+  "It's the only cake she's ever made that can still change.",
+  "I picked up the frosting and started drawing.",
+  "So what would you put in your cake?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "square",
+   "cam": "wide",
+   "acts": {
+    "baker": {
+     "at": "bakery",
+     "expr": "proud",
+     "pose": "hold",
+     "prop": "cake"
+    }
+   },
+   "crowd": {
+    "mood": "watch"
+   },
+   "fx": [
+    "sparkle"
+   ]
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "close",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "at": "bakery",
+     "expr": "wink",
+     "pose": "hold",
+     "prop": "cake"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FUTURE",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "at": "bakery",
+     "expr": "smile",
+     "pose": "point",
+     "prop": "cake"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ]
+  },
+  {
+   "line": 2,
+   "set": "home",
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "table",
+     "expr": "awe",
+     "pose": "hold",
+     "prop": "cake"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "ROCKET",
+     "color": "#5fe0ff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "close",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "table",
+     "expr": "cry",
+     "pose": "hold",
+     "prop": "cake"
+    }
+   },
+   "fx": [
+    "rain"
+   ],
+   "stickers": [
+    {
+     "text": "JAIL",
+     "color": "#ff5a4a",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "medium",
+   "on": "sis",
+   "acts": {
+    "sis": {
+     "at": "table",
+     "expr": "smug",
+     "pose": "crossed"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "CROWN",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "wide",
+   "acts": {
+    "mom": {
+     "at": "l",
+     "expr": "smile",
+     "pose": "cheer"
+    },
+    "dad": {
+     "at": "r",
+     "expr": "smile",
+     "pose": "cheer"
+    },
+    "me": {
+     "at": "table",
+     "expr": "nervous",
+     "pose": "hold",
+     "prop": "cake"
+    }
+   },
+   "fx": [
+    "confetti"
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "push",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "table",
+     "expr": "shocked",
+     "pose": "hold"
+    }
+   },
+   "fx": [
+    "slowpush"
+   ],
+   "stickers": [
+    {
+     "text": "BLANK",
+     "color": "#ffffff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "table",
+     "expr": "sad",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NOTHING",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "medium",
+   "on": "mom",
+   "acts": {
+    "mom": {
+     "at": "l",
+     "expr": "worried",
+     "pose": "shrug",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 9,
+   "set": "square",
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "bakery",
+     "expr": "angry",
+     "pose": "walk",
+     "prop": "cake"
+    }
+   }
+  },
+  {
+   "line": 10,
+   "cam": "two",
+   "on": "baker",
+   "with": "me",
+   "acts": {
+    "baker": {
+     "at": "bakery",
+     "expr": "suspicious",
+     "pose": "hold",
+     "prop": "cake"
+    },
+    "me": {
+     "at": "l",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 11,
+   "cam": "close",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "at": "bakery",
+     "expr": "smile",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "DECIDED",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "medium",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "at": "bakery",
+     "expr": "proud",
+     "pose": "hold"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "CHANGE",
+     "color": "#ffd21f",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "bakery",
+     "expr": "proud",
+     "pose": "hold",
+     "prop": "cup"
+    }
+   },
+   "fx": [
+    "sparkle",
+    "zoom"
+   ],
+   "stickers": [
+    {
+     "text": "DRAW",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "bakery",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "fx": [
+    "sparkle"
+   ]
+  }
+ ]
+}

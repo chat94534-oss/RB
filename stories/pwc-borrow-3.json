@@ -1,0 +1,393 @@
+{
+ "id": "pwc-borrow-3",
+ "format": "powers",
+ "series": "pwc-borrow",
+ "part": 3,
+ "title": "In {TOWN}, I Couldn't Give The Powers Back (Part 3) 🕛",
+ "description": "Part 3 of 3. I borrowed every power in {TOWN} to save Pip, and they wouldn't let go of me.",
+ "tags": [
+  "story series",
+  "superpower",
+  "fantasy",
+  "aura",
+  "animation",
+  "town rules",
+  "part 3"
+ ],
+ "keys": [
+  "purple",
+  "give",
+  "grandma",
+  "spark",
+  "mine"
+ ],
+ "lines": [
+  "In {TOWN}, I borrowed every power at once to save Pip, and now they wouldn't let go.",
+  "My aura went darker and darker purple.",
+  "Purple is the villain color at the academy.",
+  "The crowd started backing away from me.",
+  "Then Grandma shouted from the back.",
+  "You don't give power back. You give it away.",
+  "So I stopped holding on.",
+  "I pushed every power out of me at once, straight into Pip.",
+  "The ice shattered. Pip gasped and fell into my arms.",
+  "Then the powers flew home. Fire, heat, lightning, needles.",
+  "The king's gold went last. He winked at me.",
+  "My aura went out. Back to nothing, like always.",
+  "But Pip grabbed my hand and pointed down.",
+  "One tiny white spark was still in my palm.",
+  "It didn't belong to anyone else. It was mine.",
+  "So whose power would you borrow first?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "square",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "worried",
+     "pose": "power",
+     "aura": "purple"
+    },
+    "pip": {
+     "at": "fountain",
+     "expr": "sleepy",
+     "pose": "shiver"
+    }
+   },
+   "fx": [
+    "night",
+    "embers"
+   ],
+   "crowd": {
+    "mood": "scared"
+   }
+  },
+  {
+   "line": 0,
+   "w": 9,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "fx": [
+    "redalert"
+   ],
+   "stickers": [
+    {
+     "text": "STUCK",
+     "color": "#ff5a4a",
+     "w": 15
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "push",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "fist",
+     "scale": 1.3,
+     "grow": true
+    }
+   },
+   "fx": [
+    "embers",
+    "slowpush"
+   ]
+  },
+  {
+   "line": 2,
+   "set": "academy",
+   "cam": "medium",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "worried",
+     "pose": "point"
+    }
+   },
+   "board": "VILLAIN|PURPLE",
+   "fx": [
+    "redalert"
+   ],
+   "stickers": [
+    {
+     "text": "VILLAIN",
+     "color": "#c070ff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "set": "square",
+   "cam": "wide",
+   "crowd": {
+    "mood": "scared"
+   },
+   "fx": [
+    "embers"
+   ],
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sad",
+     "pose": "power"
+    }
+   }
+  },
+  {
+   "line": 4,
+   "cam": "low",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "back",
+     "expr": "angry",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "fx": [
+    "night"
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "close",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "back",
+     "expr": "smile",
+     "pose": "hold",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "GIVE",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sad",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "slowpush"
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "arms_up"
+    }
+   },
+   "fx": [
+    "flash",
+    "zoom",
+    "sparkle",
+    "embers"
+   ],
+   "stickers": [
+    {
+     "text": "AWAY",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "two",
+   "on": "pip",
+   "with": "me",
+   "acts": {
+    "pip": {
+     "at": "fountain",
+     "expr": "dizzy",
+     "pose": "fall",
+     "tint": ""
+    },
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "hug"
+    }
+   },
+   "fx": [
+    "flash",
+    "shake"
+   ],
+   "stickers": [
+    {
+     "text": "CRACK",
+     "color": "#ffffff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "drone",
+   "crowd": {
+    "mood": "shocked"
+   },
+   "fx": [
+    "sparkle",
+    "embers"
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "close",
+   "on": "king",
+   "acts": {
+    "king": {
+     "at": "hall",
+     "expr": "wink",
+     "pose": "wave"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "WINK",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sad",
+     "pose": "shrug",
+     "aura": "",
+     "scale": 1
+    }
+   },
+   "fx": [
+    "slowpush"
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "two",
+   "on": "pip",
+   "with": "me",
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "smile",
+     "pose": "point"
+    },
+    "me": {
+     "at": "r",
+     "expr": "suspicious",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "hold",
+     "aura": "white"
+    }
+   },
+   "fx": [
+    "sparkle",
+    "zoom"
+   ],
+   "stickers": [
+    {
+     "text": "SPARK",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "power",
+     "aura": "white"
+    }
+   },
+   "fx": [
+    "flash",
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "stickers": [
+    {
+     "text": "MINE",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "fx": [
+    "sparkle"
+   ]
+  }
+ ]
+}

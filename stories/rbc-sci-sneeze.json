@@ -1,0 +1,326 @@
+{
+ "id": "rbc-sci-sneeze",
+ "format": "science",
+ "title": "What Happens When You Sneeze With Your Eyes Open? 🤧",
+ "description": "Can your eyes pop out? How fast does a sneeze really go? The truth about sneezes, told in {TOWN}.",
+ "tags": [
+  "science",
+  "facts",
+  "animation",
+  "what happens if",
+  "body",
+  "sneeze"
+ ],
+ "keys": [
+  "eyes",
+  "pop",
+  "speed",
+  "metres",
+  "cover"
+ ],
+ "lines": [
+  "What happens if you sneeze with your eyes open?",
+  "People say your eyes will pop out.",
+  "They won't. There's no muscle or pressure that can push them out.",
+  "Your eyes close by reflex. It's very hard to stop.",
+  "And some people say a sneeze goes a hundred and sixty kilometres an hour.",
+  "Scientists filmed sneezes with high-speed cameras.",
+  "The air came out much slower. About as fast as you can ride a bike.",
+  "But the tiny droplets in a sneeze can travel up to eight metres.",
+  "That's across a whole classroom.",
+  "So that's why you sneeze into your elbow.",
+  "And one girl in England sneezed every day for 978 days in a row.",
+  "Back in {TOWN}, Pip tried to sneeze with his eyes open.",
+  "He couldn't do it.",
+  "So can you sneeze with your eyes open?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "school",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "desk3",
+     "expr": "suspicious",
+     "pose": "sit"
+    }
+   },
+   "crowd": {
+    "mood": "watch"
+   },
+   "stickers": [
+    {
+     "text": "SNEEZE",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 5,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "desk3",
+     "expr": "shocked",
+     "pose": "sit"
+    }
+   },
+   "stickers": [
+    {
+     "text": "EYES?",
+     "color": "#ffffff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "desk5",
+     "expr": "grin",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "POP",
+     "color": "#ff5a4a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "neutral",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "board": "MYTH",
+   "fx": [
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "NOPE",
+     "color": "#ffffff",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "desk3",
+     "expr": "sleepy",
+     "pose": "sit"
+    }
+   },
+   "stickers": [
+    {
+     "text": "REFLEX",
+     "color": "#4ade80",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "low",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "desk1",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "160?",
+     "color": "#ff5a4a",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "medium",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "proud",
+     "pose": "point",
+     "prop": "phone"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FILMED",
+     "color": "#ffd21f",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "set": "street",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "road",
+     "expr": "grin",
+     "pose": "run"
+    }
+   },
+   "fx": [
+    "slowpush"
+   ],
+   "stickers": [
+    {
+     "text": "BIKE",
+     "color": "#4ade80",
+     "w": 12
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "set": "school",
+   "cam": "wide",
+   "crowd": {
+    "mood": "shocked"
+   },
+   "fx": [
+    "flash"
+   ],
+   "stickers": [
+    {
+     "text": "8 M",
+     "color": "#5fe0ff",
+     "w": 12
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "drone",
+   "crowd": {
+    "mood": "shocked"
+   },
+   "stickers": [
+    {
+     "text": "CLASS",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "desk3",
+     "expr": "proud",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "ELBOW",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "medium",
+   "on": "sis",
+   "acts": {
+    "sis": {
+     "at": "c",
+     "expr": "dizzy",
+     "pose": "shiver"
+    }
+   },
+   "fx": [
+    "shake"
+   ],
+   "stickers": [
+    {
+     "text": "978 DAYS",
+     "color": "#ffd21f",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "set": "park",
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "bench",
+     "expr": "suspicious",
+     "pose": "sit"
+    }
+   }
+  },
+  {
+   "line": 12,
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "bench",
+     "expr": "dizzy",
+     "pose": "shrug"
+    }
+   },
+   "fx": [
+    "shake"
+   ],
+   "stickers": [
+    {
+     "text": "NOPE",
+     "color": "#ffffff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

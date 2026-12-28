@@ -1,0 +1,392 @@
+{
+ "id": "rbc-size-biggest-egg",
+ "format": "size",
+ "title": "How Big Is The Biggest Egg Ever, Next To You? 🥚",
+ "description": "From a hummingbird egg the size of a pea to one that could hold 160 chicken eggs.",
+ "tags": [
+  "size comparison",
+  "facts",
+  "animation",
+  "how big",
+  "science",
+  "eggs",
+  "birds"
+ ],
+ "keys": [
+  "hummingbird",
+  "chicken",
+  "ostrich",
+  "elephant bird",
+  "160"
+ ],
+ "lines": [
+  "How big is the biggest egg ever, next to you?",
+  "The smallest bird eggs belong to hummingbirds. Some are the size of a pea.",
+  "A chicken egg fits in my hand.",
+  "An ostrich egg is the biggest egg laid today.",
+  "It weighs about as much as twenty chicken eggs.",
+  "Its shell is so strong a grown-up can stand on it.",
+  "Pip tried. It didn't crack.",
+  "But about a thousand years ago, Madagascar had the elephant bird.",
+  "Three metres tall, and it couldn't fly.",
+  "Its eggs held about as much as a hundred and sixty chicken eggs.",
+  "One egg could make omelettes for the whole school.",
+  "Some of those eggs are still found whole today.",
+  "Back in {TOWN}, the baker wants one for a cake.",
+  "So would you eat a hundred-and-sixty-egg omelette?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "stage",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "idle"
+    }
+   },
+   "crowd": {
+    "mood": "hidden"
+   },
+   "props": [
+    {
+     "name": "ball",
+     "at": "r",
+     "scale": 0.5
+    }
+   ],
+   "stickers": [
+    {
+     "text": "EGGS",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "suspicious",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "???",
+     "color": "#ffffff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "smile",
+     "pose": "point"
+    }
+   },
+   "props": [
+    {
+     "name": "ball",
+     "at": "r",
+     "scale": 0.03
+    }
+   ],
+   "stickers": [
+    {
+     "text": "PEA",
+     "color": "#4ade80",
+     "w": 12
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "proud",
+     "pose": "hold",
+     "prop": "ball"
+    }
+   },
+   "stickers": [
+    {
+     "text": "CHICKEN",
+     "color": "#ffffff",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "awe",
+     "pose": "point"
+    }
+   },
+   "props": [
+    {
+     "name": "ball",
+     "at": "r",
+     "scale": 0.4
+    }
+   ],
+   "stickers": [
+    {
+     "text": "OSTRICH",
+     "color": "#ffd21f",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "point"
+    }
+   },
+   "stickers": [
+    {
+     "text": "x20",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "low",
+   "on": "dad",
+   "acts": {
+    "dad": {
+     "at": "r",
+     "expr": "nervous",
+     "pose": "jump"
+    }
+   },
+   "props": [
+    {
+     "name": "ball",
+     "at": "r",
+     "scale": 0.4
+    }
+   ],
+   "stickers": [
+    {
+     "text": "STRONG",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "two",
+   "on": "pip",
+   "with": "me",
+   "acts": {
+    "pip": {
+     "at": "r",
+     "expr": "proud",
+     "pose": "jump"
+    },
+    "me": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "shake"
+   ],
+   "stickers": [
+    {
+     "text": "NO CRACK",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "awe",
+     "pose": "idle"
+    }
+   },
+   "props": [
+    {
+     "name": "ball",
+     "at": "c",
+     "scale": 1.2
+    }
+   ],
+   "fx": [
+    "slowpush"
+   ],
+   "stickers": [
+    {
+     "text": "ELEPHANT BIRD",
+     "color": "#ffd21f",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "shocked",
+     "pose": "arms_up"
+    }
+   },
+   "fx": [
+    "zoom"
+   ],
+   "stickers": [
+    {
+     "text": "3 M",
+     "color": "#ffd21f",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "awe",
+     "pose": "point"
+    }
+   },
+   "props": [
+    {
+     "name": "ball",
+     "at": "c",
+     "scale": 1.2
+    }
+   ],
+   "stickers": [
+    {
+     "text": "x160",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "set": "school",
+   "cam": "wide",
+   "crowd": {
+    "mood": "cheer"
+   },
+   "props": [
+    {
+     "name": "pizza",
+     "at": "c"
+    }
+   ],
+   "stickers": [
+    {
+     "text": "SCHOOL",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "set": "stage",
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "point"
+    }
+   },
+   "props": [
+    {
+     "name": "ball",
+     "at": "r",
+     "scale": 1.2
+    }
+   ],
+   "stickers": [
+    {
+     "text": "WHOLE",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "set": "square",
+   "cam": "medium",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "at": "bakery",
+     "expr": "grin",
+     "pose": "hold",
+     "prop": "cake"
+    }
+   },
+   "stickers": [
+    {
+     "text": "CAKE",
+     "color": "#ff7ab8",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

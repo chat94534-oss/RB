@@ -1,0 +1,395 @@
+{
+ "id": "pwc-power-auction",
+ "format": "powers",
+ "title": "In {TOWN}, Powers Are Sold At An Auction Every Saturday 💰",
+ "description": "In {TOWN}, the richest kids buy the best powers. I had three dollars.",
+ "tags": [
+  "superpower",
+  "fantasy",
+  "aura",
+  "hero academy",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "auction",
+  "fire",
+  "box",
+  "three",
+  "time"
+ ],
+ "lines": [
+  "In {TOWN}, powers are sold at an auction every Saturday.",
+  "Whoever pays the most gets the power.",
+  "So the richest kids at the academy are the strongest.",
+  "The bully's dad bought him fire for a million dollars.",
+  "I had three dollars and a button.",
+  "Every week, I watched the best powers go to someone else.",
+  "Then the auctioneer held up a dusty box.",
+  "Nobody knew what power was inside.",
+  "Nobody bid. Everyone laughed.",
+  "So I paid my three dollars.",
+  "The bully laughed so hard he fell off his chair.",
+  "I opened the box, and every clock in the hall stopped.",
+  "Then the whole room froze, except me.",
+  "I walked over and tied the bully's shoelaces together.",
+  "Then I let time run again. He fell flat on his face.",
+  "Would you have bought the mystery box?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "academy",
+   "cam": "wide",
+   "acts": {
+    "mayor": {
+     "at": "board",
+     "expr": "grin",
+     "pose": "hold",
+     "prop": "megaphone",
+     "talk": true
+    }
+   },
+   "crowd": {
+    "mood": "watch"
+   },
+   "fx": [
+    "embers"
+   ],
+   "board": "AUCTION|SATURDAY"
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "front",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SOLD",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "board",
+     "expr": "smug",
+     "pose": "point",
+     "prop": "megaphone"
+    }
+   },
+   "stickers": [
+    {
+     "text": "$$$",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "wide",
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "bully": {
+     "at": "l",
+     "expr": "proud",
+     "pose": "power",
+     "aura": "red"
+    }
+   },
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "medium",
+   "on": "dad",
+   "acts": {
+    "dad": {
+     "at": "r",
+     "expr": "proud",
+     "pose": "hold",
+     "prop": "money",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "$1M",
+     "color": "#ffd21f",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "front",
+     "expr": "sad",
+     "pose": "hold",
+     "prop": "money"
+    }
+   },
+   "stickers": [
+    {
+     "text": "$3",
+     "color": "#ffffff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "wide",
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "me": {
+     "at": "front",
+     "expr": "sad",
+     "pose": "idle",
+     "prop": ""
+    }
+   },
+   "fx": [
+    "sparkle"
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "low",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "board",
+     "expr": "suspicious",
+     "pose": "hold",
+     "prop": "gift"
+    }
+   },
+   "board": "MYSTERY|BOX"
+  },
+  {
+   "line": 7,
+   "cam": "close",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "board",
+     "expr": "bored",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "???",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "wide",
+   "crowd": {
+    "mood": "laugh"
+   },
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "front",
+     "expr": "proud",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "$3",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "medium",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "l",
+     "expr": "grin",
+     "pose": "fall"
+    }
+   },
+   "crowd": {
+    "mood": "laugh"
+   },
+   "stickers": [
+    {
+     "text": "HAHA",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "push",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "front",
+     "expr": "awe",
+     "pose": "hold",
+     "prop": "gift"
+    }
+   },
+   "fx": [
+    "slowpush"
+   ],
+   "props": [
+    {
+     "name": "clock",
+     "at": "far_r"
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "w": 8,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "front",
+     "expr": "awe",
+     "pose": "arms_up",
+     "aura": "white",
+     "grow": true
+    }
+   },
+   "fx": [
+    "flash",
+    "zoom",
+    "freeze",
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "STOP",
+     "color": "#ffffff",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "drone",
+   "crowd": {
+    "mood": "frozen"
+   },
+   "fx": [
+    "freeze"
+   ],
+   "stickers": [
+    {
+     "text": "FROZEN",
+     "color": "#5fe0ff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "grin",
+     "pose": "sneak"
+    }
+   },
+   "fx": [
+    "freeze"
+   ],
+   "stickers": [
+    {
+     "text": "TIE",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "wide",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "l",
+     "expr": "dizzy",
+     "pose": "fall"
+    }
+   },
+   "fx": [
+    "shake"
+   ],
+   "crowd": {
+    "mood": "laugh"
+   },
+   "stickers": [
+    {
+     "text": "SPLAT",
+     "color": "#ff5a4a",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "front",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true,
+     "aura": "white"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ]
+  }
+ ]
+}

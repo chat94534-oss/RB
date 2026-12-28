@@ -1,0 +1,387 @@
+{
+ "id": "rbc-brag-grow",
+ "format": "rule",
+ "title": "In {TOWN}, You Grow An Inch Every Time You Brag 📏",
+ "description": "In {TOWN}, bragging makes you taller. The bully is taller than the town hall.",
+ "tags": [
+  "town rules",
+  "animation",
+  "story",
+  "funny",
+  "what would you do"
+ ],
+ "keys": [
+  "brag",
+  "inch",
+  "taller",
+  "bully",
+  "shrink"
+ ],
+ "lines": [
+  "In {TOWN}, you grow one inch taller every time you brag.",
+  "So the most annoying people are the tallest.",
+  "The bully is taller than the town hall.",
+  "He has to duck under clouds.",
+  "My sister bragged about one test and couldn't fit through the front door.",
+  "Except me. I never brag, so I'm the shortest kid in school.",
+  "Then the bully got stuck.",
+  "He bragged so much he couldn't bend down to tie his shoes.",
+  "He tripped and landed across the whole square.",
+  "Firefighters. Ladders. Nobody could lift him.",
+  "Then I walked up to him and whispered something.",
+  "You're not that great, and you never were.",
+  "He shrank three feet.",
+  "So I kept going. Every true thing made him smaller.",
+  "Now he's my height. And he says thanks every day.",
+  "So how tall would you be by now?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "square",
+   "cam": "wide",
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "crossed",
+     "scale": 3
+    },
+    "me": {
+     "at": "l",
+     "expr": "nervous",
+     "pose": "idle",
+     "scale": 0.8
+    }
+   },
+   "crowd": {
+    "mood": "watch"
+   }
+  },
+  {
+   "line": 0,
+   "w": 7,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "suspicious",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "+1 INCH",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "low",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "fx": [
+    "slowpush"
+   ],
+   "stickers": [
+    {
+     "text": "TALLEST",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "crane",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "hall",
+     "expr": "smug",
+     "pose": "arms_up",
+     "scale": 4,
+     "grow": true
+    }
+   },
+   "fx": [
+    "zoom"
+   ],
+   "stickers": [
+    {
+     "text": "HALL",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "medium",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "hall",
+     "expr": "dizzy",
+     "pose": "shrug"
+    }
+   },
+   "fx": [
+    "rain"
+   ]
+  },
+  {
+   "line": 4,
+   "set": "home",
+   "cam": "medium",
+   "on": "sis",
+   "acts": {
+    "sis": {
+     "at": "door",
+     "expr": "shocked",
+     "pose": "scared",
+     "scale": 2
+    }
+   },
+   "stickers": [
+    {
+     "text": "STUCK",
+     "color": "#ff5a4a",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "set": "school",
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "desk3",
+     "expr": "proud",
+     "pose": "sit",
+     "scale": 0.8
+    }
+   },
+   "stickers": [
+    {
+     "text": "SHORTEST",
+     "color": "#ffffff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "set": "square",
+   "cam": "wide",
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "scared",
+     "scale": 4
+    }
+   },
+   "crowd": {
+    "mood": "shocked"
+   },
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "close",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "worried",
+     "pose": "shrug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SHOES",
+     "color": "#ffffff",
+     "w": 11
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "drone",
+   "fx": [
+    "shake"
+   ],
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "dizzy",
+     "pose": "fall"
+    }
+   },
+   "crowd": {
+    "mood": "shocked"
+   },
+   "stickers": [
+    {
+     "text": "THUD",
+     "color": "#ff5a4a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "wide",
+   "on": "cop",
+   "acts": {
+    "cop": {
+     "at": "l",
+     "expr": "worried",
+     "pose": "hold",
+     "prop": "shovel"
+    }
+   },
+   "crowd": {
+    "mood": "watch"
+   }
+  },
+  {
+   "line": 10,
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "walk"
+    }
+   },
+   "fx": [
+    "slowpush"
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "TRUTH",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "medium",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "sit",
+     "scale": 3,
+     "grow": true
+    }
+   },
+   "fx": [
+    "zoom"
+   ],
+   "stickers": [
+    {
+     "text": "-3 FT",
+     "color": "#ff5a4a",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "two",
+   "on": "me",
+   "with": "bully",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "proud",
+     "pose": "point",
+     "talk": true
+    },
+    "bully": {
+     "at": "r",
+     "expr": "sad",
+     "pose": "sit",
+     "scale": 1.5,
+     "grow": true
+    }
+   },
+   "fx": [
+    "sparkle"
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "two",
+   "on": "bully",
+   "with": "me",
+   "acts": {
+    "bully": {
+     "at": "r",
+     "expr": "smile",
+     "pose": "wave",
+     "scale": 1
+    },
+    "me": {
+     "at": "l",
+     "expr": "smile",
+     "pose": "wave",
+     "scale": 1
+    }
+   },
+   "stickers": [
+    {
+     "text": "THANKS",
+     "color": "#ffd21f",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

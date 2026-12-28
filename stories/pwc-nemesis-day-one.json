@@ -1,0 +1,389 @@
+{
+ "id": "pwc-nemesis-day-one",
+ "format": "powers",
+ "title": "In {TOWN}, You Get An Arch-Nemesis On Your First Day 😠",
+ "description": "In {TOWN}, the academy assigns every hero an arch-nemesis. Mine was the last person I expected.",
+ "tags": [
+  "superpower",
+  "fantasy",
+  "aura",
+  "hero academy",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "nemesis",
+  "first",
+  "day",
+  "pip",
+  "board"
+ ],
+ "lines": [
+  "In {TOWN}, every hero gets an arch-nemesis on their first day at the academy.",
+  "The neon board picks, and nobody can change it.",
+  "Some kids get rivals from across town, or from the other side of the classroom.",
+  "My sister got the baker's son. They still fight over cupcakes.",
+  "I hoped for the bully. Easy to hate.",
+  "The board flashed, and the whole hall went quiet.",
+  "My nemesis was Pip.",
+  "My best friend since we were babies.",
+  "Pip turned purple. Not his aura. His face.",
+  "From then on, we had to battle every Friday.",
+  "So I lost on purpose. So did he.",
+  "Twenty battles. Twenty draws.",
+  "The teacher was furious.",
+  "Then the board flashed again, with a message nobody had ever seen.",
+  "Nemesis cancelled. Partners chosen.",
+  "Would you fight your best friend, or lose on purpose?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "academy",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "idle"
+    },
+    "pip": {
+     "at": "l",
+     "expr": "smile",
+     "pose": "idle"
+    }
+   },
+   "crowd": {
+    "mood": "watch"
+   },
+   "fx": [
+    "embers"
+   ],
+   "board": "NEMESIS|DAY ONE"
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "suspicious",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NEMESIS",
+     "color": "#ff5a4a",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "low",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "neutral",
+     "pose": "point"
+    }
+   },
+   "board": "THE BOARD|PICKS",
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "wide",
+   "crowd": {
+    "mood": "watch"
+   },
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "two",
+   "on": "sis",
+   "with": "baker",
+   "acts": {
+    "sis": {
+     "at": "l",
+     "expr": "angry",
+     "pose": "fist",
+     "prop": "cake"
+    },
+    "baker": {
+     "at": "r",
+     "expr": "angry",
+     "pose": "crossed"
+    }
+   },
+   "stickers": [
+    {
+     "text": "CUPCAKES",
+     "color": "#ff7ab8",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "close",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "r",
+     "expr": "smug",
+     "pose": "crossed"
+    }
+   },
+   "stickers": [
+    {
+     "text": "EASY",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "drone",
+   "crowd": {
+    "mood": "frozen"
+   },
+   "fx": [
+    "flash",
+    "redalert"
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "push",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "fx": [
+    "zoom",
+    "redalert"
+   ],
+   "board": "NEMESIS|PIP",
+   "stickers": [
+    {
+     "text": "PIP",
+     "color": "#ff5a4a",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "two",
+   "on": "me",
+   "with": "pip",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "cry",
+     "pose": "idle"
+    },
+    "pip": {
+     "at": "l",
+     "expr": "cry",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 8,
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "idle",
+     "aura": "purple"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "PURPLE",
+     "color": "#c070ff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "two",
+   "on": "me",
+   "with": "pip",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "worried",
+     "pose": "fist"
+    },
+    "pip": {
+     "at": "l",
+     "expr": "worried",
+     "pose": "fist"
+    }
+   },
+   "stickers": [
+    {
+     "text": "FRIDAY",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "dizzy",
+     "pose": "fall"
+    }
+   },
+   "fx": [
+    "shake"
+   ],
+   "stickers": [
+    {
+     "text": "OOPS",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "w": 4,
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "dizzy",
+     "pose": "fall"
+    }
+   },
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "wide",
+   "board": "DRAWS|20",
+   "crowd": {
+    "mood": "laugh"
+   }
+  },
+  {
+   "line": 12,
+   "cam": "close",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "board",
+     "expr": "angry",
+     "pose": "crossed"
+    }
+   },
+   "fx": [
+    "redalert"
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "flash",
+    "zoom",
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "board": "PARTNERS"
+  },
+  {
+   "line": 14,
+   "cam": "two",
+   "on": "me",
+   "with": "pip",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "power",
+     "aura": "gold"
+    },
+    "pip": {
+     "at": "l",
+     "expr": "proud",
+     "pose": "power",
+     "aura": "blue"
+    }
+   },
+   "fx": [
+    "sparkle",
+    "embers"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "stickers": [
+    {
+     "text": "PARTNERS",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "fx": [
+    "sparkle"
+   ]
+  }
+ ]
+}

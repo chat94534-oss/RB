@@ -1,0 +1,367 @@
+{
+ "id": "rbc-sci-quicksand",
+ "format": "science",
+ "title": "What Happens If You Fall Into Quicksand? 🏜️",
+ "description": "Can quicksand really swallow you? Why you float, why pulling out is so hard, and how to escape.",
+ "tags": [
+  "science",
+  "facts",
+  "animation",
+  "what happens if",
+  "body",
+  "quicksand",
+  "survival"
+ ],
+ "keys": [
+  "quicksand",
+  "sink",
+  "float",
+  "car",
+  "slowly"
+ ],
+ "lines": [
+  "What happens if you fall into quicksand?",
+  "In movies, it swallows people whole, hat and all.",
+  "In real life, you can't sink all the way under.",
+  "Quicksand is about twice as dense as your body, so you float.",
+  "Most people only sink to their waist.",
+  "The real danger is getting your legs back out.",
+  "When you struggle, the sand packs tight around your legs.",
+  "Pulling one foot out fast takes about as much force as lifting a car.",
+  "So never yank your leg straight up.",
+  "Wiggle your legs slowly to let water back in.",
+  "Lean back and spread your arms, like floating in a pool.",
+  "Then inch your way to solid ground.",
+  "Back in {TOWN}, Pip says he'd just jump out.",
+  "Then he got stuck in the sandbox.",
+  "So would you remember to stay calm?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "park",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "pond",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "watch"
+   },
+   "stickers": [
+    {
+     "text": "QUICKSAND",
+     "color": "#ff9f1c",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 5,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "pond",
+     "expr": "worried",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "???",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "bench",
+     "expr": "shocked",
+     "pose": "hold",
+     "prop": "phone"
+    }
+   },
+   "stickers": [
+    {
+     "text": "MOVIES",
+     "color": "#ffffff",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "pond",
+     "expr": "suspicious",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NOPE",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "medium",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "c",
+     "expr": "neutral",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "x2",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "pond",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "WAIST",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "pond",
+     "expr": "worried",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "redalert"
+   ],
+   "stickers": [
+    {
+     "text": "DANGER",
+     "color": "#ff5a4a",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "pond",
+     "expr": "angry",
+     "pose": "fist"
+    }
+   },
+   "fx": [
+    "shake"
+   ],
+   "stickers": [
+    {
+     "text": "STUCK",
+     "color": "#ff5a4a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "pond",
+     "expr": "shocked",
+     "pose": "arms_up"
+    }
+   },
+   "props": [
+    {
+     "name": "sign:A CAR",
+     "at": "r",
+     "scale": 1.5
+    }
+   ],
+   "fx": [
+    "zoom"
+   ],
+   "stickers": [
+    {
+     "text": "CAR",
+     "color": "#ffd21f",
+     "w": 13
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "pond",
+     "expr": "worried",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "NEVER",
+     "color": "#ff5a4a",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "pond",
+     "expr": "suspicious",
+     "pose": "shiver"
+    }
+   },
+   "fx": [
+    "slowpush"
+   ],
+   "stickers": [
+    {
+     "text": "SLOWLY",
+     "color": "#4ade80",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "top",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "pond",
+     "expr": "smile",
+     "pose": "sit"
+    }
+   },
+   "fx": [
+    "slowpush"
+   ],
+   "stickers": [
+    {
+     "text": "FLOAT",
+     "color": "#5fe0ff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "walk"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SAFE",
+     "color": "#4ade80",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "bench",
+     "expr": "smug",
+     "pose": "crossed",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "slide",
+     "expr": "dizzy",
+     "pose": "fall"
+    }
+   },
+   "fx": [
+    "shake"
+   ],
+   "stickers": [
+    {
+     "text": "STUCK",
+     "color": "#ff5a4a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,411 @@
+{
+ "id": "rbc-size-biggest-mouth",
+ "format": "size",
+ "title": "Whose Mouth Is The Biggest, Next To You? 👄",
+ "description": "From a lion's yawn to a blue whale's gulp: the biggest mouths in nature next to the people of {TOWN}.",
+ "tags": [
+  "size comparison",
+  "facts",
+  "animation",
+  "how big",
+  "science",
+  "animals"
+ ],
+ "keys": [
+  "lion",
+  "hippo",
+  "whale shark",
+  "blue whale",
+  "car"
+ ],
+ "lines": [
+  "Whose mouth is the biggest in nature, next to you?",
+  "Your mouth opens about five centimetres. Enough for a sandwich.",
+  "A lion can open its jaws about thirty centimetres.",
+  "Wide enough to fit my whole head.",
+  "A hippo can open its mouth more than a metre wide.",
+  "Pip could lie down in there.",
+  "A whale shark's mouth is about one and a half metres wide.",
+  "But it only eats tiny shrimp and plankton.",
+  "And the biggest gulp on Earth belongs to the blue whale.",
+  "One mouthful holds more water than its whole body weighs.",
+  "That's like swallowing a swimming pool.",
+  "In one bite, it can take in half a tonne of krill.",
+  "Back in {TOWN}, the baker says her mouth is bigger.",
+  "She ate a whole cake in one bite.",
+  "So whose mouth would you want?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "stage",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "idle"
+    }
+   },
+   "crowd": {
+    "mood": "hidden"
+   },
+   "fx": [
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "BIGGEST",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "???",
+     "color": "#ffffff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "smile",
+     "pose": "hold",
+     "prop": "burger"
+    }
+   },
+   "stickers": [
+    {
+     "text": "5 CM",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "nervous",
+     "pose": "scared"
+    }
+   },
+   "props": [
+    {
+     "name": "whale",
+     "at": "far_r",
+     "scale": 0.15
+    }
+   ],
+   "stickers": [
+    {
+     "text": "30 CM",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "stickers": [
+    {
+     "text": "MY HEAD",
+     "color": "#ff5a4a",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "awe",
+     "pose": "point"
+    }
+   },
+   "props": [
+    {
+     "name": "tub",
+     "at": "r",
+     "scale": 1.2
+    }
+   ],
+   "stickers": [
+    {
+     "text": "1 M+",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "two",
+   "on": "pip",
+   "with": "me",
+   "acts": {
+    "pip": {
+     "at": "r",
+     "expr": "dizzy",
+     "pose": "sit"
+    },
+    "me": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "point"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PIP",
+     "color": "#ffffff",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "awe",
+     "pose": "point"
+    }
+   },
+   "props": [
+    {
+     "name": "whale",
+     "at": "r",
+     "scale": 0.5
+    }
+   ],
+   "stickers": [
+    {
+     "text": "1.5 M",
+     "color": "#5fe0ff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "smile",
+     "pose": "shrug"
+    }
+   },
+   "props": [
+    {
+     "name": "fish",
+     "at": "c",
+     "scale": 0.3
+    }
+   ],
+   "stickers": [
+    {
+     "text": "SHRIMP",
+     "color": "#ff7ab8",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "awe",
+     "pose": "idle"
+    }
+   },
+   "props": [
+    {
+     "name": "whale",
+     "at": "c",
+     "scale": 1.2
+    }
+   ],
+   "fx": [
+    "slowpush"
+   ],
+   "stickers": [
+    {
+     "text": "BLUE WHALE",
+     "color": "#5fe0ff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "shocked",
+     "pose": "arms_up"
+    }
+   },
+   "props": [
+    {
+     "name": "whale",
+     "at": "c",
+     "scale": 1.2
+    }
+   ],
+   "fx": [
+    "zoom"
+   ],
+   "stickers": [
+    {
+     "text": "GULP",
+     "color": "#ffd21f",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "dizzy",
+     "pose": "point"
+    }
+   },
+   "props": [
+    {
+     "name": "tub",
+     "at": "l",
+     "scale": 2
+    }
+   ],
+   "stickers": [
+    {
+     "text": "POOL",
+     "color": "#5fe0ff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "far_l",
+     "expr": "awe",
+     "pose": "point"
+    }
+   },
+   "props": [
+    {
+     "name": "whale",
+     "at": "c",
+     "scale": 1.2
+    }
+   ],
+   "stickers": [
+    {
+     "text": "0.5 T",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "set": "square",
+   "cam": "medium",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "at": "bakery",
+     "expr": "smug",
+     "pose": "crossed",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "at": "bakery",
+     "expr": "grin",
+     "pose": "hold",
+     "prop": "cake"
+    }
+   },
+   "fx": [
+    "shake"
+   ],
+   "stickers": [
+    {
+     "text": "1 BITE",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

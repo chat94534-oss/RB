@@ -1,0 +1,470 @@
+{
+ "id": "pwc-borrow-1",
+ "format": "powers",
+ "series": "pwc-borrow",
+ "part": 1,
+ "title": "In {TOWN}, You Can Borrow Any Power Until Midnight (Part 1) 🕛",
+ "description": "Part 1 of 3. In {TOWN} you can borrow anyone's power, but it has to go back by midnight. I forgot one.",
+ "tags": [
+  "story series",
+  "superpower",
+  "fantasy",
+  "aura",
+  "animation",
+  "town rules",
+  "part 1"
+ ],
+ "keys": [
+  "borrow",
+  "midnight",
+  "fire",
+  "ice",
+  "frozen"
+ ],
+ "lines": [
+  "In {TOWN}, you can borrow anyone's power, but you have to give it back by midnight.",
+  "Everyone at the academy has a power. Except me.",
+  "So every morning, I borrow one.",
+  "Monday, I borrowed the bully's fire and cooked a pizza with my bare hands.",
+  "Tuesday, I borrowed my sister's speed and beat the school bus.",
+  "Every night at midnight, I gave them back. Right on time.",
+  "Then on Friday, Pip lent me his ice.",
+  "It was the strongest power I ever held.",
+  "I froze the fountain solid and skated across it.",
+  "The whole town cheered my name.",
+  "I felt like a real hero for the first time.",
+  "So I forgot to look at the clock.",
+  "At midnight, I was still holding Pip's ice.",
+  "Across town, Pip's aura went dark.",
+  "His mom screamed.",
+  "Pip was frozen solid, and nobody in {TOWN} knew how to thaw him."
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "academy",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "point"
+    },
+    "pip": {
+     "at": "l",
+     "expr": "smile",
+     "pose": "idle"
+    }
+   },
+   "crowd": {
+    "mood": "watch"
+   },
+   "fx": [
+    "embers"
+   ],
+   "board": "BORROW A POWER|RETURN BY|MIDNIGHT"
+  },
+  {
+   "line": 0,
+   "w": 10,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "12:00",
+     "color": "#ffd21f",
+     "w": 14
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sad",
+     "pose": "shrug",
+     "aura": ""
+    }
+   },
+   "crowd": {
+    "mood": "idle"
+   },
+   "stickers": [
+    {
+     "text": "NONE",
+     "color": "#ffffff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "two",
+   "on": "me",
+   "with": "pip",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "grin",
+     "pose": "point",
+     "talk": true
+    },
+    "pip": {
+     "at": "r",
+     "expr": "smile",
+     "pose": "idle"
+    }
+   }
+  },
+  {
+   "line": 3,
+   "set": "home",
+   "cam": "medium",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "kitchen",
+     "expr": "angry",
+     "pose": "crossed",
+     "aura": "red"
+    }
+   },
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "line": 3,
+   "w": 7,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "kitchen",
+     "expr": "grin",
+     "pose": "hold",
+     "prop": "pizza",
+     "aura": "red"
+    }
+   },
+   "fx": [
+    "embers"
+   ],
+   "stickers": [
+    {
+     "text": "FIRE",
+     "color": "#ff5a4a",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "street",
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "road",
+     "expr": "proud",
+     "pose": "run",
+     "prop": "",
+     "aura": "green"
+    }
+   },
+   "fx": [
+    "slowpush"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "stickers": [
+    {
+     "text": "SPEED",
+     "color": "#4ade80",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "set": "home",
+   "cam": "push",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "couch",
+     "expr": "sleepy",
+     "pose": "sit",
+     "aura": ""
+    }
+   },
+   "fx": [
+    "night"
+   ],
+   "props": [
+    {
+     "name": "clock",
+     "at": "tv"
+    }
+   ],
+   "stickers": [
+    {
+     "text": "12:00",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "set": "academy",
+   "cam": "two",
+   "on": "pip",
+   "with": "me",
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "smile",
+     "pose": "power",
+     "aura": "blue"
+    },
+    "me": {
+     "at": "r",
+     "expr": "awe",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "ICE",
+     "color": "#5fe0ff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "power",
+     "aura": "blue",
+     "grow": true
+    }
+   },
+   "fx": [
+    "flash",
+    "zoom",
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "hidden"
+   }
+  },
+  {
+   "line": 8,
+   "set": "square",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "fountain",
+     "expr": "grin",
+     "pose": "arms_up"
+    }
+   },
+   "fx": [
+    "snow",
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "stickers": [
+    {
+     "text": "FROZEN",
+     "color": "#5fe0ff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "w": 6,
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "fountain",
+     "expr": "proud",
+     "pose": "spin"
+    }
+   },
+   "fx": [
+    "snow"
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "drone",
+   "crowd": {
+    "mood": "cheer"
+   },
+   "fx": [
+    "confetti",
+    "snow"
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "power",
+     "aura": "blue"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "HERO",
+     "color": "#ffd21f",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "dance"
+    }
+   },
+   "props": [
+    {
+     "name": "clock",
+     "at": "far_r"
+    }
+   ],
+   "crowd": {
+    "mood": "cheer"
+   }
+  },
+  {
+   "line": 12,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "fx": [
+    "night",
+    "redalert"
+   ],
+   "stickers": [
+    {
+     "text": "12:00",
+     "color": "#ff5a4a",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "set": "street",
+   "cam": "wide",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "road",
+     "expr": "worried",
+     "pose": "shiver",
+     "aura": ""
+    }
+   },
+   "fx": [
+    "night",
+    "snow",
+    "slowpush"
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "close",
+   "on": "mom",
+   "acts": {
+    "mom": {
+     "at": "road",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "fx": [
+    "night",
+    "shake"
+   ],
+   "stickers": [
+    {
+     "text": "NO!",
+     "color": "#ff5a4a",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "road",
+     "expr": "shocked",
+     "pose": "scared",
+     "aura": "blue"
+    }
+   },
+   "fx": [
+    "night",
+    "snow",
+    "redalert",
+    "zoom"
+   ],
+   "stickers": [
+    {
+     "text": "PART 2",
+     "color": "#ffd21f",
+     "w": 12
+    }
+   ]
+  }
+ ]
+}

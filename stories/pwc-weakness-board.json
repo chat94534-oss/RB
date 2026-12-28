@@ -1,0 +1,399 @@
+{
+ "id": "pwc-weakness-board",
+ "format": "powers",
+ "title": "In {TOWN}, The Academy Shows Everyone's Weakness 🎯",
+ "description": "In {TOWN}, the neon board shows every hero's weakness. Mine was the one word nobody expected.",
+ "tags": [
+  "superpower",
+  "fantasy",
+  "aura",
+  "hero academy",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "weakness",
+  "board",
+  "kindness",
+  "villain",
+  "bully"
+ ],
+ "lines": [
+  "In {TOWN}, the academy board shows every hero's secret weakness.",
+  "So everyone knows how to beat you.",
+  "The bully's weakness is spiders. Everyone keeps one in their pocket.",
+  "Pip's weakness is pizza. He'll stop a fight for a slice.",
+  "Mine flashed up on the first day: kindness.",
+  "Everyone laughed. What weakness is kindness?",
+  "If anybody is nice to me, my power switches off.",
+  "So people were nice to me constantly.",
+  "The bully even held doors for me to watch me fail.",
+  "Then a real villain attacked the academy.",
+  "He was huge, purple, and nobody could hurt him.",
+  "I stepped forward. He smiled, and told me I was brave.",
+  "My power went out. He laughed.",
+  "But the bully shouted the meanest thing he could think of at me.",
+  "My power came back ten times stronger, and the villain flew out the window.",
+  "Would you rather have a weakness everyone knows, or none at all?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "academy",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "idle"
+    },
+    "pip": {
+     "at": "l",
+     "expr": "neutral",
+     "pose": "idle"
+    }
+   },
+   "crowd": {
+    "mood": "watch"
+   },
+   "fx": [
+    "embers"
+   ],
+   "board": "WEAKNESSES"
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "suspicious",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "WEAKNESS",
+     "color": "#ff5a4a",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "drone",
+   "crowd": {
+    "mood": "watch"
+   },
+   "fx": [
+    "embers"
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "r",
+     "expr": "worried",
+     "pose": "shiver"
+    }
+   },
+   "board": "BULLY:|SPIDERS",
+   "stickers": [
+    {
+     "text": "SPIDERS",
+     "color": "#ff5a4a",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "l",
+     "expr": "love",
+     "pose": "hold",
+     "prop": "pizza"
+    }
+   },
+   "board": "PIP:|PIZZA",
+   "stickers": [
+    {
+     "text": "PIZZA",
+     "color": "#ff9f1c",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "push",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "zoom",
+    "redalert"
+   ],
+   "board": "ME:|KINDNESS",
+   "stickers": [
+    {
+     "text": "KINDNESS",
+     "color": "#ff7ab8",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "wide",
+   "crowd": {
+    "mood": "laugh"
+   }
+  },
+  {
+   "line": 6,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "worried",
+     "pose": "power",
+     "aura": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "OFF",
+     "color": "#ffffff",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "wide",
+   "crowd": {
+    "mood": "cheer"
+   },
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "dizzy",
+     "pose": "shrug"
+    }
+   },
+   "fx": [
+    "hearts"
+   ]
+  },
+  {
+   "line": 8,
+   "set": "school",
+   "cam": "medium",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "door",
+     "expr": "grin",
+     "pose": "bow"
+    },
+    "me": {
+     "at": "l",
+     "expr": "bored",
+     "pose": "walk"
+    }
+   },
+   "stickers": [
+    {
+     "text": "HOLD DOOR",
+     "color": "#ffd21f",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "set": "academy",
+   "cam": "wide",
+   "fx": [
+    "redalert",
+    "shake"
+   ],
+   "crowd": {
+    "mood": "scared"
+   },
+   "stickers": [
+    {
+     "text": "VILLAIN",
+     "color": "#ff5a4a",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "low",
+   "on": "king",
+   "acts": {
+    "king": {
+     "at": "back",
+     "expr": "angry",
+     "pose": "fist",
+     "aura": "purple",
+     "scale": 1.8
+    }
+   },
+   "fx": [
+    "embers",
+    "redalert"
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "two",
+   "on": "king",
+   "with": "me",
+   "acts": {
+    "king": {
+     "at": "back",
+     "expr": "smile",
+     "talk": true
+    },
+    "me": {
+     "at": "c",
+     "expr": "worried",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "BRAVE",
+     "color": "#ff7ab8",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "idle",
+     "aura": ""
+    }
+   },
+   "fx": [
+    "flash"
+   ],
+   "crowd": {
+    "mood": "laugh"
+   },
+   "stickers": [
+    {
+     "text": "OFF",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "medium",
+   "on": "bully",
+   "acts": {
+    "bully": {
+     "at": "l",
+     "expr": "angry",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "fx": [
+    "shake"
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "fist",
+     "aura": "gold",
+     "scale": 1.5,
+     "grow": true
+    }
+   },
+   "fx": [
+    "flash",
+    "zoom",
+    "shake",
+    "embers"
+   ],
+   "stickers": [
+    {
+     "text": "10x",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "w": 9,
+   "cam": "wide",
+   "on": "king",
+   "acts": {
+    "king": {
+     "at": "back",
+     "expr": "dizzy",
+     "pose": "fall",
+     "scale": 1
+    }
+   },
+   "fx": [
+    "shake"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   }
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true,
+     "aura": "gold",
+     "scale": 1
+    }
+   },
+   "fx": [
+    "sparkle"
+   ]
+  }
+ ]
+}

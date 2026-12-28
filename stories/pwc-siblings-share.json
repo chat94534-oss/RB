@@ -1,0 +1,427 @@
+{
+ "id": "pwc-siblings-share",
+ "format": "powers",
+ "title": "In {TOWN}, Siblings Have To Share One Power 👫",
+ "description": "In {TOWN}, brothers and sisters share a single power, and only one can hold it at a time.",
+ "tags": [
+  "superpower",
+  "fantasy",
+  "aura",
+  "hero academy",
+  "animation",
+  "town rules"
+ ],
+ "keys": [
+  "share",
+  "flight",
+  "sister",
+  "both",
+  "hands"
+ ],
+ "lines": [
+  "In {TOWN}, brothers and sisters have to share one power.",
+  "Only one of you can use it at a time.",
+  "So every family in town has a schedule on the fridge.",
+  "My sister and I share flight.",
+  "She gets Monday to Wednesday. I get Thursday to Saturday.",
+  "Sunday, we fight over it.",
+  "She once flew to the mall on my Thursday. I walked.",
+  "I flew to the beach on her birthday. She hasn't forgiven me.",
+  "Then on Sunday, the treehouse broke while Pip was in it.",
+  "It was falling, and he was hanging by one hand.",
+  "My sister and I grabbed for the power at the same time.",
+  "Neither of us let go.",
+  "So we held hands, and we both lifted off.",
+  "Together, we were twice as fast. We caught Pip in midair.",
+  "Now our fridge schedule just says: together.",
+  "So would you share a power with your sibling?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "home",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "smug",
+     "pose": "crossed"
+    },
+    "sis": {
+     "at": "r",
+     "expr": "angry",
+     "pose": "crossed"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ]
+  },
+  {
+   "line": 0,
+   "w": 6,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "suspicious",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SHARE",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "two",
+   "on": "me",
+   "with": "sis",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "angry",
+     "pose": "point",
+     "talk": true
+    },
+    "sis": {
+     "at": "r",
+     "expr": "angry",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "ONE",
+     "color": "#ffffff",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "mom",
+   "acts": {
+    "mom": {
+     "at": "kitchen",
+     "expr": "neutral",
+     "pose": "point",
+     "prop": "clipboard"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SCHEDULE",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "low",
+   "on": "sis",
+   "acts": {
+    "sis": {
+     "at": "r",
+     "expr": "proud",
+     "pose": "float",
+     "aura": "pink"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "FLY",
+     "color": "#ff7ab8",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "bored",
+     "pose": "point",
+     "prop": "clipboard",
+     "talk": true
+    }
+   }
+  },
+  {
+   "line": 5,
+   "cam": "two",
+   "on": "me",
+   "with": "sis",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "angry",
+     "pose": "fist",
+     "prop": ""
+    },
+    "sis": {
+     "at": "r",
+     "expr": "angry",
+     "pose": "fist"
+    }
+   },
+   "fx": [
+    "shake"
+   ],
+   "stickers": [
+    {
+     "text": "SUNDAY",
+     "color": "#ff5a4a",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "set": "street",
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "road",
+     "expr": "sad",
+     "pose": "walk"
+    }
+   },
+   "stickers": [
+    {
+     "text": "WALKING",
+     "color": "#ffffff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "set": "park",
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "grin",
+     "pose": "float",
+     "aura": "green"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ]
+  },
+  {
+   "line": 7,
+   "w": 7,
+   "cam": "close",
+   "on": "sis",
+   "acts": {
+    "sis": {
+     "at": "l",
+     "expr": "angry",
+     "pose": "crossed",
+     "aura": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "GRR",
+     "color": "#ff5a4a",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "wide",
+   "fx": [
+    "shake"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "props": [
+    {
+     "name": "tree",
+     "at": "back"
+    }
+   ],
+   "stickers": [
+    {
+     "text": "CRACK",
+     "color": "#ff5a4a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "low",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "back",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "fx": [
+    "shake",
+    "redalert"
+   ],
+   "stickers": [
+    {
+     "text": "HELP",
+     "color": "#ff5a4a",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "two",
+   "on": "me",
+   "with": "sis",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "worried",
+     "pose": "power"
+    },
+    "sis": {
+     "at": "r",
+     "expr": "worried",
+     "pose": "power"
+    }
+   },
+   "fx": [
+    "flash"
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "close",
+   "on": "sis",
+   "acts": {
+    "sis": {
+     "at": "r",
+     "expr": "angry",
+     "pose": "fist"
+    }
+   },
+   "stickers": [
+    {
+     "text": "MINE",
+     "color": "#ffffff",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "float",
+     "aura": "gold",
+     "grow": true
+    }
+   },
+   "fx": [
+    "flash",
+    "zoom",
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "BOTH",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "wide",
+   "acts": {
+    "pip": {
+     "at": "c",
+     "expr": "dizzy",
+     "pose": "hug"
+    },
+    "sis": {
+     "at": "r",
+     "expr": "proud",
+     "pose": "float",
+     "aura": "gold"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   },
+   "stickers": [
+    {
+     "text": "CAUGHT",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "set": "home",
+   "cam": "medium",
+   "on": "mom",
+   "acts": {
+    "mom": {
+     "at": "kitchen",
+     "expr": "smile",
+     "pose": "hold",
+     "prop": "sign:TOGETHER"
+    }
+   },
+   "fx": [
+    "hearts"
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "fx": [
+    "sparkle"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,386 @@
+{
+ "id": "rbc-sci-hold-breath",
+ "format": "science",
+ "title": "What Happens If You Hold Your Breath Too Long? 😮",
+ "description": "Why you can't hold your breath until you pass out on purpose, and the world record that lasted over 24 minutes.",
+ "tags": [
+  "science",
+  "facts",
+  "animation",
+  "what happens if",
+  "body"
+ ],
+ "keys": [
+  "breath",
+  "carbon",
+  "faint",
+  "record",
+  "24"
+ ],
+ "lines": [
+  "What happens if you hold your breath too long?",
+  "First, your chest starts to burn.",
+  "That's not because you're out of oxygen. It's carbon dioxide building up.",
+  "Your body uses it like an alarm.",
+  "After a minute or two, your muscles start to twitch.",
+  "If you keep going, you faint.",
+  "And the moment you faint, your body takes over and breathes for you.",
+  "So on land, you can't hold your breath until you hurt yourself on purpose.",
+  "Never try it in water, though. There, breathing in is dangerous.",
+  "Free divers train for years to stay calm.",
+  "The record without extra oxygen is over eleven minutes.",
+  "With pure oxygen first, one man held his breath for over twenty-four minutes.",
+  "Back in {TOWN}, Pip held his for nine seconds.",
+  "Then he sneezed.",
+  "So how long can you hold yours?"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "home",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "nervous",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "slowpush"
+   ],
+   "stickers": [
+    {
+     "text": "BREATH",
+     "color": "#5fe0ff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 0,
+   "w": 5,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "???",
+     "color": "#ffffff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "worried",
+     "pose": "hold"
+    }
+   },
+   "fx": [
+    "redalert"
+   ],
+   "stickers": [
+    {
+     "text": "BURN",
+     "color": "#ff5a4a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "medium",
+   "on": "teacher",
+   "acts": {
+    "teacher": {
+     "at": "c",
+     "expr": "neutral",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "stickers": [
+    {
+     "text": "CO2",
+     "color": "#ffd21f",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "redalert"
+   ],
+   "stickers": [
+    {
+     "text": "ALARM",
+     "color": "#ff5a4a",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "dizzy",
+     "pose": "shiver"
+    }
+   },
+   "fx": [
+    "shake"
+   ],
+   "stickers": [
+    {
+     "text": "TWITCH",
+     "color": "#ffffff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "dizzy",
+     "pose": "fall"
+    }
+   },
+   "fx": [
+    "slowpush"
+   ],
+   "stickers": [
+    {
+     "text": "FAINT",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "sleepy",
+     "pose": "sit"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "AUTO",
+     "color": "#4ade80",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "SAFE",
+     "color": "#4ade80",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "set": "park",
+   "cam": "wide",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "pond",
+     "expr": "worried",
+     "pose": "point"
+    }
+   },
+   "fx": [
+    "redalert"
+   ],
+   "stickers": [
+    {
+     "text": "NEVER",
+     "color": "#ff5a4a",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "set": "stage",
+   "cam": "medium",
+   "on": "dad",
+   "acts": {
+    "dad": {
+     "at": "c",
+     "expr": "neutral",
+     "pose": "sit",
+     "prop": "clock"
+    }
+   },
+   "fx": [
+    "slowpush"
+   ],
+   "stickers": [
+    {
+     "text": "CALM",
+     "color": "#5fe0ff",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "point"
+    }
+   },
+   "props": [
+    {
+     "name": "sign:11 MIN",
+     "at": "r",
+     "scale": 1.5
+    }
+   ],
+   "stickers": [
+    {
+     "text": "11+ MIN",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "arms_up"
+    }
+   },
+   "props": [
+    {
+     "name": "sign:24 MIN",
+     "at": "r",
+     "scale": 2
+    }
+   ],
+   "fx": [
+    "zoom"
+   ],
+   "stickers": [
+    {
+     "text": "24 MIN",
+     "color": "#ffd21f",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "set": "park",
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "bench",
+     "expr": "proud",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "9 SEC",
+     "color": "#ffffff",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "bench",
+     "expr": "dizzy",
+     "pose": "fall"
+    }
+   },
+   "fx": [
+    "shake"
+   ],
+   "stickers": [
+    {
+     "text": "ACHOO",
+     "color": "#ffd21f",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "wink",
+     "pose": "point",
+     "talk": true
+    }
+   }
+  }
+ ]
+}

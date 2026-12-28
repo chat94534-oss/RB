@@ -1,0 +1,413 @@
+{
+ "id": "rbc-lost-found-2",
+ "format": "rule",
+ "series": "rbc-lost-found",
+ "part": 2,
+ "title": "In {TOWN}, I'm The Thing That Gets Lost (Part 2) 📦",
+ "description": "Part 2 of 3. The lost and found gave me a tag with my own name. By nightfall, the town started forgetting me.",
+ "tags": [
+  "story series",
+  "town rules",
+  "animation",
+  "mystery",
+  "story",
+  "part 2"
+ ],
+ "keys": [
+  "forget",
+  "plate",
+  "midnight",
+  "pip",
+  "who"
+ ],
+ "lines": [
+  "In {TOWN}, the lost and found gave me a tag with my name, which means I'm the thing that gets lost.",
+  "So I stayed home. No school, no park, no doors.",
+  "If I didn't go anywhere, I couldn't get lost. Right?",
+  "At dinner, Mom set the table.",
+  "Four plates. There are five of us.",
+  "She looked right through me and asked Dad who I was.",
+  "My sister didn't remember sharing a room with me.",
+  "My photos on the fridge were blank.",
+  "I wasn't getting lost in town. I was getting lost from everyone's memory.",
+  "I ran to Pip's house.",
+  "He knew me. He still knew me.",
+  "So we made a plan to stay awake all night, talking about everything we'd ever done.",
+  "By eleven, he was yawning.",
+  "At midnight, Pip blinked, looked at me, and frowned.",
+  "Then he asked who I was."
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "home",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "worried",
+     "pose": "idle",
+     "prop": "sign:TAG"
+    }
+   },
+   "fx": [
+    "slowpush"
+   ]
+  },
+  {
+   "line": 0,
+   "w": 11,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "hold"
+    }
+   },
+   "stickers": [
+    {
+     "text": "LOST",
+     "color": "#ff5a4a",
+     "w": 17
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "couch",
+     "expr": "nervous",
+     "pose": "sit",
+     "prop": ""
+    }
+   },
+   "stickers": [
+    {
+     "text": "STAY",
+     "color": "#ffd21f",
+     "w": 2
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "couch",
+     "expr": "suspicious",
+     "pose": "sit"
+    }
+   },
+   "stickers": [
+    {
+     "text": "RIGHT?",
+     "color": "#ffffff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "wide",
+   "acts": {
+    "mom": {
+     "at": "table",
+     "expr": "smile",
+     "pose": "hold",
+     "prop": "pizza"
+    },
+    "dad": {
+     "at": "kitchen",
+     "expr": "neutral",
+     "pose": "idle"
+    },
+    "sis": {
+     "at": "table",
+     "expr": "neutral",
+     "pose": "sit"
+    }
+   }
+  },
+  {
+   "line": 4,
+   "cam": "close",
+   "on": "mom",
+   "acts": {
+    "mom": {
+     "at": "table",
+     "expr": "neutral",
+     "pose": "hold"
+    }
+   },
+   "props": [
+    {
+     "name": "pizza",
+     "at": "table"
+    }
+   ],
+   "stickers": [
+    {
+     "text": "4",
+     "color": "#ff5a4a",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "w": 2,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "table",
+     "expr": "worried",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "5",
+     "color": "#ffffff",
+     "w": 4
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "cam": "two",
+   "on": "mom",
+   "with": "dad",
+   "acts": {
+    "mom": {
+     "at": "table",
+     "expr": "suspicious",
+     "pose": "point",
+     "talk": true
+    },
+    "dad": {
+     "at": "kitchen",
+     "expr": "bored",
+     "pose": "shrug"
+    }
+   },
+   "stickers": [
+    {
+     "text": "WHO?",
+     "color": "#ff5a4a",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "cam": "medium",
+   "on": "sis",
+   "acts": {
+    "sis": {
+     "at": "table",
+     "expr": "suspicious",
+     "pose": "crossed"
+    }
+   }
+  },
+  {
+   "line": 7,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "kitchen",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "props": [
+    {
+     "name": "clipboard",
+     "at": "kitchen"
+    }
+   ],
+   "stickers": [
+    {
+     "text": "BLANK",
+     "color": "#ffffff",
+     "w": 6
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "cam": "push",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "cry",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "slowpush",
+    "redalert"
+   ],
+   "stickers": [
+    {
+     "text": "MEMORY",
+     "color": "#ff5a4a",
+     "w": 12
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "set": "street",
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "road",
+     "expr": "worried",
+     "pose": "run"
+    }
+   },
+   "fx": [
+    "night"
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "two",
+   "on": "pip",
+   "with": "me",
+   "acts": {
+    "pip": {
+     "at": "door",
+     "expr": "smile",
+     "pose": "hug"
+    },
+    "me": {
+     "at": "road",
+     "expr": "cry",
+     "pose": "hug"
+    }
+   },
+   "fx": [
+    "night"
+   ],
+   "stickers": [
+    {
+     "text": "KNOWS ME",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "set": "home",
+   "cam": "medium",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "couch",
+     "expr": "smile",
+     "pose": "sit",
+     "talk": true
+    },
+    "me": {
+     "at": "l",
+     "expr": "smile",
+     "pose": "sit"
+    }
+   },
+   "fx": [
+    "night"
+   ],
+   "props": [
+    {
+     "name": "lamp",
+     "at": "tv"
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "close",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "couch",
+     "expr": "sleepy",
+     "pose": "sit"
+    }
+   },
+   "fx": [
+    "night"
+   ],
+   "stickers": [
+    {
+     "text": "11:00",
+     "color": "#ffd21f",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "cam": "push",
+   "on": "pip",
+   "acts": {
+    "pip": {
+     "at": "couch",
+     "expr": "suspicious",
+     "pose": "sit"
+    }
+   },
+   "fx": [
+    "night",
+    "slowpush",
+    "redalert"
+   ],
+   "stickers": [
+    {
+     "text": "12:00",
+     "color": "#ff5a4a",
+     "w": 1
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "l",
+     "expr": "shocked",
+     "pose": "scared"
+    }
+   },
+   "fx": [
+    "night",
+    "redalert",
+    "zoom",
+    "shake"
+   ],
+   "stickers": [
+    {
+     "text": "PART 3",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  }
+ ]
+}

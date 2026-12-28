@@ -1,0 +1,440 @@
+{
+ "id": "pwc-borrow-2",
+ "format": "powers",
+ "series": "pwc-borrow",
+ "part": 2,
+ "title": "In {TOWN}, I Had To Borrow Every Power At Once (Part 2) 🕛",
+ "description": "Part 2 of 3. Pip froze because I kept his ice past midnight. Saving him meant borrowing the whole town's power.",
+ "tags": [
+  "story series",
+  "superpower",
+  "fantasy",
+  "aura",
+  "animation",
+  "town rules",
+  "part 2"
+ ],
+ "keys": [
+  "frozen",
+  "every",
+  "power",
+  "king",
+  "purple"
+ ],
+ "lines": [
+  "In {TOWN}, I kept Pip's power past midnight, and he froze solid.",
+  "The mayor said only one thing could thaw him.",
+  "Every power in {TOWN}, used at the same time.",
+  "Nobody's that strong. Except a borrower.",
+  "So I went door to door.",
+  "The baker lent me her heat. The cop lent me his lightning.",
+  "Grandma lent me her flying knitting needles.",
+  "Even the bully lent me his fire, and he said please.",
+  "Last, I knocked on the castle door.",
+  "The king hasn't lent anyone his power in fifty years.",
+  "He looked at Pip, then at me, and held out his hand.",
+  "Every color in {TOWN} poured into me at once.",
+  "Red, green, gold, blue. I lit up the whole square.",
+  "I pointed at Pip, and the ice started to crack.",
+  "But then my aura turned purple.",
+  "And I couldn't let go of a single power."
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "set": "square",
+   "cam": "wide",
+   "acts": {
+    "pip": {
+     "at": "fountain",
+     "expr": "shocked",
+     "pose": "shiver",
+     "tint": "#9fdcff"
+    },
+    "me": {
+     "at": "c",
+     "expr": "sad",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "snow",
+    "night"
+   ],
+   "crowd": {
+    "mood": "sleep"
+   }
+  },
+  {
+   "line": 0,
+   "w": 7,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "cry",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "snow"
+   ],
+   "stickers": [
+    {
+     "text": "FROZEN",
+     "color": "#5fe0ff",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 1,
+   "cam": "medium",
+   "on": "mayor",
+   "acts": {
+    "mayor": {
+     "at": "hall",
+     "expr": "suspicious",
+     "pose": "point",
+     "talk": true
+    }
+   },
+   "fx": [
+    "snow"
+   ]
+  },
+  {
+   "line": 2,
+   "cam": "drone",
+   "crowd": {
+    "mood": "watch"
+   },
+   "fx": [
+    "embers",
+    "snow"
+   ],
+   "stickers": [
+    {
+     "text": "EVERY",
+     "color": "#ffd21f",
+     "w": 0
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "cam": "close",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "fist"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "BORROWER",
+     "color": "#ffd21f",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "set": "street",
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "door",
+     "expr": "smile",
+     "pose": "walk"
+    }
+   },
+   "fx": [
+    "snow"
+   ],
+   "crowd": {
+    "mood": "idle"
+   }
+  },
+  {
+   "line": 5,
+   "set": "square",
+   "cam": "medium",
+   "on": "baker",
+   "acts": {
+    "baker": {
+     "at": "bakery",
+     "expr": "smile",
+     "pose": "power",
+     "aura": "red"
+    }
+   },
+   "fx": [
+    "embers"
+   ],
+   "stickers": [
+    {
+     "text": "HEAT",
+     "color": "#ff9f1c",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "w": 6,
+   "cam": "medium",
+   "on": "cop",
+   "acts": {
+    "cop": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "power",
+     "aura": "white"
+    }
+   },
+   "fx": [
+    "flash"
+   ],
+   "stickers": [
+    {
+     "text": "ZAP",
+     "color": "#ffffff",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "set": "home",
+   "cam": "medium",
+   "on": "grandma",
+   "acts": {
+    "grandma": {
+     "at": "couch",
+     "expr": "grin",
+     "pose": "power",
+     "aura": "green"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "NEEDLES",
+     "color": "#4ade80",
+     "w": 5
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "set": "street",
+   "cam": "two",
+   "on": "bully",
+   "with": "me",
+   "acts": {
+    "bully": {
+     "at": "l",
+     "expr": "nervous",
+     "pose": "bow",
+     "talk": true
+    },
+    "me": {
+     "at": "r",
+     "expr": "shocked",
+     "pose": "idle"
+    }
+   },
+   "stickers": [
+    {
+     "text": "PLEASE",
+     "color": "#ffd21f",
+     "w": 10
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "set": "square",
+   "cam": "low",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "back",
+     "expr": "nervous",
+     "pose": "walk"
+    }
+   },
+   "fx": [
+    "night"
+   ]
+  },
+  {
+   "line": 9,
+   "cam": "close",
+   "on": "king",
+   "acts": {
+    "king": {
+     "at": "back",
+     "expr": "angry",
+     "pose": "crossed"
+    }
+   },
+   "fx": [
+    "night"
+   ],
+   "stickers": [
+    {
+     "text": "50 YRS",
+     "color": "#ffd21f",
+     "w": 8
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "cam": "two",
+   "on": "king",
+   "with": "me",
+   "acts": {
+    "king": {
+     "at": "l",
+     "expr": "sad",
+     "pose": "hold"
+    },
+    "me": {
+     "at": "r",
+     "expr": "awe",
+     "pose": "idle"
+    }
+   },
+   "fx": [
+    "sparkle"
+   ]
+  },
+  {
+   "line": 11,
+   "cam": "crane",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "awe",
+     "pose": "arms_up",
+     "aura": "gold",
+     "scale": 1.4,
+     "grow": true
+    }
+   },
+   "fx": [
+    "flash",
+    "zoom",
+    "sparkle",
+    "embers"
+   ],
+   "crowd": {
+    "mood": "shocked"
+   },
+   "stickers": [
+    {
+     "text": "ALL",
+     "color": "#ffd21f",
+     "w": 3
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "cam": "wide",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "proud",
+     "pose": "power"
+    }
+   },
+   "fx": [
+    "flash",
+    "sparkle",
+    "embers"
+   ],
+   "crowd": {
+    "mood": "cheer"
+   }
+  },
+  {
+   "line": 13,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "angry",
+     "pose": "fist"
+    }
+   },
+   "fx": [
+    "shake",
+    "sparkle"
+   ],
+   "stickers": [
+    {
+     "text": "CRACK",
+     "color": "#ffffff",
+     "w": 9
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "cam": "push",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "power",
+     "aura": "purple"
+    }
+   },
+   "fx": [
+    "redalert",
+    "slowpush",
+    "embers"
+   ]
+  },
+  {
+   "line": 15,
+   "cam": "medium",
+   "on": "me",
+   "acts": {
+    "me": {
+     "at": "c",
+     "expr": "shocked",
+     "pose": "scared",
+     "aura": "purple"
+    }
+   },
+   "fx": [
+    "redalert",
+    "zoom",
+    "shake"
+   ],
+   "stickers": [
+    {
+     "text": "PART 3",
+     "color": "#ffd21f",
+     "w": 7
+    }
+   ]
+  }
+ ]
+}
