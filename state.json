@@ -1,5 +1,5 @@
 {
- "cycle_i": 46,
+ "cycle_i": 47,
  "used": [
   "sorry-shrink",
   "midnight-school",
@@ -65,6 +65,7 @@
   "pwb-bell-swap",
   "mxa-crush-pink",
   "mxb-size-hailstone",
-  "pwb-hundred-laughs"
+  "pwb-hundred-laughs",
+  "mxa-sunday-truth"
  ]
 }
