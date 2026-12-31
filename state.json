@@ -1,5 +1,5 @@
 {
- "cycle_i": 50,
+ "cycle_i": 51,
  "used": [
   "sorry-shrink",
   "midnight-school",
@@ -72,6 +72,7 @@
   "mxa-fish-whale",
   "pwb-dragon-egg-2",
   "mxa-kids-work",
-  "pwb-dragon-egg-3"
+  "pwb-dragon-egg-3",
+  "mxb-mayor-mood-weather"
  ]
 }
