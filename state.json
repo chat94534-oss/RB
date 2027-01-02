@@ -1,5 +1,5 @@
 {
- "cycle_i": 56,
+ "cycle_i": 57,
  "used": [
   "sorry-shrink",
   "midnight-school",
@@ -82,6 +82,7 @@
   "mxb-screen-time-sign",
   "pwb-villain-score",
   "mxa-shrink-nightly",
-  "pwb-high-five-king"
+  "pwb-high-five-king",
+  "mxb-first-awake-rule"
  ]
 }
